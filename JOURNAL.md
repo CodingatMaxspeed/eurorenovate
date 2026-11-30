@@ -16,3 +16,11 @@ Append-only. Every human intervention and every change to the rules, with the re
   through a fetch tool that summarises pages, so the pull-request quote check
   is their first real verification.
 - Publishing stays manual until the owner decides otherwise.
+- First watcher run (GitHub Actions): 5 of 8 sources returned text. EUR-Lex
+  answered with a bot challenge and is removed. The ministry timeline page of
+  the Netherlands returned 404; replaced by its parent page. iplo.nl returned
+  a page with no extractable text; cause unknown, so the reader now tolerates
+  a missing closing head tag and compressed responses and records the raw
+  size for diagnosis. The BBSR portal moved to gmodg.bund.de.
+- First quote check: EU and FR entries verified. NL failed with the iplo.nl
+  problem above; DE failed because recht.bund.de dropped the TLS connection.

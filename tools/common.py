@@ -6,13 +6,16 @@ parts of the pipeline that are not.
 """
 from __future__ import annotations
 
+import gzip
 import hashlib
 import re
 import shutil
 import subprocess
+import time
 import unicodedata
 import urllib.error
 import urllib.request
+import zlib
 from dataclasses import dataclass
 from html.parser import HTMLParser
 from pathlib import Path
@@ -96,7 +99,10 @@ class _TextExtractor(HTMLParser):
         self._skip_depth = 0
 
     def handle_starttag(self, tag, attrs):
-        if tag in _SKIP:
+        if tag == "body":
+            # </head> is optional in HTML; whatever was open, the body starts here.
+            self._skip_depth = 0
+        elif tag in _SKIP:
             self._skip_depth += 1
         elif tag in _BLOCK:
             self.parts.append("\n")
@@ -171,6 +177,7 @@ class Fetched:
     status: int
     content_type: str
     text: str
+    raw_bytes: int = 0
 
 
 def _decode(body: bytes, content_type: str) -> str:
@@ -200,30 +207,64 @@ def _pdf_to_text(body: bytes) -> str:
     return "\n".join(l for l in lines if l) + "\n"
 
 
-def fetch(url: str, timeout: int = 40, allow_http: bool = False) -> Fetched:
-    """Fetch a URL and return its visible text. Raises FetchError on any failure."""
-    scheme = urlparse(url).scheme
-    if scheme != "https" and not (allow_http and scheme == "http"):
-        raise FetchError(f"refusing non-https URL: {url}")
+def _inflate(body: bytes, encoding: str) -> bytes:
+    """Undo a Content-Encoding the server applied without being asked."""
+    encoding = encoding.lower().strip()
+    try:
+        if encoding in ("gzip", "x-gzip") or body[:2] == b"\x1f\x8b":
+            return gzip.decompress(body)
+        if encoding == "deflate":
+            try:
+                return zlib.decompress(body)
+            except zlib.error:
+                return zlib.decompress(body, -zlib.MAX_WBITS)
+    except (OSError, EOFError, zlib.error) as exc:
+        raise FetchError(f"could not decode {encoding or 'gzip'} body: {exc}") from exc
+    if encoding and encoding != "identity":
+        raise FetchError(f"unsupported Content-Encoding: {encoding}")
+    return body
+
+
+def _request(url: str, timeout: int):
     request = urllib.request.Request(url, headers={
         "User-Agent": USER_AGENT,
         "Accept": "text/html,application/xhtml+xml,application/pdf;q=0.9,*/*;q=0.5",
         "Accept-Language": "en,de;q=0.8,fr;q=0.7,nl;q=0.7",
+        "Accept-Encoding": "gzip, identity",
     })
-    try:
-        with urllib.request.urlopen(request, timeout=timeout) as response:
-            status = response.status
-            content_type = response.headers.get("Content-Type", "")
-            body = response.read(MAX_BYTES + 1)
-    except urllib.error.HTTPError as exc:
-        exc.close()
-        raise FetchError(f"HTTP {exc.code}") from exc
-    except Exception as exc:  # URLError, timeouts, TLS, connection resets
-        raise FetchError(f"{type(exc).__name__}: {exc}") from exc
+    with urllib.request.urlopen(request, timeout=timeout) as response:
+        return (response.status, response.headers.get("Content-Type", ""),
+                response.headers.get("Content-Encoding", ""), response.read(MAX_BYTES + 1))
+
+
+def fetch(url: str, timeout: int = 40, allow_http: bool = False, retries: int = 1) -> Fetched:
+    """Fetch a URL and return its visible text. Raises FetchError on any failure.
+
+    A network-level failure (reset, TLS error, timeout) is retried once after a
+    short pause; an HTTP error status is not.
+    """
+    scheme = urlparse(url).scheme
+    if scheme != "https" and not (allow_http and scheme == "http"):
+        raise FetchError(f"refusing non-https URL: {url}")
+    attempt = 0
+    while True:
+        try:
+            status, content_type, encoding, body = _request(url, timeout)
+            break
+        except urllib.error.HTTPError as exc:
+            exc.close()
+            raise FetchError(f"HTTP {exc.code}") from exc
+        except Exception as exc:  # URLError, timeouts, TLS, connection resets
+            if attempt >= retries:
+                raise FetchError(f"{type(exc).__name__}: {exc}") from exc
+            attempt += 1
+            time.sleep(3)
     if len(body) > MAX_BYTES:
         raise FetchError(f"response larger than {MAX_BYTES} bytes")
+    raw_bytes = len(body)
+    body = _inflate(body, encoding)
     if "pdf" in content_type.lower() or body[:5] == b"%PDF-":
         text = _pdf_to_text(body)
     else:
         text = html_to_text(_decode(body, content_type))
-    return Fetched(url=url, status=status, content_type=content_type, text=text)
+    return Fetched(url=url, status=status, content_type=content_type, text=text, raw_bytes=raw_bytes)

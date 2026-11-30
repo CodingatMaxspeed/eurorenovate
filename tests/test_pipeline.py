@@ -5,6 +5,7 @@ No test touches the internet; fetching is exercised against a local server.
 from __future__ import annotations
 
 import copy
+import gzip
 import http.server
 import json
 import os
@@ -160,6 +161,10 @@ class TextHandling(unittest.TestCase):
         self.assertIn("Tijdlijn EPBD IV\n", text)
         self.assertIn("Eerste punt\nTweede", text)
 
+    def test_page_without_closing_head_tag_still_yields_text(self):
+        page = "<html><head><title>T</title><meta charset=utf-8><body><p>Op 7 mei 2026 bekendgemaakt</p></body></html>"
+        self.assertEqual(common.html_to_text(page), "Op 7 mei 2026 bekendgemaakt\n")
+
     def test_quote_matches_across_whitespace_and_typography(self):
         text = common.html_to_text(self.PAGE)
         self.assertTrue(common.quote_in_text("wijzigingen van het Bbl en de Omgevingsregeling voor de 1e tranche bekendgemaakt", text))
@@ -245,6 +250,17 @@ class Watcher(unittest.TestCase):
             self.assertEqual(before, (snap / "index.json").read_text())
             self.assertIn("2026-12-02", (snap / "last_run.json").read_text())
 
+    def test_removed_source_is_pruned(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            snap = Path(tmp)
+            pages = {"https://iplo.nl/a": LONG, "https://iplo.nl/b": LONG}
+            self.run_watch(snap, pages, 1)
+            watch.run(self.SOURCES[:1], snap, fetch=FakeWeb(pages), prune=True,
+                      now=datetime(2026, 12, 2, 5, 17, tzinfo=timezone.utc))
+            self.assertEqual(sorted(json.loads((snap / "index.json").read_text())), ["nl-a"])
+            self.assertFalse((snap / "nl-b.txt").exists())
+            self.assertFalse((snap / "reviewed" / "nl-b.txt").exists())
+
     def test_thin_page_is_flagged(self):
         with tempfile.TemporaryDirectory() as tmp:
             summary = self.run_watch(Path(tmp), {"https://iplo.nl/a": "Enable JavaScript", "https://iplo.nl/b": LONG}, 1)
@@ -304,6 +320,18 @@ class RealFetch(unittest.TestCase):
             def log_message(self, *a):
                 pass
 
+            def do_GET(self):
+                if self.path == "/zipped":
+                    body = gzip.compress(b"<html><body><p>Gezipte pagina</p></body></html>")
+                    self.send_response(200)
+                    self.send_header("Content-Type", "text/html; charset=utf-8")
+                    self.send_header("Content-Encoding", "gzip")
+                    self.send_header("Content-Length", str(len(body)))
+                    self.end_headers()
+                    self.wfile.write(body)
+                else:
+                    super().do_GET()
+
         cls.server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), Handler)
         threading.Thread(target=cls.server.serve_forever, daemon=True).start()
         cls.base = f"http://127.0.0.1:{cls.server.server_address[1]}"
@@ -326,6 +354,11 @@ class RealFetch(unittest.TestCase):
         fetched = common.fetch(f"{self.base}/page.html", allow_http=True)
         self.assertEqual(fetched.status, 200)
         self.assertEqual(fetched.text, "Gebäudeenergiegesetz geändert\n")
+
+    def test_gzip_body_is_decoded(self):
+        fetched = common.fetch(f"{self.base}/zipped", allow_http=True)
+        self.assertEqual(fetched.text, "Gezipte pagina\n")
+        self.assertGreater(fetched.raw_bytes, 0)
 
     def test_missing_page_raises(self):
         with self.assertRaises(FetchError) as ctx:

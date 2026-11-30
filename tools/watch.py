@@ -45,6 +45,7 @@ def run(
     fetch: Callable[[str], Fetched] = common.fetch,
     now: datetime | None = None,
     pause: float = 0.0,
+    prune: bool = False,
 ) -> dict:
     """Check all sources. Returns the run summary that is also written to last_run.json."""
     now = now or datetime.now(timezone.utc)
@@ -84,7 +85,8 @@ def run(
                 reviewed_file.write_text(text, encoding="utf-8")
             for key in ("consecutive_failures", "last_error", "first_failed_at"):
                 state.pop(key, None)
-            state.update(sha256=digest, chars=len(text), thin=thin, http_status=fetched.status)
+            state.update(sha256=digest, chars=len(text), thin=thin, http_status=fetched.status,
+                         raw_bytes=fetched.raw_bytes, content_type=fetched.content_type)
             result.update(outcome=outcome, chars=len(text), thin=thin)
         index[sid] = state
         results.append(result)
@@ -92,6 +94,14 @@ def run(
             time.sleep(pause)
 
     known = {s["id"] for s in sources}
+    if prune:
+        # A source removed from sources.yaml takes its state and snapshots with it.
+        for sid in sorted(set(index) - known):
+            del index[sid]
+        for folder in (snapshots, reviewed):
+            for stale in folder.glob("*.txt"):
+                if stale.stem not in known:
+                    stale.unlink()
     pending = sorted(
         sid for sid in known
         if (snapshots / f"{sid}.txt").exists()
@@ -147,7 +157,7 @@ def main(argv: list[str] | None = None) -> int:
             return 2
         sources = [s for s in sources if s["id"] in args.only]
 
-    summary = run(sources, common.SNAPSHOTS, pause=args.pause)
+    summary = run(sources, common.SNAPSHOTS, pause=args.pause, prune=not args.only)
     report = markdown_report(summary)
     print(report)
     step_summary = os.environ.get("GITHUB_STEP_SUMMARY")
