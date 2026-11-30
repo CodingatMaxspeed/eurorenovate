@@ -150,7 +150,8 @@ def map_svg(ctx: dict, up: str) -> str:
         else:
             shapes.append(f'<path class="state" d="{data["eu"][code]}"><title>{name}, not watched yet</title></path>')
     marker = ""
-    latest = next((e for e in entries if e["country"] in data["label"]), None)
+    # Only mark the map when the most recent entry belongs to a member state.
+    latest = entries[0] if entries and entries[0]["country"] in data["label"] else None
     if latest:
         x, y = data["label"][latest["country"]]
         marker = (f'<circle class="pulse" cx="{x}" cy="{y}" r="16"/>'
@@ -207,6 +208,8 @@ def index_page(ctx: dict) -> str:
 </div>
 </div>"""
 
+    ring_legend = '<li class="is-latest">Latest change</li>' if entries and entries[0]["country"] in ctx["map"]["label"] else ""
+
     if entries:
         log = log_html(entries, "")
     else:
@@ -233,7 +236,7 @@ def index_page(ctx: dict) -> str:
 </div>
 <figure class="map">
 {map_svg(ctx, "")}
-<ul class="legend"><li class="is-watched">Watched</li><li>Not watched yet</li><li class="is-latest">Latest change</li></ul>
+<ul class="legend"><li class="is-watched">Watched</li><li>Not watched yet</li>{ring_legend}</ul>
 </figure>
 </div>
 {latest}
