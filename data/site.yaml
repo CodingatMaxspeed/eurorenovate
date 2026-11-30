@@ -1,0 +1,10 @@
+title: EuroRenovate
+base_url: https://eurorenovate.com
+repository: ""          # public repository URL, shown on the About page once set
+# Legal notice. The release build refuses to run while any of these is empty.
+imprint:
+  name: ""
+  street: ""
+  postcode_city: ""
+  country: ""
+  email: ""

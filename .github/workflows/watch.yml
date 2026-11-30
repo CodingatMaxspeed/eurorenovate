@@ -1,0 +1,42 @@
+name: Watch sources
+
+# Fetches every page in data/sources.yaml once a day and commits what changed.
+# Deterministic: no language model runs here.
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends poppler-utils
+      - name: Fetch sources
+        id: watch
+        continue-on-error: true
+        run: python -m tools.watch
+      - name: Commit snapshots
+        run: |
+          git config user.name "eurorenovate-watcher"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/snapshots
+          git diff --cached --quiet || git commit -m "watch: $(date -u +%F)"
+          git push
+      - name: Fail if no source could be fetched
+        if: steps.watch.outcome == 'failure'
+        run: exit 1

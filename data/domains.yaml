@@ -1,0 +1,25 @@
+# Official domains an entry or a watched source may point to.
+# A host matches if it equals a domain below or is a subdomain of it.
+# Entries for a member state may also cite the EU domains.
+# Adding a domain is an editorial decision: do it in its own pull request.
+EU:
+  - europa.eu
+DE:
+  - bund.de
+  - bundestag.de
+  - bundesrat.de
+  - bundesregierung.de
+  - gesetze-im-internet.de
+NL:
+  - overheid.nl
+  - officielebekendmakingen.nl
+  - rijksoverheid.nl
+  - iplo.nl
+  - volkshuisvestingnederland.nl
+  - rvo.nl
+  - internetconsultatie.nl
+  - tweedekamer.nl
+FR:
+  - gouv.fr
+  - assemblee-nationale.fr
+  - senat.fr

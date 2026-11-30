@@ -1,0 +1,64 @@
+# Pages the watcher fetches once a day (see tools/watch.py).
+#
+# checked: true   the URL was opened and read when it was added
+# checked: false  a candidate taken from search results or from the usual
+#                 address of that authority; the first watcher runs show
+#                 whether it can be fetched as plain HTML
+#
+# Pilot scope: EU level, Germany, the Netherlands, France.
+sources:
+  - id: eu-epbd-directive
+    country: EU
+    publisher: European Commission, DG Energy
+    url: https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive_en
+    note: Main EPBD page with timeline, secondary legislation and guidance.
+    checked: false
+
+  - id: eu-nbrp
+    country: EU
+    publisher: European Commission, DG Energy
+    url: https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/national-building-renovation-plans_en
+    note: List of draft and final national building renovation plans per member state.
+    checked: false
+
+  - id: eu-nim-2024-1275
+    country: EU
+    publisher: EUR-Lex
+    url: https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32024L1275
+    note: National transposition measures communicated by the member states. Would cover all 27 at once, but EUR-Lex often blocks automated requests.
+    checked: false
+
+  - id: de-geg-consolidated
+    country: DE
+    publisher: Bundesministerium der Justiz, gesetze-im-internet.de
+    url: https://www.gesetze-im-internet.de/geg/
+    note: Consolidated text of the Gebäudemodernisierungsgesetz (URL path still 'geg').
+    checked: false
+
+  - id: de-bbsr-portal
+    country: DE
+    publisher: Bundesinstitut für Bau-, Stadt- und Raumforschung (BBSR)
+    url: https://www.bbsr-geg.bund.de/GEGPortal/DE/Home/home_node.html
+    note: BBSR information portal on the act. Address is the long-standing GEG portal; unverified since the renaming to GModG.
+    checked: false
+
+  - id: nl-iplo-timeline
+    country: NL
+    publisher: Informatiepunt Leefomgeving (IPLO)
+    url: https://iplo.nl/thema/energiebesparing/ontwikkeling-wetgeving-energiebesparing/ontwikkelingen-europese-richtlijn-epbd-iv/tijdlijn-ontwikkelingen-epbd-iv/
+    note: Dated timeline of the Dutch EPBD IV implementation in tranches.
+    checked: true
+
+  - id: nl-vhn-timeline
+    country: NL
+    publisher: Ministerie van Volkshuisvesting en Ruimtelijke Ordening
+    url: https://www.volkshuisvestingnederland.nl/onderwerpen/verduurzamen-en-verbeteren/europese-richtlijn-energieprestatie-gebouwen/tijdlijn-implementatie-epbd-iv
+    note: Ministry planning per tranche (consultation, Raad van State, publication, entry into force).
+    checked: false
+
+  - id: fr-consultations
+    country: FR
+    publisher: Ministères Aménagement du territoire et Transition écologique
+    url: https://www.consultations-publiques.developpement-durable.gouv.fr/
+    note: Public consultations on draft decrees. Broad and noisy; to be replaced by a narrower page once one is found.
+    checked: false

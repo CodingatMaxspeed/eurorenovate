@@ -1,0 +1,42 @@
+name: Checks
+
+# Runs on every pull request. A proposal can only be merged if the offline
+# gates pass and every new quote is found on the page it cites.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "data/snapshots/**"
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends poppler-utils
+      - name: Offline gates
+        run: python -m tools.gates
+      - name: Tests
+        run: python -m unittest
+      - name: Verify new quotes against the live sources
+        if: github.event_name == 'pull_request'
+        run: python -m tools.verify_quotes --since "origin/${{ github.base_ref }}"
+      - name: Build preview
+        run: python -m tools.build_site
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site-preview
+          path: _site
+          retention-days: 14
