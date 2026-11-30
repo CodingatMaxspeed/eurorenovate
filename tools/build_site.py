@@ -61,18 +61,23 @@ def missing_imprint(site: dict) -> list[str]:
 # HTML
 # --------------------------------------------------------------------------
 
-def shell(ctx: dict, *, title: str, body: str, depth: int, current: str, description: str) -> str:
-    up = "../" * depth
-    nav = [("changes", "Changes", up or "./"), ("coverage", "Coverage", f"{up}#coverage"),
+def shell(ctx: dict, *, title: str, body: str, depth: int, current: str, description: str,
+          root: str | None = None) -> str:
+    up = root if root is not None else "../" * depth
+    home = up or "./"
+    nav = [("changes", "Changes", home), ("coverage", "Coverage", f"{up}#coverage"),
            ("about", "About", f"{up}about/"), ("feed", "Feed", f"{up}feed.xml")]
     here = ' aria-current="page"'
     links = "".join(
         f'<a href="{href}"{here if key == current else ""}>{label}</a>'
         for key, label, href in nav
     )
-    preview = "" if ctx["release"] else (
-        '<p class="preview">Preview build. Not published, not for citation.</p>')
-    robots = "" if ctx["release"] else '<meta name="robots" content="noindex">'
+    release = ctx["release"]
+    stamp = "" if release else '<span class="stamp">Preview, not published</span>'
+    status = "Published" if release else '<span class="mark">Preview, not published</span>'
+    robots = "" if release else '<meta name="robots" content="noindex">'
+    entries = ctx["entries"]
+    latest = human(entries[0]["date"]) if entries else "None yet"
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -85,18 +90,28 @@ def shell(ctx: dict, *, title: str, body: str, depth: int, current: str, descrip
 <link rel="alternate" type="application/atom+xml" title="EuroRenovate changes" href="{up}feed.xml">
 </head>
 <body>
-{preview}
-<div class="page">
+<div class="sheet">
 <header class="masthead">
-<a class="wordmark" href="{up or './'}">Euro<span>Renovate</span></a>
+<a class="wordmark" href="{home}">EuroRenovate</a>
+{stamp}
 <nav aria-label="Site">{links}</nav>
 </header>
 <main>
 {body}
 </main>
-<footer class="colophon">
-<p>Entries are selected and titled by an AI system and approved by a person before they appear. Each quote is checked against its source automatically. This is not legal advice.</p>
-<nav aria-label="Footer"><a href="{up}about/">How this works</a><a href="{up}imprint/">Legal notice</a><a href="{up}entries.json">Data as JSON</a></nav>
+<footer class="titleblock">
+<p class="note">Each quote is checked against its source automatically. Titles and translations are machine-written. This is not legal advice.</p>
+<dl>
+<div><dt>Project</dt><dd class="name">EuroRenovate</dd></div>
+<div class="first"><dt>Drawn by</dt><dd>An AI system (Claude)</dd></div>
+<div><dt>Checked by</dt><dd>A person, before publication</dd></div>
+<div class="third first"><dt>Latest change</dt><dd>{latest}</dd></div>
+<div class="third"><dt>Changes logged</dt><dd>{len(entries)}</dd></div>
+<div class="third"><dt>Watched</dt><dd>{len(ctx['watched'])} of {len(COUNTRIES)}</dd></div>
+<div class="first"><dt>Subject</dt><dd>Directive (EU) 2024/1275</dd></div>
+<div><dt>Status</dt><dd>{status}</dd></div>
+<div class="full"><dt>More</dt><dd class="links"><a href="{up}about/">How this works</a><a href="{up}imprint/">Legal notice</a><a href="{up}feed.xml">Atom feed</a><a href="{up}entries.json">Data as JSON</a></dd></div>
+</dl>
 </footer>
 </div>
 </body>
@@ -104,7 +119,7 @@ def shell(ctx: dict, *, title: str, body: str, depth: int, current: str, descrip
 """
 
 
-def entry_html(entry: dict, up: str) -> str:
+def entry_html(ctx: dict, entry: dict, up: str) -> str:
     source = entry["source"]
     lang = escape(source["language"], quote=True)
     translation = ""
@@ -116,22 +131,27 @@ def entry_html(entry: dict, up: str) -> str:
         nums = ", ".join(str(a) for a in entry["epbd_articles"])
         articles = f" Directive article{'s' if len(entry['epbd_articles']) > 1 else ''} {nums}."
     country = entry["country"]
+    name = escape(COUNTRIES[country])
+    number = ctx["numbers"][entry["id"]]
     return f"""<li class="entry" id="{escape(entry['id'], quote=True)}">
-<div class="dateline">
+<p class="rev" aria-label="Change number {number}">{number}</p>
 <p class="date"><time datetime="{entry['date'].isoformat()}">{human(entry['date'])}</time></p>
-<p class="place"><a href="{up}country/{country.lower()}/">{escape(COUNTRIES[country])}</a></p>
-</div>
-<div>
+<a class="bubble" href="{up}country/{country.lower()}/" aria-label="{name}" title="{name}">{country}</a>
+<div class="body">
 <h3><a href="{escape(source['url'], quote=True)}" rel="external noopener">{escape(entry['title'])}</a></h3>
 <p class="quote" lang="{lang}"><q>{escape(entry['quote'])}</q></p>
 {translation}
-<p class="meta">{escape(ENTRY_TYPES[entry['type']])}.{articles} Source: {escape(source['publisher'])}, read on {human(source['retrieved'])}.</p>
+<p class="meta">{name}. {escape(ENTRY_TYPES[entry['type']])}.{articles} Source: {escape(source['publisher'])}, read on {human(source['retrieved'])}.</p>
 </div>
 </li>"""
 
 
-def log_html(entries: list[dict], up: str) -> str:
-    return '<ol class="log" reversed>\n' + "\n".join(entry_html(e, up) for e in entries) + "\n</ol>"
+def log_html(ctx: dict, entries: list[dict], up: str) -> str:
+    return '<ol class="log">\n' + "\n".join(entry_html(ctx, e, up) for e in entries) + "\n</ol>"
+
+
+def plural(n: int) -> str:
+    return f"{n} change{'' if n == 1 else 's'}"
 
 
 def index_page(ctx: dict) -> str:
@@ -140,19 +160,8 @@ def index_page(ctx: dict) -> str:
     for entry in entries:
         counts[entry["country"]] = counts.get(entry["country"], 0) + 1
 
-    latest = ""
     if entries:
-        first = entries[0]
-        source = first["source"]
-        latest = f"""<section class="latest" aria-label="Most recent change">
-<p class="when">Most recent change, {human(first['date'])}, {escape(COUNTRIES[first['country']])}</p>
-<blockquote lang="{escape(source['language'], quote=True)}"><q>{escape(first['quote'])}</q></blockquote>
-<p class="what"><a href="{escape(source['url'], quote=True)}" rel="external noopener">{escape(first['title'])}</a></p>
-<p class="meta">Source: {escape(source['publisher'])}</p>
-</section>"""
-
-    if entries:
-        log = log_html(entries, "")
+        log = log_html(ctx, entries, "")
     else:
         log = '<p class="empty">No changes logged yet. The first entries appear after the first weekly review.</p>'
 
@@ -160,26 +169,26 @@ def index_page(ctx: dict) -> str:
     for code in ["EU"] + sorted((c for c in COUNTRIES if c != "EU"), key=COUNTRIES.get):
         name = escape(COUNTRIES[code])
         if code in watched or code in counts:
-            n = counts.get(code, 0)
-            status = f"{n} entr{'y' if n == 1 else 'ies'}" if code in watched else f"{n} entr{'y' if n == 1 else 'ies'}, not watched"
-            rows.append(f'<li><span class="code">{code}</span><a href="country/{code.lower()}/">{name}</a>'
-                        f'<span class="count">{status}</span></li>')
+            status = plural(counts.get(code, 0)) + ("" if code in watched else ", not watched")
+            rows.append(f'<li><span class="bubble on" aria-hidden="true">{code}</span><span class="name">'
+                        f'<a href="country/{code.lower()}/">{name}</a><small>{status}</small></span></li>')
         else:
-            rows.append(f'<li class="off"><span class="code">{code}</span>{name}<span class="count">not yet</span></li>')
+            rows.append(f'<li class="unwatched"><span class="bubble off" aria-hidden="true">{code}</span>'
+                        f'<span class="name">{name}<small>Not watched yet</small></span></li>')
     watched_states = [c for c in watched if c != "EU"]
     eu_note = " and the EU level" if "EU" in watched else ""
 
     body = f"""<section class="opening">
-<h1>What changed in EU building renovation law, and where it says so</h1>
-<p class="lede">A dated log of how the member states are putting the Energy Performance of Buildings Directive into national law. Every entry links to an official page and quotes it.</p>
-{latest}
+<h1>What changed in EU building renovation law</h1>
+<p class="lede">And where it says so. A dated log of how the member states put the Energy Performance of Buildings Directive into national law.</p>
 </section>
-<section aria-labelledby="changes">
-<h2 id="changes">All changes</h2>
-<p>Newest first. The date is the date of the event, not the day it was noticed.</p>
+<div class="hatch" role="presentation"></div>
+<section class="block" aria-labelledby="changes">
+<h2 id="changes">Changes, newest first</h2>
+<p>Each one links to an official page and quotes it. The date is the date of the event, not the day it was noticed.</p>
 {log}
 </section>
-<section aria-labelledby="coverage">
+<section class="block" aria-labelledby="coverage">
 <h2 id="coverage">Coverage</h2>
 <p>{len(watched_states)} of 27 member states{eu_note} are watched so far. A country without entries may still have changed its law: it only means nobody is looking yet.</p>
 <ul class="coverage">
@@ -196,27 +205,28 @@ def country_page(ctx: dict, code: str) -> str:
     entries = [e for e in ctx["entries"] if e["country"] == code]
     sources = [s for s in ctx["sources"] if s["country"] == code]
     if entries:
-        log = log_html(entries, "../../")
+        log = log_html(ctx, entries, "../../")
     elif sources:
         log = f'<p class="empty">No changes logged for {escape(name)} yet. Its sources are checked daily and reviewed once a week.</p>'
     else:
         log = f'<p class="empty">Nothing here yet. The official sources for {escape(name)} are not watched.</p>'
+    watched = ""
     if sources:
         items = "\n".join(
             f'<li><a href="{escape(s["url"], quote=True)}" rel="external noopener">{escape(s["publisher"])}</a>'
             f' ({escape(urlparse(s["url"]).hostname or "")})</li>' for s in sources)
-        watched = f"""<h2>Pages checked daily</h2>
-<p>A change on one of these pages is reviewed within a week. Changes published elsewhere can be missed.</p>
-<ul>{items}</ul>"""
-    else:
-        watched = ""
-    body = f"""<div class="prose">
-<h1>{escape(name)}</h1>
-</div>
-{log}
+        watched = f"""<section class="block">
 <div class="prose">
-{watched}
-</div>"""
+<h2>Pages checked daily</h2>
+<p>A change on one of these pages is reviewed within a week. Changes published elsewhere can be missed.</p>
+<ul>{items}</ul>
+</div>
+</section>"""
+    body = f"""<section class="block">
+<h1 class="pagetitle">{escape(name)}</h1>
+{log}
+</section>
+{watched}"""
     return shell(ctx, title=f"{name}: EPBD transposition changes | EuroRenovate", body=body, depth=2, current="",
                  description=f"Sourced log of changes to how {name} transposes the Energy Performance of Buildings Directive.")
 
@@ -231,7 +241,7 @@ def about_page(ctx: dict) -> str:
     email = str(imprint.get("email") or "").strip()
     contact = (f'Write to <a href="mailto:{escape(email, quote=True)}">{escape(email)}</a>.' if email
                else "A contact address will be listed in the legal notice.")
-    body = f"""<div class="prose">
+    body = f"""<section class="block"><div class="prose">
 <h1>How this works</h1>
 <p>EuroRenovate records dated changes in how EU member states transpose Directive (EU) 2024/1275, the Energy Performance of Buildings Directive. An entry says what happened, when, and quotes a few words from an official page so that you can check it yourself.</p>
 
@@ -261,7 +271,7 @@ def about_page(ctx: dict) -> str:
 <h2>Feeds</h2>
 <p>All entries are available as an <a href="../feed.xml">Atom feed</a> and as <a href="../entries.json">JSON</a>.</p>
 {repo_line}
-</div>"""
+</div></section>"""
     return shell(ctx, title="How this works | EuroRenovate", body=body, depth=1, current="about",
                  description="How EuroRenovate finds, checks and publishes changes, and what it does not cover.")
 
@@ -275,30 +285,27 @@ def imprint_page(ctx: dict) -> str:
         details = f"""<p>Responsible for this site:</p>
 <address>{e['name']}<br>{e['street']}<br>{e['postcode_city']}<br>{e['country']}</address>
 <p>Email: <a href="mailto:{e['email']}">{e['email']}</a></p>"""
-    body = f"""<div class="prose">
+    body = f"""<section class="block"><div class="prose">
 <h1>Legal notice</h1>
 {details}
 <h2>Content</h2>
 <p>Entries are produced with the help of an AI system and reviewed by a person. They are provided without any guarantee of accuracy or completeness and are not legal advice. Quotes remain the work of the cited authorities.</p>
 <h2>Privacy</h2>
 <p>This site sets no cookies, loads nothing from third parties and runs no analytics. Fonts are served from this site. The hosting provider processes your IP address to deliver the pages.</p>
-</div>"""
+</div></section>"""
     return shell(ctx, title="Legal notice | EuroRenovate", body=body, depth=1, current="",
                  description="Legal notice and privacy information for EuroRenovate.")
 
 
 def not_found_page(ctx: dict) -> str:
     base = ctx["site"]["base_url"].rstrip("/")
-    body = f"""<div class="prose">
+    body = f"""<section class="block"><div class="prose">
 <h1>This page does not exist</h1>
 <p>The address may be mistyped, or the entry was corrected and moved. <a href="{base}/">See all changes</a>.</p>
-</div>"""
-    html = shell(ctx, title="Page not found | EuroRenovate", body=body, depth=0, current="", description="Page not found.")
-    # A 404 page is served from any path, so its assets need absolute addresses.
-    return html.replace('href="style.css"', f'href="{base}/style.css"').replace('href="./"', f'href="{base}/"') \
-        .replace('href="#coverage"', f'href="{base}/#coverage"').replace('href="about/"', f'href="{base}/about/"') \
-        .replace('href="feed.xml"', f'href="{base}/feed.xml"').replace('href="imprint/"', f'href="{base}/imprint/"') \
-        .replace('href="entries.json"', f'href="{base}/entries.json"')
+</div></section>"""
+    # A 404 page is served from any path, so every address in it is absolute.
+    return shell(ctx, title="Page not found | EuroRenovate", body=body, depth=0, current="",
+                 description="Page not found.", root=base + "/")
 
 
 # --------------------------------------------------------------------------
@@ -366,6 +373,7 @@ def json_feed(ctx: dict) -> str:
 def build(out: Path, data: Path = common.DATA, release: bool = False) -> list[Path]:
     ctx = load(data)
     ctx["release"] = release
+    ctx["numbers"] = {e["id"]: n for n, e in enumerate(reversed(ctx["entries"]), start=1)}
     if release:
         missing = missing_imprint(ctx["site"])
         if missing:

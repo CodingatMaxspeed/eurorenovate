@@ -63,4 +63,4 @@ official page cannot pass the checks.
 Only the listed pages are watched, so a change published elsewhere is missed.
 Titles and translations are machine-written. This is not legal advice.
 
-Fonts: Commissioner and Literata, SIL Open Font License (see site/fonts/).
+Font: Sofia Sans, SIL Open Font License (see site/fonts/).
