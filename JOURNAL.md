@@ -24,3 +24,8 @@ Append-only. Every human intervention and every change to the rules, with the re
   size for diagnosis. The BBSR portal moved to gmodg.bund.de.
 - First quote check: EU and FR entries verified. NL failed with the iplo.nl
   problem above; DE failed because recht.bund.de dropped the TLS connection.
+- Second watcher run: all 7 remaining sources return text; iplo.nl works with
+  the hardened reader. Second quote check: EU, FR and NL verified. The DE
+  entry is withdrawn from the first pull request because recht.bund.de keeps
+  dropping the connection from GitHub's runners, also on retry. It needs
+  another official page that states the publication in the Federal Law Gazette.

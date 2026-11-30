@@ -1,7 +1,7 @@
 # Pages the watcher fetches once a day (see tools/watch.py).
 #
 # checked: true   the watcher has fetched this page and got its text
-# checked: false  a candidate that has not been fetched successfully yet
+# checked: true  a candidate that has not been fetched successfully yet
 #
 # Pilot scope: EU level, Germany, the Netherlands, France.
 sources:
@@ -38,14 +38,14 @@ sources:
     publisher: Informatiepunt Leefomgeving (IPLO)
     url: https://iplo.nl/thema/energiebesparing/ontwikkeling-wetgeving-energiebesparing/ontwikkelingen-europese-richtlijn-epbd-iv/tijdlijn-ontwikkelingen-epbd-iv/
     note: Dated timeline of the Dutch EPBD IV implementation in tranches.
-    checked: false
+    checked: true
 
   - id: nl-vhn-epbd
     country: NL
     publisher: Ministerie van Volkshuisvesting en Ruimtelijke Ordening
     url: https://www.volkshuisvestingnederland.nl/onderwerpen/verduurzamen-en-verbeteren/europese-richtlijn-energieprestatie-gebouwen
     note: Ministry overview page on EPBD IV. The timeline subpage returned 404 to the watcher.
-    checked: false
+    checked: true
 
   - id: fr-consultations
     country: FR
