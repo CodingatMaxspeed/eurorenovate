@@ -34,7 +34,7 @@ official page cannot pass the checks.
     data/snapshots/       text of each watched page; reviewed/ is the triage baseline
     data/site.yaml        site settings and the legal notice
     tools/                watcher, diff, gates, quote check, site builder
-    site/                 stylesheet and fonts
+    site/                 stylesheet, fonts and the outline map
     docs/RUNBOOK.md       what the weekly review does, step by step
     JOURNAL.md            every human intervention and why
 
@@ -63,4 +63,5 @@ official page cannot pass the checks.
 Only the listed pages are watched, so a change published elsewhere is missed.
 Titles and translations are machine-written. This is not legal advice.
 
-Font: Sofia Sans, SIL Open Font License (see site/fonts/).
+Typefaces: Cormorant Garamond and Sofia Sans, SIL Open Font License (see site/fonts/).
+Map outlines: Natural Earth, public domain; drawn once by tools/make_map.mjs into site/eu-map.json.

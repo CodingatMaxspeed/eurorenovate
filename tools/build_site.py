@@ -21,7 +21,8 @@ from . import common, gates
 from .common import COUNTRIES, ENTRY_TYPES
 
 SITE_SRC = common.ROOT / "site"
-MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
+          "September", "October", "November", "December"]
 IMPRINT_FIELDS = ("name", "street", "postcode_city", "country", "email")
 
 
@@ -73,11 +74,8 @@ def shell(ctx: dict, *, title: str, body: str, depth: int, current: str, descrip
         for key, label, href in nav
     )
     release = ctx["release"]
-    stamp = "" if release else '<span class="stamp">Preview, not published</span>'
-    status = "Published" if release else '<span class="mark">Preview, not published</span>'
+    notice = "" if release else '<p class="notice">Preview build. Not published.</p>'
     robots = "" if release else '<meta name="robots" content="noindex">'
-    entries = ctx["entries"]
-    latest = human(entries[0]["date"]) if entries else "None yet"
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -90,36 +88,81 @@ def shell(ctx: dict, *, title: str, body: str, depth: int, current: str, descrip
 <link rel="alternate" type="application/atom+xml" title="EuroRenovate changes" href="{up}feed.xml">
 </head>
 <body>
-<div class="sheet">
-<header class="masthead">
+{notice}
+<header class="top pine">
+<div class="inner">
 <a class="wordmark" href="{home}">EuroRenovate</a>
-{stamp}
 <nav aria-label="Site">{links}</nav>
+</div>
 </header>
 <main>
 {body}
 </main>
-<footer class="titleblock">
-<p class="note">Each quote is checked against its source automatically. Titles and translations are machine-written. This is not legal advice.</p>
-<dl>
-<div><dt>Project</dt><dd class="name">EuroRenovate</dd></div>
-<div class="first"><dt>Drawn by</dt><dd>An AI system (Claude)</dd></div>
-<div><dt>Checked by</dt><dd>A person, before publication</dd></div>
-<div class="third first"><dt>Latest change</dt><dd>{latest}</dd></div>
-<div class="third"><dt>Changes logged</dt><dd>{len(entries)}</dd></div>
-<div class="third"><dt>Watched</dt><dd>{len(ctx['watched'])} of {len(COUNTRIES)}</dd></div>
-<div class="first"><dt>Subject</dt><dd>Directive (EU) 2024/1275</dd></div>
-<div><dt>Status</dt><dd>{status}</dd></div>
-<div class="full"><dt>More</dt><dd class="links"><a href="{up}about/">How this works</a><a href="{up}imprint/">Legal notice</a><a href="{up}feed.xml">Atom feed</a><a href="{up}entries.json">Data as JSON</a></dd></div>
-</dl>
-</footer>
+<footer class="foot pine">
+<div class="inner">
+<div>
+<a class="wordmark" href="{home}">EuroRenovate</a>
+<p class="about">A dated record of how the EU member states put the Energy Performance of Buildings Directive into national law, quoted from official sources.</p>
 </div>
+<nav aria-label="Footer">
+<a href="{home}">All changes</a><a href="{up}#coverage">Coverage</a>
+<a href="{up}about/">How this works</a><a href="{up}imprint/">Legal notice</a>
+<a href="{up}feed.xml">Atom feed</a><a href="{up}entries.json">Data as JSON</a>
+</nav>
+<p class="small">An independent project, not affiliated with the European Union or any government. Entries are proposed by an AI system and approved by a person. Titles and translations are machine-written. Not legal advice.</p>
+</div>
+</footer>
 </body>
 </html>
 """
 
 
-def entry_html(ctx: dict, entry: dict, up: str) -> str:
+def pagehead(heading: str, sub: str = "") -> str:
+    sub_html = f"\n<p>{escape(sub)}</p>" if sub else ""
+    return f"""<section class="pagehead pine">
+<div class="inner">
+<h1>{escape(heading)}</h1>{sub_html}
+</div>
+</section>"""
+
+
+def plural(n: int) -> str:
+    return f"{n} change{'' if n == 1 else 's'}"
+
+
+def counts_by_country(entries: list[dict]) -> dict:
+    counts: dict[str, int] = {}
+    for entry in entries:
+        counts[entry["country"]] = counts.get(entry["country"], 0) + 1
+    return counts
+
+
+def map_svg(ctx: dict, up: str) -> str:
+    """Outline map of the member states; watched ones are filled and link to their page."""
+    data, watched, entries = ctx["map"], ctx["watched"], ctx["entries"]
+    counts = counts_by_country(entries)
+    shapes = []
+    for code in sorted(data["eu"], key=COUNTRIES.get):
+        name = escape(COUNTRIES[code])
+        if code in watched:
+            shapes.append(f'<a href="{up}country/{code.lower()}/"><title>{name}, {plural(counts.get(code, 0))}</title>'
+                          f'<path class="state watched" d="{data["eu"][code]}"/></a>')
+        else:
+            shapes.append(f'<path class="state" d="{data["eu"][code]}"><title>{name}, not watched yet</title></path>')
+    marker = ""
+    latest = next((e for e in entries if e["country"] in data["label"]), None)
+    if latest:
+        x, y = data["label"][latest["country"]]
+        marker = (f'<circle class="pulse" cx="{x}" cy="{y}" r="16"/>'
+                  f'<circle class="latest-ring" cx="{x}" cy="{y}" r="16"/>'
+                  f'<circle class="latest-dot" cx="{x}" cy="{y}" r="5.5"/>')
+    names = ", ".join(COUNTRIES[c] for c in sorted(watched, key=COUNTRIES.get) if c != "EU")
+    label = f"Map of the 27 EU member states. Watched so far: {names or 'none'}."
+    return (f'<svg viewBox="{data["viewBox"]}" role="img" aria-label="{escape(label, quote=True)}">'
+            f'<path class="context" d="{data["context"]}"/>' + "".join(shapes) + marker + "</svg>")
+
+
+def entry_html(entry: dict, up: str) -> str:
     source = entry["source"]
     lang = escape(source["language"], quote=True)
     translation = ""
@@ -131,37 +174,41 @@ def entry_html(ctx: dict, entry: dict, up: str) -> str:
         nums = ", ".join(str(a) for a in entry["epbd_articles"])
         articles = f" Directive article{'s' if len(entry['epbd_articles']) > 1 else ''} {nums}."
     country = entry["country"]
-    name = escape(COUNTRIES[country])
-    number = ctx["numbers"][entry["id"]]
     return f"""<li class="entry" id="{escape(entry['id'], quote=True)}">
-<p class="rev" aria-label="Change number {number}">{number}</p>
-<p class="date"><time datetime="{entry['date'].isoformat()}">{human(entry['date'])}</time></p>
-<a class="bubble" href="{up}country/{country.lower()}/" aria-label="{name}" title="{name}">{country}</a>
-<div class="body">
-<h3><a href="{escape(source['url'], quote=True)}" rel="external noopener">{escape(entry['title'])}</a></h3>
-<p class="quote" lang="{lang}"><q>{escape(entry['quote'])}</q></p>
+<div class="when">
+<time datetime="{entry['date'].isoformat()}">{human(entry['date'])}</time>
+<a class="where" href="{up}country/{country.lower()}/">{escape(COUNTRIES[country])}</a>
+</div>
+<div class="what">
+<h3>{escape(entry['title'])}</h3>
+<blockquote class="quote" lang="{lang}"><q>{escape(entry['quote'])}</q></blockquote>
 {translation}
-<p class="meta">{name}. {escape(ENTRY_TYPES[entry['type']])}.{articles} Source: {escape(source['publisher'])}, read on {human(source['retrieved'])}.</p>
+<p class="meta">{escape(ENTRY_TYPES[entry['type']])}.{articles}</p>
+<p class="source"><a href="{escape(source['url'], quote=True)}" rel="external noopener">Read the source: {escape(source['publisher'])}</a><span>Read on {human(source['retrieved'])}</span></p>
 </div>
 </li>"""
 
 
-def log_html(ctx: dict, entries: list[dict], up: str) -> str:
-    return '<ol class="log">\n' + "\n".join(entry_html(ctx, e, up) for e in entries) + "\n</ol>"
-
-
-def plural(n: int) -> str:
-    return f"{n} change{'' if n == 1 else 's'}"
+def log_html(entries: list[dict], up: str) -> str:
+    return '<ol class="log" reversed>\n' + "\n".join(entry_html(e, up) for e in entries) + "\n</ol>"
 
 
 def index_page(ctx: dict) -> str:
     entries, watched = ctx["entries"], ctx["watched"]
-    counts = {}
-    for entry in entries:
-        counts[entry["country"]] = counts.get(entry["country"], 0) + 1
+    counts = counts_by_country(entries)
+
+    latest = ""
+    if entries:
+        first = entries[0]
+        latest = f"""<div class="latest">
+<div class="inner">
+<p class="label">Latest change<b>{human(first['date'])}</b></p>
+<p class="headline"><a href="#{escape(first['id'], quote=True)}"><span>{escape(COUNTRIES[first['country']])}.</span> {escape(first['title'])}</a></p>
+</div>
+</div>"""
 
     if entries:
-        log = log_html(ctx, entries, "")
+        log = log_html(entries, "")
     else:
         log = '<p class="empty">No changes logged yet. The first entries appear after the first weekly review.</p>'
 
@@ -170,42 +217,76 @@ def index_page(ctx: dict) -> str:
         name = escape(COUNTRIES[code])
         if code in watched or code in counts:
             status = plural(counts.get(code, 0)) + ("" if code in watched else ", not watched")
-            rows.append(f'<li><span class="bubble on" aria-hidden="true">{code}</span><span class="name">'
-                        f'<a href="country/{code.lower()}/">{name}</a><small>{status}</small></span></li>')
+            rows.append(f'<li><span class="name"><a href="country/{code.lower()}/">{name}</a></span>'
+                        f'<span class="count">{status}</span></li>')
         else:
-            rows.append(f'<li class="unwatched"><span class="bubble off" aria-hidden="true">{code}</span>'
-                        f'<span class="name">{name}<small>Not watched yet</small></span></li>')
+            rows.append(f'<li class="unwatched"><span class="name">{name}</span><span class="count">Not yet</span></li>')
     watched_states = [c for c in watched if c != "EU"]
     eu_note = " and the EU level" if "EU" in watched else ""
 
-    body = f"""<section class="opening">
-<h1>What changed in EU building renovation law</h1>
-<p class="lede">And where it says so. A dated log of how the member states put the Energy Performance of Buildings Directive into national law.</p>
+    body = f"""<section class="hero pine">
+<div class="inner">
+<div>
+<h1>Europe is rewriting its building law. Follow it at the source.</h1>
+<p class="lede">The 27 member states are putting the Energy Performance of Buildings Directive into national law. EuroRenovate logs each step with its date and the words of the official source.</p>
+<p class="actions"><a class="button" href="#changes">Read the latest changes</a><a class="plain" href="feed.xml">Subscribe to the feed</a></p>
+</div>
+<figure class="map">
+{map_svg(ctx, "")}
+<ul class="legend"><li class="is-watched">Watched</li><li>Not watched yet</li><li class="is-latest">Latest change</li></ul>
+</figure>
+</div>
+{latest}
 </section>
-<div class="hatch" role="presentation"></div>
-<section class="block" aria-labelledby="changes">
-<h2 id="changes">Changes, newest first</h2>
-<p>Each one links to an official page and quotes it. The date is the date of the event, not the day it was noticed.</p>
+<section class="band paper" aria-labelledby="changes">
+<div class="inner">
+<div class="band-head">
+<h2 id="changes">The record</h2>
+<p>Each entry is a date, an official page and a few of its own words. Newest first. The date is the date of the event, not the day it was noticed.</p>
+</div>
 {log}
+</div>
 </section>
-<section class="block" aria-labelledby="coverage">
-<h2 id="coverage">Coverage</h2>
+<section class="band tint" aria-labelledby="coverage">
+<div class="inner">
+<div class="band-head">
+<h2 id="coverage">Twenty-seven states, one directive</h2>
 <p>{len(watched_states)} of 27 member states{eu_note} are watched so far. A country without entries may still have changed its law: it only means nobody is looking yet.</p>
+</div>
 <ul class="coverage">
 {chr(10).join(rows)}
 </ul>
+</div>
+</section>
+<section class="band paper" aria-labelledby="method">
+<div class="inner">
+<div class="band-head">
+<h2 id="method">Nothing appears without its source</h2>
+<p>The steps that decide what is true are automatic and strict. The AI system only proposes.</p>
+</div>
+<ol class="steps">
+<li><h3>Watched daily</h3><p>Official pages of the EU and the member states are fetched every day and compared with the day before.</p></li>
+<li><h3>Reviewed weekly</h3><p>An AI system reads what changed and proposes entries. A person approves each one before it appears.</p></li>
+<li><h3>Checked at the source</h3><p>Every quote must be found, word for word, on the official page it cites. A paraphrase fails.</p></li>
+</ol>
+<p class="more"><a href="about/">How this works in detail</a></p>
+</div>
 </section>"""
     return shell(ctx, title="EuroRenovate: changes in EU building renovation law", body=body, depth=0,
                  current="changes",
-                 description="Dated, sourced log of how EU member states transpose the Energy Performance of Buildings Directive.")
+                 description="Dated, sourced record of how EU member states transpose the Energy Performance of Buildings Directive.")
 
 
 def country_page(ctx: dict, code: str) -> str:
     name = COUNTRIES[code]
     entries = [e for e in ctx["entries"] if e["country"] == code]
     sources = [s for s in ctx["sources"] if s["country"] == code]
+    if sources:
+        sub = f"{plural(len(entries)).capitalize()} logged. {len(sources)} official page{'' if len(sources) == 1 else 's'} checked daily."
+    else:
+        sub = f"{plural(len(entries)).capitalize()} logged. Its official sources are not watched yet."
     if entries:
-        log = log_html(ctx, entries, "../../")
+        log = log_html(entries, "../../")
     elif sources:
         log = f'<p class="empty">No changes logged for {escape(name)} yet. Its sources are checked daily and reviewed once a week.</p>'
     else:
@@ -215,20 +296,35 @@ def country_page(ctx: dict, code: str) -> str:
         items = "\n".join(
             f'<li><a href="{escape(s["url"], quote=True)}" rel="external noopener">{escape(s["publisher"])}</a>'
             f' ({escape(urlparse(s["url"]).hostname or "")})</li>' for s in sources)
-        watched = f"""<section class="block">
+        watched = f"""<section class="band tint">
+<div class="inner">
 <div class="prose">
 <h2>Pages checked daily</h2>
 <p>A change on one of these pages is reviewed within a week. Changes published elsewhere can be missed.</p>
 <ul>{items}</ul>
 </div>
+</div>
 </section>"""
-    body = f"""<section class="block">
-<h1 class="pagetitle">{escape(name)}</h1>
+    body = f"""{pagehead(name, sub)}
+<section class="band paper">
+<div class="inner">
 {log}
+</div>
 </section>
 {watched}"""
     return shell(ctx, title=f"{name}: EPBD transposition changes | EuroRenovate", body=body, depth=2, current="",
-                 description=f"Sourced log of changes to how {name} transposes the Energy Performance of Buildings Directive.")
+                 description=f"Sourced record of changes to how {name} transposes the Energy Performance of Buildings Directive.")
+
+
+def prose_page(heading: str, sub: str, inner: str) -> str:
+    return f"""{pagehead(heading, sub)}
+<section class="band paper">
+<div class="inner">
+<div class="prose">
+{inner}
+</div>
+</div>
+</section>"""
 
 
 def about_page(ctx: dict) -> str:
@@ -241,9 +337,7 @@ def about_page(ctx: dict) -> str:
     email = str(imprint.get("email") or "").strip()
     contact = (f'Write to <a href="mailto:{escape(email, quote=True)}">{escape(email)}</a>.' if email
                else "A contact address will be listed in the legal notice.")
-    body = f"""<section class="block"><div class="prose">
-<h1>How this works</h1>
-<p>EuroRenovate records dated changes in how EU member states transpose Directive (EU) 2024/1275, the Energy Performance of Buildings Directive. An entry says what happened, when, and quotes a few words from an official page so that you can check it yourself.</p>
+    inner = f"""<p>EuroRenovate records dated changes in how EU member states transpose Directive (EU) 2024/1275, the Energy Performance of Buildings Directive. An entry says what happened, when, and quotes a few words from an official page so that you can check it yourself.</p>
 
 <h2>What is watched</h2>
 <p>A fixed list of official pages is fetched once a day and compared with the previous day. At present the list covers the EU level and {escape(names)}. Each country page names the pages checked for it.</p>
@@ -260,6 +354,7 @@ def about_page(ctx: dict) -> str:
 
 <h2>What this is not</h2>
 <ul>
+<li>It is not an official publication. EuroRenovate is independent and not affiliated with the European Union or any government.</li>
 <li>It is not legal advice and not a summary of what a law requires. Read the source.</li>
 <li>It is not complete. A change published on a page that is not watched will be missed, and most member states are not watched yet.</li>
 <li>Translations are unofficial machine translations, given only to help you decide whether to open the source.</li>
@@ -270,8 +365,8 @@ def about_page(ctx: dict) -> str:
 
 <h2>Feeds</h2>
 <p>All entries are available as an <a href="../feed.xml">Atom feed</a> and as <a href="../entries.json">JSON</a>.</p>
-{repo_line}
-</div></section>"""
+{repo_line}"""
+    body = prose_page("How this works", "What is watched, who writes the entries, and what is checked before anything appears.", inner)
     return shell(ctx, title="How this works | EuroRenovate", body=body, depth=1, current="about",
                  description="How EuroRenovate finds, checks and publishes changes, and what it does not cover.")
 
@@ -285,26 +380,24 @@ def imprint_page(ctx: dict) -> str:
         details = f"""<p>Responsible for this site:</p>
 <address>{e['name']}<br>{e['street']}<br>{e['postcode_city']}<br>{e['country']}</address>
 <p>Email: <a href="mailto:{e['email']}">{e['email']}</a></p>"""
-    body = f"""<section class="block"><div class="prose">
-<h1>Legal notice</h1>
-{details}
+    inner = f"""{details}
 <h2>Content</h2>
-<p>Entries are produced with the help of an AI system and reviewed by a person. They are provided without any guarantee of accuracy or completeness and are not legal advice. Quotes remain the work of the cited authorities.</p>
+<p>EuroRenovate is an independent project and not affiliated with the European Union or any government. Entries are produced with the help of an AI system and reviewed by a person. They are provided without any guarantee of accuracy or completeness and are not legal advice. Quotes remain the work of the cited authorities.</p>
 <h2>Privacy</h2>
 <p>This site sets no cookies, loads nothing from third parties and runs no analytics. Fonts are served from this site. The hosting provider processes your IP address to deliver the pages.</p>
-</div></section>"""
+<h2>Credits</h2>
+<p>Map outlines: Natural Earth, public domain. Typefaces: Cormorant Garamond and Sofia Sans, SIL Open Font License.</p>"""
+    body = prose_page("Legal notice", "", inner)
     return shell(ctx, title="Legal notice | EuroRenovate", body=body, depth=1, current="",
                  description="Legal notice and privacy information for EuroRenovate.")
 
 
 def not_found_page(ctx: dict) -> str:
     base = ctx["site"]["base_url"].rstrip("/")
-    body = f"""<section class="block"><div class="prose">
-<h1>This page does not exist</h1>
-<p>The address may be mistyped, or the entry was corrected and moved. <a href="{base}/">See all changes</a>.</p>
-</div></section>"""
+    inner = f'<p>The address may be mistyped, or the entry was corrected and moved. <a href="{base}/">See all changes</a>.</p>'
     # A 404 page is served from any path, so every address in it is absolute.
-    return shell(ctx, title="Page not found | EuroRenovate", body=body, depth=0, current="",
+    return shell(ctx, title="Page not found | EuroRenovate",
+                 body=prose_page("This page does not exist", "", inner), depth=0, current="",
                  description="Page not found.", root=base + "/")
 
 
@@ -373,7 +466,7 @@ def json_feed(ctx: dict) -> str:
 def build(out: Path, data: Path = common.DATA, release: bool = False) -> list[Path]:
     ctx = load(data)
     ctx["release"] = release
-    ctx["numbers"] = {e["id"]: n for n, e in enumerate(reversed(ctx["entries"]), start=1)}
+    ctx["map"] = json.loads((SITE_SRC / "eu-map.json").read_text(encoding="utf-8"))
     if release:
         missing = missing_imprint(ctx["site"])
         if missing:
