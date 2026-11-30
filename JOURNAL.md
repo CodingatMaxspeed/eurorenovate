@@ -29,3 +29,6 @@ Append-only. Every human intervention and every change to the rules, with the re
   entry is withdrawn from the first pull request because recht.bund.de keeps
   dropping the connection from GitHub's runners, also on retry. It needs
   another official page that states the publication in the Federal Law Gazette.
+- Pull request #1 (three seed entries) merged by Claude on the owner's
+  explicit instruction in chat. The rule that the review run never merges on
+  its own stays in force.
