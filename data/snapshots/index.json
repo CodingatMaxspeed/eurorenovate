@@ -1,0 +1,56 @@
+{
+  "de-bbsr-portal": {
+    "changed_at": "2026-11-30T13:14:14Z",
+    "chars": 6336,
+    "http_status": 200,
+    "sha256": "373eee3e461abe47fd223746dcf8537ebe484c700cc17547dc4170368b43f772",
+    "thin": false
+  },
+  "de-geg-consolidated": {
+    "changed_at": "2026-11-30T13:14:14Z",
+    "chars": 8185,
+    "http_status": 200,
+    "sha256": "4fff93326f31dc1401d3367511bd84f5247a91c026f14ddb1afbe27f0de54d0c",
+    "thin": false
+  },
+  "eu-epbd-directive": {
+    "changed_at": "2026-11-30T13:14:14Z",
+    "chars": 16519,
+    "http_status": 200,
+    "sha256": "641a4d4329d8e734a5c451f65b2debf250abaa2b9545cb9643dca0ad1245e8d0",
+    "thin": false
+  },
+  "eu-nbrp": {
+    "changed_at": "2026-11-30T13:14:14Z",
+    "chars": 10107,
+    "http_status": 200,
+    "sha256": "9107a4900a1736d8aca415a79759fa5993bc78ab8fb6bf2a3fe49d9f7595ee93",
+    "thin": false
+  },
+  "eu-nim-2024-1275": {
+    "changed_at": "2026-11-30T13:14:14Z",
+    "chars": 0,
+    "http_status": 202,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "thin": true
+  },
+  "fr-consultations": {
+    "changed_at": "2026-11-30T13:14:14Z",
+    "chars": 4485,
+    "http_status": 200,
+    "sha256": "607b5d8c92cb1853e9fdd070f473297c3d7fc9b2eca2e7c66e129ddd5bc89f66",
+    "thin": false
+  },
+  "nl-iplo-timeline": {
+    "changed_at": "2026-11-30T13:14:14Z",
+    "chars": 0,
+    "http_status": 200,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "thin": true
+  },
+  "nl-vhn-timeline": {
+    "consecutive_failures": 1,
+    "first_failed_at": "2026-11-30T13:14:14Z",
+    "last_error": "HTTP 404"
+  }
+}
