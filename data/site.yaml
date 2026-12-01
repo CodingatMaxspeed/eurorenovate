@@ -1,10 +1,10 @@
 title: EuroRenovate
 base_url: https://eurorenovate.com
-repository: ""          # public repository URL, shown on the About page once set
+repository: "https://github.com/CodingatMaxspeed/eurorenovate"
 # Legal notice. The release build refuses to run while any of these is empty.
 imprint:
-  name: ""
-  street: ""
-  postcode_city: ""
-  country: ""
-  email: ""
+  name: "Maximilian Seeger"
+  street: "Im Moldengraben 26"
+  postcode_city: "70806 Kornwestheim"
+  country: "Germany"
+  email: "maximilian_seeger@t-online.de"

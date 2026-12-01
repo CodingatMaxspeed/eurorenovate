@@ -380,14 +380,16 @@ def imprint_page(ctx: dict) -> str:
         details = "<p>The legal notice has not been filled in yet. This site is not published.</p>"
     else:
         e = {k: escape(str(imprint[k])) for k in IMPRINT_FIELDS}
-        details = f"""<p>Responsible for this site:</p>
+        details = f"""<p>Information pursuant to § 5 DDG and § 18 MStV. Provider of this site, and responsible for its content within the meaning of § 18 (2) MStV:</p>
 <address>{e['name']}<br>{e['street']}<br>{e['postcode_city']}<br>{e['country']}</address>
 <p>Email: <a href="mailto:{e['email']}">{e['email']}</a></p>"""
     inner = f"""{details}
 <h2>Content</h2>
 <p>EuroRenovate is an independent project and not affiliated with the European Union or any government. Entries are produced with the help of an AI system and reviewed by a person. They are provided without any guarantee of accuracy or completeness and are not legal advice. Quotes remain the work of the cited authorities.</p>
 <h2>Privacy</h2>
-<p>This site sets no cookies, loads nothing from third parties and runs no analytics. Fonts are served from this site. The hosting provider processes your IP address to deliver the pages.</p>
+<p>This site sets no cookies, loads nothing from third parties and runs no analytics. Fonts are served from this site.</p>
+<p>The site is hosted on GitHub Pages, a service of GitHub, Inc., USA. To deliver the pages and protect the service, GitHub processes the IP address of every visitor and may keep it in its server logs.</p>
+<p>The person named above is responsible for this site under data protection law. For any request about your data, write to the email address above.</p>
 <h2>Credits</h2>
 <p>Map outlines: Natural Earth, public domain. Typefaces: Cormorant Garamond and Sofia Sans, SIL Open Font License.</p>"""
     body = prose_page("Legal notice", "", inner)

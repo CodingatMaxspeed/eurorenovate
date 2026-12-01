@@ -48,15 +48,18 @@ official page cannot pass the checks.
     python -m tools.verify_quotes    # find each quote on its source (needs network)
     python -m tools.build_site       # preview build into _site/
 
-## Before going live
+## Publishing
 
-1. Fill in `imprint` in `data/site.yaml`. The release build refuses to run without it.
-2. Make the repository public (GitHub Pages on the free plan needs that) and set
-   `repository` in `data/site.yaml`.
-3. Repository settings, Pages: set the source to "GitHub Actions".
-4. Run the "Publish site" workflow once and check the result on the github.io address.
-5. Point the domain at GitHub Pages (DNS records at the registrar), then set the
-   custom domain in the Pages settings and enable "Enforce HTTPS".
+The "Publish site" workflow builds the release version and deploys it to
+GitHub Pages. It runs on every merge to `main` that changes entries, sources,
+site settings, styles or the build code, and can be started by hand. The
+release build refuses to run while the legal notice in `data/site.yaml` is
+incomplete.
+
+Domain: eurorenovate.com, registered at GoDaddy, pointed at GitHub Pages
+(four A and four AAAA records for the apex, `www` as CNAME to
+`codingatmaxspeed.github.io`). The custom domain is set in the repository's
+Pages settings, not by the CNAME file.
 
 ## Limits
 

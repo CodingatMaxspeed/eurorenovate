@@ -1,11 +1,20 @@
 name: Publish site
 
-# Manual for now. The release build refuses to run until the legal notice in
-# data/site.yaml is complete. Once the pilot is trusted, add a push trigger
-# on main for data/entries/**, site/** and tools/**.
+# Runs when a merge to main changes what the site shows, and on demand.
+# The daily watcher only touches data/snapshots/, so it never triggers this.
+# The release build refuses to run while the legal notice in data/site.yaml
+# is incomplete.
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "data/entries/**"
+      - "data/site.yaml"
+      - "data/sources.yaml"
+      - "site/**"
+      - "tools/**"
 
 permissions:
   contents: read

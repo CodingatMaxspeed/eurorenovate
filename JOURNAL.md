@@ -32,3 +32,12 @@ Append-only. Every human intervention and every change to the rules, with the re
 - Pull request #1 (three seed entries) merged by Claude on the owner's
   explicit instruction in chat. The rule that the review run never merges on
   its own stays in force.
+
+## 2026-12-01
+
+- Owner approved the design (third draft) and the legal notice data. Legal
+  notice extended for § 18 (2) MStV, privacy text names GitHub Pages as host.
+- The scheduled watcher run of 1 December did not happen although the
+  workflow is active. A second daily slot is added and a run started by hand.
+- Publishing now runs automatically on merges that change what the site
+  shows. The human merge stays the approval point.

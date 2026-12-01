@@ -4,8 +4,12 @@ name: Watch sources
 # Deterministic: no language model runs here.
 
 on:
+  # Twice a day: GitHub may skip a scheduled run under load, and a second
+  # slot keeps one missed run from becoming a missed day. A run that finds
+  # nothing new commits nothing.
   schedule:
     - cron: "17 5 * * *"
+    - cron: "43 16 * * *"
   workflow_dispatch:
 
 permissions:
