@@ -4,14 +4,14 @@
     "chars": 6366,
     "content_type": "text/html;charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 11959,
+    "raw_bytes": 11960,
     "sha256": "dea4c07317d49627bd0f177ed1fcf75f918948cbbda15254d8f402a0c75d5bd8",
     "thin": false
   },
   "de-geg-consolidated": {
     "changed_at": "2026-11-30T13:14:14Z",
     "chars": 8185,
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "content_type": "text/html",
     "first_failed_at": "2026-12-01T17:43:47Z",
     "http_status": 200,
@@ -25,7 +25,7 @@
     "chars": 16519,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 24744,
+    "raw_bytes": 24747,
     "sha256": "641a4d4329d8e734a5c451f65b2debf250abaa2b9545cb9643dca0ad1245e8d0",
     "thin": false
   },
@@ -43,7 +43,7 @@
     "chars": 2815,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 9461,
+    "raw_bytes": 9344,
     "sha256": "5861f8391cd1c8a91c11b9fa7d5ee6ddd4d3e31e8728f4f31d892adb7e35a6e7",
     "thin": false
   },
@@ -61,7 +61,7 @@
     "chars": 2554,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 40488,
+    "raw_bytes": 40383,
     "sha256": "527d9b4838bef678ecb88ab486a90a5851934599a011c0d94f199a031c69dc78",
     "thin": false
   }

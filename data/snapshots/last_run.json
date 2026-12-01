@@ -1,8 +1,5 @@
 {
-  "changed": [
-    "de-bbsr-portal",
-    "fr-consultations"
-  ],
+  "changed": [],
   "errors": [
     "de-geg-consolidated"
   ],
@@ -12,7 +9,7 @@
     "fr-consultations",
     "nl-iplo-timeline"
   ],
-  "ran_at": "2026-12-01T17:43:47Z",
+  "ran_at": "2026-12-01T23:47:39Z",
   "sources": 7,
   "thin": []
 }
