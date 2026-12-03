@@ -1,15 +1,15 @@
 {
-  "changed": [],
-  "errors": [
-    "de-geg-consolidated"
+  "changed": [
+    "fr-consultations"
   ],
-  "ok": 6,
+  "errors": [],
+  "ok": 7,
   "pending_review": [
     "de-bbsr-portal",
     "fr-consultations",
     "nl-iplo-timeline"
   ],
-  "ran_at": "2026-12-01T23:47:39Z",
+  "ran_at": "2026-12-03T04:56:25Z",
   "sources": 7,
   "thin": []
 }
