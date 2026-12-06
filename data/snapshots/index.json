@@ -11,7 +11,7 @@
   "de-geg-consolidated": {
     "changed_at": "2026-11-30T13:14:14Z",
     "chars": 8185,
-    "consecutive_failures": 6,
+    "consecutive_failures": 7,
     "content_type": "text/html",
     "first_failed_at": "2026-12-03T18:29:17Z",
     "http_status": 200,
@@ -43,7 +43,7 @@
     "chars": 2658,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 9216,
+    "raw_bytes": 9217,
     "sha256": "5328a77d82829243888262ee0101e491f630ca72893048ab8ab2b7f5d7a2c152",
     "thin": false
   },
