@@ -4,14 +4,14 @@
     "chars": 6366,
     "content_type": "text/html;charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 11962,
+    "raw_bytes": 11961,
     "sha256": "dea4c07317d49627bd0f177ed1fcf75f918948cbbda15254d8f402a0c75d5bd8",
     "thin": false
   },
   "de-geg-consolidated": {
     "changed_at": "2026-11-30T13:14:14Z",
     "chars": 8185,
-    "consecutive_failures": 7,
+    "consecutive_failures": 8,
     "content_type": "text/html",
     "first_failed_at": "2026-12-03T18:29:17Z",
     "http_status": 200,
@@ -25,7 +25,7 @@
     "chars": 16519,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 24746,
+    "raw_bytes": 24745,
     "sha256": "641a4d4329d8e734a5c451f65b2debf250abaa2b9545cb9643dca0ad1245e8d0",
     "thin": false
   },
@@ -34,7 +34,7 @@
     "chars": 10107,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 22859,
+    "raw_bytes": 22860,
     "sha256": "9107a4900a1736d8aca415a79759fa5993bc78ab8fb6bf2a3fe49d9f7595ee93",
     "thin": false
   },
@@ -43,17 +43,17 @@
     "chars": 2658,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 9217,
+    "raw_bytes": 9093,
     "sha256": "5328a77d82829243888262ee0101e491f630ca72893048ab8ab2b7f5d7a2c152",
     "thin": false
   },
   "nl-iplo-timeline": {
-    "changed_at": "2026-12-04T23:32:05Z",
-    "chars": 9663,
+    "changed_at": "2026-12-07T16:56:29Z",
+    "chars": 9666,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 15325,
-    "sha256": "20b5d005e264a53f30926bc422c747d88b48f2d304fe31cfffef3cb152010062",
+    "raw_bytes": 15354,
+    "sha256": "033f6cf3c9e9044c126e3e6ee24a3ba9000aef05281023319e5527075fe967ba",
     "thin": false
   },
   "nl-vhn-epbd": {
@@ -61,7 +61,7 @@
     "chars": 2554,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 40493,
+    "raw_bytes": 40471,
     "sha256": "527d9b4838bef678ecb88ab486a90a5851934599a011c0d94f199a031c69dc78",
     "thin": false
   }
