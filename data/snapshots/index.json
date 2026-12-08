@@ -11,7 +11,7 @@
   "de-geg-consolidated": {
     "changed_at": "2026-11-30T13:14:14Z",
     "chars": 8185,
-    "consecutive_failures": 8,
+    "consecutive_failures": 9,
     "content_type": "text/html",
     "first_failed_at": "2026-12-03T18:29:17Z",
     "http_status": 200,
@@ -25,7 +25,7 @@
     "chars": 16519,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 24745,
+    "raw_bytes": 24756,
     "sha256": "641a4d4329d8e734a5c451f65b2debf250abaa2b9545cb9643dca0ad1245e8d0",
     "thin": false
   },
@@ -34,17 +34,17 @@
     "chars": 10107,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 22860,
+    "raw_bytes": 22863,
     "sha256": "9107a4900a1736d8aca415a79759fa5993bc78ab8fb6bf2a3fe49d9f7595ee93",
     "thin": false
   },
   "fr-consultations": {
-    "changed_at": "2026-12-05T22:50:50Z",
-    "chars": 2658,
+    "changed_at": "2026-12-08T05:26:26Z",
+    "chars": 2675,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 9093,
-    "sha256": "5328a77d82829243888262ee0101e491f630ca72893048ab8ab2b7f5d7a2c152",
+    "raw_bytes": 9043,
+    "sha256": "83a5d30ebe5e04cc564a9d665b18cf728696565a85d56bc1bd6a8e8be396ba4f",
     "thin": false
   },
   "nl-iplo-timeline": {
@@ -52,7 +52,7 @@
     "chars": 9666,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 15354,
+    "raw_bytes": 15361,
     "sha256": "033f6cf3c9e9044c126e3e6ee24a3ba9000aef05281023319e5527075fe967ba",
     "thin": false
   },
@@ -61,7 +61,7 @@
     "chars": 2554,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 40471,
+    "raw_bytes": 40477,
     "sha256": "527d9b4838bef678ecb88ab486a90a5851934599a011c0d94f199a031c69dc78",
     "thin": false
   }
