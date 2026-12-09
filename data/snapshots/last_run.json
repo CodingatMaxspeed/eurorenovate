@@ -1,19 +1,17 @@
 {
   "changed": [
-    "fr-consultations",
-    "nl-iplo-timeline"
+    "fr-consultations"
   ],
   "errors": [
-    "de-geg-consolidated",
-    "eu-epbd-directive"
+    "de-geg-consolidated"
   ],
-  "ok": 5,
+  "ok": 6,
   "pending_review": [
     "de-bbsr-portal",
     "fr-consultations",
     "nl-iplo-timeline"
   ],
-  "ran_at": "2026-12-08T16:38:26Z",
+  "ran_at": "2026-12-09T02:08:40Z",
   "sources": 7,
   "thin": []
 }
