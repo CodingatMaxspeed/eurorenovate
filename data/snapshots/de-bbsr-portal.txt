@@ -65,6 +65,10 @@ Kontrolle von Energieausweisen
 Auslegungen
 Technische Regeln
 Verweisungen im GModG
+Bemessungsregeln
+Berechnungsregeln
+Regeln zur Definition
+Regeln für Prüfung und Inspektion
 Hintergrundwissen Technische Regeln und Normung
 Regelungen zum Mieterschutz
 Heizkostenverordnung

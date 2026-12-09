@@ -1,5 +1,6 @@
 {
   "changed": [
+    "de-bbsr-portal",
     "fr-consultations"
   ],
   "errors": [
@@ -11,7 +12,7 @@
     "fr-consultations",
     "nl-iplo-timeline"
   ],
-  "ran_at": "2026-12-09T02:08:40Z",
+  "ran_at": "2026-12-09T18:54:52Z",
   "sources": 7,
   "thin": []
 }
