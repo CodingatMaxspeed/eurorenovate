@@ -1,5 +1,6 @@
 {
   "changed": [
+    "eu-nbrp",
     "fr-consultations"
   ],
   "errors": [
@@ -8,10 +9,11 @@
   "ok": 6,
   "pending_review": [
     "de-bbsr-portal",
+    "eu-nbrp",
     "fr-consultations",
     "nl-iplo-timeline"
   ],
-  "ran_at": "2026-12-11T08:13:56Z",
+  "ran_at": "2026-12-11T21:55:23Z",
   "sources": 7,
   "thin": []
 }
