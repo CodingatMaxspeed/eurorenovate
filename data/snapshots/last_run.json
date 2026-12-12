@@ -1,8 +1,5 @@
 {
-  "changed": [
-    "eu-nbrp",
-    "fr-consultations"
-  ],
+  "changed": [],
   "errors": [
     "de-geg-consolidated"
   ],
@@ -13,7 +10,7 @@
     "fr-consultations",
     "nl-iplo-timeline"
   ],
-  "ran_at": "2026-12-11T21:55:23Z",
+  "ran_at": "2026-12-12T08:27:29Z",
   "sources": 7,
   "thin": []
 }
