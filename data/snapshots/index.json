@@ -4,14 +4,14 @@
     "chars": 6457,
     "content_type": "text/html;charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 12078,
+    "raw_bytes": 12077,
     "sha256": "dca44689ff46407caf592145969471b731acfe344a51bc512bbe9676dcb9f75f",
     "thin": false
   },
   "de-geg-consolidated": {
     "changed_at": "2026-11-30T13:14:14Z",
     "chars": 8185,
-    "consecutive_failures": 13,
+    "consecutive_failures": 14,
     "content_type": "text/html",
     "first_failed_at": "2026-12-16T01:06:20Z",
     "http_status": 200,
@@ -39,12 +39,12 @@
     "thin": false
   },
   "fr-consultations": {
-    "changed_at": "2026-12-21T12:55:08Z",
-    "chars": 3213,
+    "changed_at": "2026-12-21T23:15:59Z",
+    "chars": 3214,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 9365,
-    "sha256": "738f77824f6a14178f74c2dd809ffa980dd315c72c18c1489d3f5e8929c2be11",
+    "raw_bytes": 9321,
+    "sha256": "3b1803df85a7f1f728d745fcaaead27ece08c944eb510d52666659585f5e3973",
     "thin": false
   },
   "nl-iplo-timeline": {
@@ -52,7 +52,7 @@
     "chars": 9200,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 15129,
+    "raw_bytes": 15136,
     "sha256": "c4ef4f4591c72f6350301214df08dd5099f0179fe71f53b6f7488106f30ce857",
     "thin": false
   },
@@ -61,7 +61,7 @@
     "chars": 2554,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 40769,
+    "raw_bytes": 40767,
     "sha256": "527d9b4838bef678ecb88ab486a90a5851934599a011c0d94f199a031c69dc78",
     "thin": false
   }
