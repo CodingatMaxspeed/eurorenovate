@@ -4,7 +4,7 @@
     "chars": 6501,
     "content_type": "text/html;charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 12222,
+    "raw_bytes": 12223,
     "sha256": "08a4bfc1a24cacc78670a22a99714331ad9306749eb88811b05273f90af5bbe3",
     "thin": false
   },
@@ -22,7 +22,7 @@
     "chars": 16519,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 24822,
+    "raw_bytes": 24828,
     "sha256": "641a4d4329d8e734a5c451f65b2debf250abaa2b9545cb9643dca0ad1245e8d0",
     "thin": false
   },
@@ -31,7 +31,7 @@
     "chars": 10425,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 23260,
+    "raw_bytes": 23259,
     "sha256": "7c8cda351cd2a38dd7a352dc6dfee6171fa79a72ba0224118b1cc9dc0accbc3c",
     "thin": false
   },
@@ -40,7 +40,7 @@
     "chars": 2898,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 9325,
+    "raw_bytes": 9311,
     "sha256": "82f1080397847ba628657d619ac3bed0e6846305bceb8ec71c025604fc416e01",
     "thin": false
   },
@@ -49,7 +49,7 @@
     "chars": 9200,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 15129,
+    "raw_bytes": 68436,
     "sha256": "c4ef4f4591c72f6350301214df08dd5099f0179fe71f53b6f7488106f30ce857",
     "thin": false
   },
@@ -58,7 +58,7 @@
     "chars": 2554,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 40792,
+    "raw_bytes": 40796,
     "sha256": "527d9b4838bef678ecb88ab486a90a5851934599a011c0d94f199a031c69dc78",
     "thin": false
   }
