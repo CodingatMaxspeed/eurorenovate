@@ -31,7 +31,7 @@
     "chars": 10425,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 23259,
+    "raw_bytes": 23260,
     "sha256": "7c8cda351cd2a38dd7a352dc6dfee6171fa79a72ba0224118b1cc9dc0accbc3c",
     "thin": false
   },
@@ -40,7 +40,7 @@
     "chars": 2898,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 9311,
+    "raw_bytes": 9306,
     "sha256": "82f1080397847ba628657d619ac3bed0e6846305bceb8ec71c025604fc416e01",
     "thin": false
   },
@@ -58,7 +58,7 @@
     "chars": 2554,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 40796,
+    "raw_bytes": 40790,
     "sha256": "527d9b4838bef678ecb88ab486a90a5851934599a011c0d94f199a031c69dc78",
     "thin": false
   }
