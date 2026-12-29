@@ -11,8 +11,11 @@
   "de-geg-consolidated": {
     "changed_at": "2026-11-30T13:14:14Z",
     "chars": 8185,
+    "consecutive_failures": 1,
     "content_type": "text/html",
+    "first_failed_at": "2026-12-29T13:28:55Z",
     "http_status": 200,
+    "last_error": "URLError: <urlopen error timed out>",
     "raw_bytes": 6117,
     "sha256": "4fff93326f31dc1401d3367511bd84f5247a91c026f14ddb1afbe27f0de54d0c",
     "thin": false
@@ -29,22 +32,19 @@
   "eu-nbrp": {
     "changed_at": "2026-12-11T21:55:23Z",
     "chars": 10425,
-    "consecutive_failures": 1,
     "content_type": "text/html; charset=utf-8",
-    "first_failed_at": "2026-12-29T00:48:05Z",
     "http_status": 200,
-    "last_error": "HTTP 429",
     "raw_bytes": 23259,
     "sha256": "7c8cda351cd2a38dd7a352dc6dfee6171fa79a72ba0224118b1cc9dc0accbc3c",
     "thin": false
   },
   "fr-consultations": {
-    "changed_at": "2026-12-29T00:48:05Z",
-    "chars": 3582,
+    "changed_at": "2026-12-29T13:28:55Z",
+    "chars": 3583,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 9476,
-    "sha256": "0a87e987b142d5390ec14fc3ca2ff8519a1373d34f5c356cc328f039005b8170",
+    "raw_bytes": 9481,
+    "sha256": "6ddacd04fdf145650df1b0dce53bb56071f1906b754bbfa0d0c08007731fa573",
     "thin": false
   },
   "nl-iplo-timeline": {
@@ -52,7 +52,7 @@
     "chars": 9200,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 15136,
+    "raw_bytes": 15129,
     "sha256": "c4ef4f4591c72f6350301214df08dd5099f0179fe71f53b6f7488106f30ce857",
     "thin": false
   },
@@ -61,7 +61,7 @@
     "chars": 2554,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 40788,
+    "raw_bytes": 40853,
     "sha256": "527d9b4838bef678ecb88ab486a90a5851934599a011c0d94f199a031c69dc78",
     "thin": false
   }
