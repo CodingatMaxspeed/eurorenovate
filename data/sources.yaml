@@ -54,187 +54,63 @@ sources:
     note: Public consultations on draft decrees. Broad and noisy; to be replaced by a narrower page once one is found.
     checked: true
 
-  - id: eu-zeb
-    country: EU
-    publisher: probe
-    url: https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive/zero-emission-buildings_en
 
-  - id: eu-solar
-    country: EU
-    publisher: probe
-    url: https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive/solar-energy-buildings_en
-
-  - id: eu-infringement-october
-    country: EU
-    publisher: probe
-    url: https://energy.ec.europa.eu/news/october-infringements-package-key-decisions-energy-2026-10-01_en
-
-  - id: at-oib
-    country: AT
-    publisher: probe
-    url: https://www.oib.or.at/
-
-  - id: at-parlament-me78
-    country: AT
-    publisher: probe
-    url: https://www.parlament.gv.at/gegenstand/XXVIII/ME/78
-
-  - id: at-ris-wien
-    country: AT
-    publisher: probe
-    url: https://www.ris.bka.gv.at/Dokumente/Landesnormen/LWI40018252/Anlage_13.pdf
-
-  - id: at-ris-tirol
-    country: AT
-    publisher: probe
-    url: https://www.ris.bka.gv.at/Dokumente/LgblAuth/LGBLA_TI_20260715_59/Anlage_59_TBV2026_Anlage6_KM.pdf
-
-  - id: be-vlaanderen-decision
-    country: BE
-    publisher: probe
-    url: https://www.vlaanderen.be/Decision/6A54E7F01250536B6925DC28
-
-  - id: be-vlaanderen-epbpedia
-    country: BE
-    publisher: probe
-    url: https://www.vlaanderen.be/epb-pedia/epb-beleid/klimaatbeleid/europese-richtlijn
-
-  - id: be-wallonie
-    country: BE
-    publisher: probe
-    url: https://energie.wallonie.be/
-
-  - id: cz-mpo
+  - id: cz-aktuality
     country: CZ
     publisher: probe
-    url: https://mpo.gov.cz/cz/rozcestnik/pro-media/tiskove-zpravy/
+    url: https://mpo.gov.cz/cz/energetika/energeticka-ucinnost/aktuality/
 
-  - id: dk-ens
-    country: DK
+  - id: cz-novela
+    country: CZ
     publisher: probe
-    url: https://ens.dk/forsyning-og-forbrug/byggeri-og-renovering
+    url: https://mpo.gov.cz/cz/rozcestnik/pro-media/tiskove-zpravy/novela-zakona-o-hospodareni-energii-nastavi-predvidatelna-pravidla-pro-budoucnost--294670/
 
-  - id: dk-sbst-eu
-    country: DK
-    publisher: probe
-    url: https://www.sbst.dk/byggeri/helhedsorienteret-bygningsreglement/tids-og-handlingsplan/nye-regler-skal-udvikles-i-samspil-med-eu-regulering
-
-  - id: dk-sbst-method
-    country: DK
-    publisher: probe
-    url: https://www.sbst.dk/materialer/2026/metode-for-beregning-af-bygningers-energimaessige-ydeevne-epbd
-
-  - id: es-miteco-epbd
-    country: ES
-    publisher: probe
-    url: https://www.miteco.gob.es/es/energia/eficiencia/epbd2024.html
-
-  - id: es-miteco-participacion
-    country: ES
-    publisher: probe
-    url: https://www.miteco.gob.es/es/energia/participacion.html
-
-  - id: es-k792
-    country: ES
-    publisher: probe
-    url: https://www.miteco.gob.es/es/energia/participacion/2026/detalle-participacion-publica-k-792.html
-
-  - id: es-k828
-    country: ES
-    publisher: probe
-    url: https://www.miteco.gob.es/es/energia/participacion/2026/detalle-participacion-publica-k-828.html
-
-  - id: fi-ym-epbd
-    country: FI
-    publisher: probe
-    url: https://ym.fi/rakennusten-energiatehokkuusdirektiivin-uudistus
-
-  - id: fi-eduskunta
-    country: FI
-    publisher: probe
-    url: https://www.eduskunta.fi/asiat-ja-aanestykset/valtiopaivaasiat/HE%20164%2F2026%20vp
-
-  - id: fi-ym-bill
-    country: FI
-    publisher: probe
-    url: https://ym.fi/-/hallitus-esittaa-uutta-rakennusten-energiatehokkuuslakia
-
-  - id: fi-ym-decrees
-    country: FI
-    publisher: probe
-    url: https://ym.fi/-/rakennuksissa-kaytettavien-energiamuotojen-kertoimia-seka-uudis-ja-korjausrakentamista-koskevat-asetukset-annettu
-
-  - id: ie-seai
-    country: IE
-    publisher: probe
-    url: https://www.seai.ie/ber/new-simplified-scale
-
-  - id: ie-si168
-    country: IE
-    publisher: probe
-    url: https://www.irishstatutebook.ie/eli/2026/si/168/made/en/print
-
-  - id: ie-si195
-    country: IE
-    publisher: probe
-    url: https://www.irishstatutebook.ie/eli/2026/si/195/made/en/print
-
-  - id: ie-gov
-    country: IE
-    publisher: probe
-    url: https://www.gov.ie/en/department-of-housing-local-government-and-heritage/press-releases/simplified-building-energy-ratings-ber-for-residential-properties-to-be-introduced-from-may-2026/
-
-  - id: it-mase
+  - id: it-senato-486
     country: IT
     publisher: probe
-    url: https://www.mase.gov.it/portale/web/guest/-/energia-pichetto-rendere-sistema-italiano-meno-esposto-a-volatilita-essenziale-flessibilita-contrattata-con-ue
+    url: https://www.senato.it/service/PDF/PDFServer/DF/451098.pdf
 
-  - id: it-camera-dossier
-    country: IT
+  - id: fi-vn-decision
+    country: FI
     publisher: probe
-    url: https://documenti.camera.it/leg19/dossier/pdf/Am0113.pdf
+    url: https://valtioneuvosto.fi/paatokset/paatos?decisionId=6993
 
-  - id: pl-gov-epbd
+  - id: fi-vn-news
+    country: FI
+    publisher: probe
+    url: https://valtioneuvosto.fi/-/1410903/rakennusten-energiatehokkuusdirektiivin-kansallinen-toimeenpano-loppusuoralla
+
+  - id: fi-eduskunta-pdf
+    country: FI
+    publisher: probe
+    url: https://www.eduskunta.fi/FI/vaski/EduskunnanVastaus/Documents/EV_176+2026.pdf
+
+  - id: ie-si-2027
+    country: IE
+    publisher: probe
+    url: https://www.irishstatutebook.ie/eli/2027/si/
+
+  - id: ie-si-2026
+    country: IE
+    publisher: probe
+    url: https://www.irishstatutebook.ie/eli/2026/si/
+
+  - id: at-parl-476
+    country: AT
+    publisher: probe
+    url: https://www.parlament.gv.at/gegenstand/XXVIII/I/476
+
+  - id: pl-isap
     country: PL
     publisher: probe
-    url: https://www.gov.pl/web/rozwoj-technologia/dyrektywa-w-sprawie-charakterystyki-energetycznej-budynkow-epbd
+    url: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20140001200
 
-  - id: pl-sejm-reply
+  - id: pl-eli
     country: PL
     publisher: probe
-    url: https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTDW3J45/i18087-o1.pdf
+    url: https://api.sejm.gov.pl/eli/acts/DU/2014/1200/references
 
-  - id: pt-dre
-    country: PT
+  - id: eu-infringement-march
+    country: EU
     publisher: probe
-    url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2020-150571263
-
-  - id: pt-dgeg
-    country: PT
-    publisher: probe
-    url: https://www.dgeg.gov.pt/pt/areas-setoriais/energia/eficiencia-energetica/edificios/
-
-  - id: se-boverket-epbd
-    country: SE
-    publisher: probe
-    url: https://www.boverket.se/epbd
-
-  - id: se-boverket-done
-    country: SE
-    publisher: probe
-    url: https://www.boverket.se/sv/om-boverket/boverkets-uppdrag-och-styrning/aktuella-uppdrag/avslutade-uppdrag/direktiv-for-byggnaders-energiprestanda/
-
-  - id: se-boverket-news
-    country: SE
-    publisher: probe
-    url: https://www.boverket.se/sv/energideklaration/nyheter-i-energideklarationshandboken/energihushallning-och-energideklaration/
-
-  - id: sk-law-246
-    country: SK
-    publisher: probe
-    url: https://static.slov-lex.sk/static/SK/ZZ/2026/246/20270101.portal
-
-  - id: sk-law-555
-    country: SK
-    publisher: probe
-    url: https://static.slov-lex.sk/static/SK/ZZ/2005/555/
+    url: https://energy.ec.europa.eu/news/march-infringements-package-key-decisions-energy-2026-03-11_en
