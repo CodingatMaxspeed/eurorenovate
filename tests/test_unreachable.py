@@ -44,6 +44,10 @@ class Unreachable(unittest.TestCase):
                                            "https://b.example/": ["y" * 900]})
         self.assertEqual((len(calls), summary["errors"]), (2, ["a"]))
 
+    def test_reordered_list_is_no_change(self):
+        self.assertEqual(watch.in_any_order("b\n  a\n\n"), watch.in_any_order("a\nb\n"))
+        self.assertNotEqual(watch.in_any_order("a\nb\n"), watch.in_any_order("a\nb\nc\n"))
+
 
 if __name__ == "__main__":
     unittest.main()
