@@ -1,16 +1,22 @@
 {
   "changed": [],
   "errors": [
-    "de-geg-consolidated"
+    "at-ris-tirol",
+    "be-wallonie",
+    "de-geg-consolidated",
+    "fi-ym-bill",
+    "fi-ym-decrees",
+    "fi-ym-epbd",
+    "ie-gov",
+    "ie-seai",
+    "pl-gov-epbd"
   ],
-  "ok": 6,
-  "pending_review": [
-    "de-bbsr-portal",
-    "eu-nbrp",
-    "fr-consultations",
-    "nl-iplo-timeline"
-  ],
-  "ran_at": "2027-01-01T13:36:54Z",
-  "sources": 7,
-  "thin": []
+  "ok": 35,
+  "pending_review": [],
+  "ran_at": "2027-01-01T20:57:37Z",
+  "sources": 44,
+  "thin": [
+    "fi-eduskunta",
+    "pt-dre"
+  ]
 }

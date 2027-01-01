@@ -1,0 +1,3077 @@
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+1 von 34
+Anlage 13
+Österreichisches Institut für Bautechnik
+OIB-330.6-138/25
+OIB-Richtlinie 6
+Oia -Richtlinie 6
+Energieeinsparung und Wärmeschutz
+Ausgabe: September 2025
+0
+Vorbemerkungen........................................................................................................................................ 2
+1
+Begriffsbestimmungen................................................................................................................................ 2
+2
+Allgemeine Bestimmungen......................................................................................................................... 2
+3
+Gebäudekategorien.................................................................................................................................... 3
+4
+Anforderungen an das Gebäude................................................................................................................ 4
+5
+Mindestvorgaben – Schwellenwerte nach Artikel 9 (1) der Richtlinie (EU) 2024/1275............................ 13
+6
+Ausweis über die Gesamtenergieeffizienz (Energieausweis) .................................................................. 14
+7
+Konversionsfaktoren (ex-ante-Ermittlung)................................................................................................ 15
+8
+Referenzausstattungen ............................................................................................................................ 15
+Anhang ............................................................................................................................................................ 20
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 1 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+0
+OIB-330.6-138/25
+2 von 34
+OIB-Richtlinie 6
+Vorbemerkungen
+Diese OIB-Richtlinie setzt wesentliche Teile der Richtlinie (EU) 2024/1275 des Europäischen Parlaments und des Rates vom 24. April 2024 über die Gesamtenergieeffizienz von Gebäuden (Neufassung) um.
+Die zitierten Normen und sonstigen technischen Regelwerke gelten in der im Dokument „OIBRichtlinien – Zitierte Normen und sonstige technische Regelwerke“ angeführten Fassung.
+Von den Anforderungen dieser OIB-Richtlinie kann entsprechend den jeweiligen landesrechtlichen
+Bestimmungen abgewichen werden, wenn vom Bauwerber nachgewiesen wird, dass das gleiche
+Schutzniveau wie bei Anwendung der Richtlinie erreicht wird.
+1
+Begriffsbestimmungen
+Es gelten die Begriffsbestimmungen des Dokumentes „OIB-Richtlinien – Begriffsbestimmungen“.
+2
+Allgemeine Bestimmungen
+2.1
+Anwendungsbereich
+Die gegenständliche Richtlinie legt grundsätzlich die Anforderungen an die Energieeinsparung und
+den Wärmeschutz für konditionierte Gebäude fest. Punkt 2.3 enthält reduzierte Anforderungen an
+die jeweils genannten Gebäude oder Gebäudeteile.
+2.2
+Gebäude oder Gebäudeteile ohne Anforderungen
+Für folgende Gebäude oder Gebäudeteile gelten keine Anforderungen gemäß dieser Richtlinie und
+ein Energieausweis ist nicht erforderlich:
+a) Gebäude, die sich im Eigentum der öffentlichen Hand befinden und Zwecken der nationalen
+Verteidigung dienen, mit Ausnahme von Einzelunterkünften oder Bürogebäuden der Streitkräfte
+und des sonstigen Personals nationaler Verteidigungsbehörden;
+b) Gebäude, die für Gottesdienste und religiöse Zwecke genutzt werden;
+c) Provisorische Gebäude mit einer Nutzungsdauer bis einschließlich zwei Jahren, Industrieanlagen, Werkstätten und landwirtschaftliche Nutzgebäude mit niedrigem Energiebedarf sowie
+landwirtschaftliche Nutzgebäude, die in einem Sektor genutzt werden, auf den ein nationales
+sektorspezifisches Abkommen über die Gesamtenergieeffizienz Anwendung findet, sowie Gebäude die nur frostfrei gehalten werden oder Gebäude für Betriebsanlagen, bei denen jeweils
+der überwiegende Anteil der Energie für die Raumheizung und Raumkühlung durch Abwärme
+abgedeckt wird, die unmittelbar in diesen Betriebsanlagen entsteht;
+d) Wohngebäude, die weniger als vier Monate jährlich genutzt werden oder werden sollen, oder alternativ Wohngebäude, die für eine begrenzte jährliche Dauer genutzt werden oder werden sollen und deren zu erwartender Energieverbrauch weniger als 25 % des zu erwartenden Energieverbrauchs bei ganzjähriger Nutzung beträgt. Dies gilt jedenfalls als erfüllt für Wohngebäude,
+die zwischen 1. November und 31. März an nicht mehr als 31 Tagen genutzt werden.
+In Gebäuden benötigte Prozessenergie ist nicht Gegenstand dieser Richtlinie. Unter Prozessenergie wird jene Energie verstanden, die dazu dient, andere Energiebedürfnisse zu befriedigen als die
+Konditionierung von Räumen für die Nutzung durch Personen (z.B. Konditionierung von Ställen,
+Kühlung von Technikräumen, Beheizung von Glashäusern, Beförderungsmittel wie z.B. Aufzüge,
+Rolltreppen) sowie Energieaufwendungen für den Betrieb von Betriebsküchen, Labors etc.
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 2 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+OIB-330.6-138/25
+2.3
+Gebäude oder Gebäudeteile mit reduzierten Anforderungen
+2.3.1
+Offiziell geschützte Gebäude
+3 von 34
+OIB-Richtlinie 6
+Für Gebäude oder Gebäudeteile, die als Teil eines ausgewiesenen Umfelds oder aufgrund ihres
+besonderen architektonischen oder historischen Wertes offiziell geschützt sind, gelten die Anforderungen dieser Richtlinie nur, soweit die Einhaltung dieser Anforderungen keine unannehmbare
+Veränderung ihrer Eigenart oder ihrer äußeren Erscheinung bedeuten würde. Das Erfordernis der
+Ausstellung eines Energieausweises bleibt davon unberührt; diese Gebäude sind auch von den
+Schwellenwerten gemäß Punkt 5 ausgenommen.
+2.3.2
+Sonstige konditionierte Gebäude oder Gebäudeteile
+Für Sonstige konditionierte Gebäude oder Gebäudeteile entsprechend der Gebäudekategorie 13
+gemäß Punkt 3 gelten bei Neubau und Renovierung nur die Anforderungen gemäß Punkt 4.5.5
+und ein Energieausweis ist erforderlich. Bezüglich des gebäudetechnischen Systems sind für den
+Neubau die Anforderungen gemäß Punkt 4.9.5 bzw. bei größerer Renovierung gemäß Punkt 4.9.6
+einzuhalten. Das Solargebot gemäß Punkt 4.10 ist einzuhalten.
+2.3.3
+Frei stehende Gebäude mit einer konditionierten Netto-Grundfläche von weniger als 50 m²
+Für frei stehende Gebäude mit einer konditionierten Netto-Grundfläche von weniger als 50 m² gelten bei Neubau und Renovierung nur die Anforderungen gemäß Punkt 4.5.5 und ein Energieausweis ist nicht erforderlich. Die Anforderungen an das gebäudetechnische System sind für den Neubau die Anforderungen gemäß Punkt 4.9.5 bzw. bei größerer Renovierung gemäß Punkt 4.9.6 einzuhalten. Es besteht kein Solargebot gemäß Punkt 4.10; diese Gebäude sind auch von den
+Schwellenwerten gemäß Punkt 5 ausgenommen.
+3
+Gebäudekategorien
+Es ist zwischen den folgenden Gebäudekategorien zu unterscheiden:
+Wohngebäude (WG):
+1) Wohngebäude mit einer oder zwei Nutzungseinheiten
+2) Wohngebäude mit drei bis zehn Nutzungseinheiten
+3) Wohngebäude mit elf und mehr Nutzungseinheiten
+Nicht-Wohngebäude (NWG):
+4) Bürogebäude
+5) Bildungseinrichtungen
+6) Krankenhäuser
+7) Heime
+8) Beherbergungsbetriebe
+9) Gaststätten
+10) Veranstaltungsstätten und Mehrzweckgebäude
+11) Sportstätten
+12) Verkaufsstätten
+Sonstige Arten Energie verbrauchender Gebäude (SKG):
+13) Sonstige konditionierte Gebäude
+Für Wohngebäude (WG) und Nicht-Wohngebäude (NWG) stehen normative Nutzungsprofile zur
+Verfügung.
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 3 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+OIB-330.6-138/25
+4 von 34
+OIB-Richtlinie 6
+Die Zuordnung zu einer der Gebäudekategorien erfolgt anhand der überwiegenden Nutzung,
+sofern andere Nutzungen jeweils 250 m² Netto-Grundfläche nicht überschreiten. Zu diesem Zweck
+kann die Netto-Grundfläche (NGF) aus der Brutto-Grundfläche (BGF) mit einem Umrechnungsfaktor von 0,80 (NGF = 0,80 × BGF) ermittelt werden. Wenn für eine Nutzung 250 m² NettoGrundfläche überschritten werden, ist
+• eine Teilung des Gebäudes und eine Zuordnung der einzelnen Gebäudeteile zu den oben angeführten Gebäudekategorien durchzuführen oder
+• das gesamte Gebäude für die verschiedenen Kategorien mehrmals zu berechnen.
+In beiden Fällen erfolgt die Überprüfung der Anforderung in Abhängigkeit von der Gebäudekategorie getrennt.
+4
+Anforderungen an das Gebäude
+4.1
+Allgemeines
+Der Nachweis über die Einhaltung der Anforderungen dieser Richtlinie an Gebäude oder Gebäudeteile erfolgt anhand von Energiekennzahlen und ergänzenden Angaben. Die Ermittlung der Energiekennzahlen zum Nachweis der Anforderungen gemäß Punkt 4.4 dieser Richtlinie erfolgt auf
+Grundlage des Referenzklimas. Die Berechnung der Energiekennzahlen hat gemäß OIB-Leitfaden
+„Energietechnisches Verhalten von Gebäuden“ zu erfolgen. Bei der Gegenüberstellung sämtlicher
+ermittelter Energiekennzahlen mit den Anforderungswerten sind diese in gleicher Weise zu runden.
+Wenn bei größeren Renovierungen oder bei Einzelmaßnahmen bautechnische oder baurechtliche
+Gründe einer Erfüllung der Anforderungen entgegenstehen, ändern sich die Anforderungen in diesem Ausmaß.
+4.2
+Niedrigstenergiegebäude (nstEG)
+In Umsetzung der Richtlinie 2010/31/EU des Europäischen Parlaments und des Rates vom 19. Mai
+2010 über die Gesamtenergieeffizienz von Gebäuden (in der Fassung der Richtlinie
+(EU) 2018/844 des Europäischen Parlaments und des Rates vom 30. Mai 2018 zur Änderung der
+Richtlinie 2010/31/EU über die Gesamtenergieeffizienz von Gebäuden und der Richtlinie
+2012/27/EU über Energieeffizienz) ist ein Niedrigstenergiegebäude ein Gebäude, das die Ergebnisse aus dem OIB-Dokument zum Nachweis der Kostenoptimalität der Anforderungen der OIB-RL
+6 gemäß Artikel 5 zu 2010/31/EU vom 30.01.2024 erfüllt. Neubauten oder größere Renovierungen
+eines Gebäudes, die die Anforderungen dieser Richtlinie einhalten, erfüllen die Anforderungen an
+ein Niedrigstenergiegebäude gemäß der Richtlinie (EU) 2024/1275. Für alle früheren Ausgaben
+der OIB-Richtlinie 6 gilt dies analog, wenn für Neubau oder größere Renovierung jeweils die Anforderungs-Stufe ab dem Jahr 2021 erfüllt ist.
+Gebäude, bei denen in begründeten Ausnahmefällen eine Kosten-Nutzen-Analyse über deren geschätzte wirtschaftliche Lebensdauer negativ ausfällt und die somit das kostenoptimale Niveau
+nicht erreichen, müssen die Anforderungen an Niedrigstenergiegebäude nicht einhalten.
+4.3
+Nullemissionsgebäude (NEG)
+Ein Nullemissionsgebäude darf an seinem Standort keine betriebsbedingten Treibhausgasemissionen aus fossilen Brennstoffen verursachen. Ein Nullemissionsgebäude muss, sofern dies wirtschaftlich und technisch realisierbar ist, in der Lage sein, auf externe Signale zu reagieren und seinen Energieverbrauch bzw. seine Energieerzeugung oder -speicherung anzupassen.
+In Umsetzung der Richtlinie (EU) 2024/1275 ist ein Nullemissionsgebäude ein Gebäude, das einen
+unter Referenzklimabedingungen maximal zulässigen Endenergiebedarf EEBzul,RK einhält oder unterschreitet. Zum Zeitpunkt der Ermittlung muss der zugehörige totale Primärenergiebedarf
+PEBzul,RK ebenfalls eingehalten oder unterschritten werden (Dies ist bei Erfüllung des maximal zulässigen Endenergiebedarf automatisch erfüllt, zumal der maximal zulässige totale Primärenergiebedarf aufbauend auf dem maximal zulässigen Endenergiebedarf ermittelt wird.)
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 4 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+5 von 34
+OIB-330.6-138/25
+OIB-Richtlinie 6
+Neubauten oder größere Renovierungen eines Gebäudes, müssen ab dem 1.1.2030 die Anforderungen gemäß Punkt 4.4 einhalten und das gebäudetechnische System muss Punkt 4.9.5 oder
+Punkt 4.9.6 erfüllen. Damit werden die Anforderungen an ein Nullemissionsgebäude gemäß der
+Richtlinie (EU) 2024/1275 erfüllt. Die Anforderungen gemäß Punkt 4.9.7 müssen, soweit zutreffend, eingehalten werden. Bei Nicht-Wohngebäuden muss die Anforderung gemäß Punkt 4.9.8 erfüllt sein.
+Gebäude, bei denen in begründeten Ausnahmefällen eine Kosten-Nutzen-Analyse über deren geschätzte wirtschaftliche Lebensdauer negativ ausfällt und die somit das kostenoptimale Niveau
+nicht erreichen, müssen die Anforderungen an Nullemissionsgebäude nicht einhalten.
+4.4
+Mindestanforderungen an Energiekennzahlen bei Neubau und größerer Renovierung
+Die folgenden Mindestanforderungen an Energiekennzahlen werden zwischen Wohngebäuden
+(WG, Punkt 4.4.1), Nicht-Wohngebäude (NWG, Punkt 4.4.2) und Sonstigen konditionierten Gebäuden (SKG, Punkt 4.4.3) unterschieden und darüber hinaus nach Neubau und größerer Renovierung differenziert.
+Die Anforderungen können entweder über den Nachweisweg 1 (für Wohngebäude gemäß
+Punkt 4.4.1.1 bzw. für Nicht-Wohngebäuden gemäß Punkt 4.4.2.1) oder alternativ über den Nachweisweg 2 erfüllt werden (Dualer Weg), wobei in beiden Nachweiswegen derselbe zulässige Endenergiebedarf bezogen auf das Referenzklima EEBzul,RK und der gleiche energieträgerabhängige
+zulässige totale Primärenergiebedarf bezogen auf das Referenzklima PEBzul,RK einzuhalten ist. Die
+Ermittlung des EEBzul,RK und des PEBzul,RK basiert auf dem Bemessungs-ReferenzHeizwärmebedarf bezogen auf das Referenzklima HWBRef,Bem,RK und einer energieträgerabhängigen Referenz-Ausstattung gemäß Punkt 8, zuzüglich dem Haushaltsstrombedarf HHSB bei Wohngebäuden bzw. dem Betriebsstrombedarf BSB bei Nicht-Wohngebäuden. Dabei wird der Ertrag
+aus dem Solargebot auf der Ermittlungsseite und auf der Anforderungsseite vollständig abgezogen.
+4.4.1
+Mindestanforderungen an Wohngebäude (WG) (Gebäudekategorie 1 bis 3)
+4.4.1.1
+Nachweisweg 1 für Wohngebäude (WG) (Gebäudekategorie 1 bis 3)
+Im Nachweisweg 1 für Wohngebäude muss der Referenz-Heizwärmedarf bezogen auf das Referenzklima HWBRef,RK den Bemessungs-Referenz-Heizwärmebedarf bezogen auf das Referenzklima
+HWBRef,Bem,RK gemäß folgender Tabelle einhalten oder unterschreiten.
+Der Endenergiebedarf bezogen auf das Referenzklima EEBRK (berechnet mit der realen haustechnischen Ausstattung) muss in weiterer Folge den zulässigen Endenergiebedarf bezogen auf das
+Referenzklima EEBzul,RK einhalten.
+Mindestanforderungen an Wohngebäude (WG)
+(Gebäudekategorie 1 bis 3) gemäß Nachweisweg 1 (1)
+HWBRef,Bem,RK in [kWh/m²a]
+EEBzul,RK in [kWh/m²a]
+PEBzul,RK in [kWh/m²a]
+HWBRef,Bem,RK in [kWh/m²a]
+EEBzul,RK in [kWh/m²a]
+PEBzul,RK in [kWh/m²a]
+(1)
+(2)
+ab 1.1.2030 (2)
+Größere
+Renovierung
+9 × (1 + 3,0 / ℓc)
+EEBzul,RK,WGneu
+PEBzul,RK,WGneu
+8 × (1 + 3,0 / ℓc)
+EEBzul,RK,WGneu
+PEBzul,RK,WGneu
+14 × (1 + 2,8 / ℓc)
+EEBzul,RK,WGren
+PEBzul,RK,WGren
+14 × (1 + 2,8 / ℓc)
+EEBzul,RK,WGren
+PEBzul,RK,WGren
+… es wird an dieser Stelle auf die zeitlich stufenweise Einführung des Solargebotes hingewiesen
+… ab dem 1.1.2028 für neue Gebäude, die sich im Eigentum von öffentlichen Einrichtungen befinden
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+ab Inkrafttreten
+Neubau
+Seite 5 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+4.4.1.2
+6 von 34
+OIB-330.6-138/25
+OIB-Richtlinie 6
+Nachweisweg 2 für Wohngebäude (WG) (Gebäudekategorie 1 bis 3)
+Im Nachweisweg 2 für Wohngebäude darf der Referenz-Heizwärmedarf HWBRef,RK den Bemessungs-Referenz-Heizwärmebedarf HWBRef,Bem,RK, jeweils bezogen auf das Referenzklima, unter
+bestimmten Voraussetzungen überschreiten. Diese Überschreitung ist bis zum maximalen Referenz-Heizwärmebedarf HWBRef,max,RK erlaubt sofern der zulässige Endenergiebedarf EEBzul,RK und
+zulässige totale Primärenergiebedarf PEBzul,RK, jeweils bezogen auf das Referenzklima, mittels
+Kompensationsmaßnahmen eingehalten oder unterschritten werden. Zu Kompensationsmaßnahmen zählen beispielsweise Wärmerückgewinnung, eine über das Solargebot hinausgehende Photovoltaikanlage, eine Solarthermieanlage oder andere Maßnahmen zur Effizienzsteigerung am gebäudetechnischen System im Vergleich zur Referenzausstattung gemäß Punkt 8.
+Mindestanforderungen an Wohngebäude (WG)
+(Gebäudekategorie 1 bis 3) gemäß Nachweisweg 2 (1)
+HWBRef,max,RK in [kWh/m²a]
+EEBzul,RK in [kWh/m²a]
+PEBzul,RK in [kWh/m²a]
+HWBRef,max,RK in [kWh/m²a]
+EEBzul,RK in [kWh/m²a]
+PEBzul,RK in [kWh/m²a]
+(1)
+(2)
+4.4.2
+ab Inkrafttreten
+ab 1.1.2030 (2)
+Neubau
+Größere
+Renovierung
+13 × (1 + 3,0 / ℓc)
+EEBzul,RK,WGneu
+PEBzul,RK,WGneu
+13 × (1 + 3,0 / ℓc)
+EEBzul,RK,WGneu
+PEBzul,RK,WGneu
+20 × (1 + 2,5 / ℓc)
+EEBzul,RK,WGren
+PEBzul,RK,WGren
+20 × (1 + 2,5 / ℓc)
+EEBzul,RK,WGren
+PEBzul,RK,WGren
+… es wird an dieser Stelle auf die zeitlich stufenweise Einführung des Solargebotes hingewiesen
+… ab dem 1.1.2028 für neue Gebäude, die sich im Eigentum von öffentlichen Einrichtungen befinden
+Mindestanforderungen an Nicht-Wohngebäude (NWG) (Gebäudekategorie 4 bis 12)
+In beiden Nachweiswegen für Nicht-Wohngebäuden wird zusätzlich überprüft, ob der außeninduzierte Kühlbedarf KB*RK der Anforderung KB*zul,RK genügt. Daran anschließend wird in Abhängigkeit vom Nutzungsprofil auf Basis eines Default-Kühlbedarfes KBDef,RK entsprechend der zur Anwendung kommenden Kühltechnik der Default-Kühlenergiebedarf KEBDef,RK ermittelt und zum
+HEBRK addiert. Abschließend wird in Abhängigkeit vom Nutzungsprofil der Betriebsstrombedarf
+BSB zur Ermittlung des zulässigen Endenergiebedarfes summiert.
+4.4.2.1
+Nachweisweg 1 für Nicht-Wohngebäude (NWG) (Gebäudekategorie 4 bis 12)
+Bezüglich Raumheizung und Warmwasser ist analog zu Punkt 4.4.1.1 vorzugehen.
+Mindestanforderungen an Nicht-Wohngebäude
+(NWG) (Gebäudekategorie 4 bis 12) gemäß
+Nachweisweg 1 (1)
+HWBRef,Bem,RK (2) in [kWh/m²a]
+KB*zul,RK in [kWh/m³a]
+EEBzul,RK in [kWh/m²a]
+PEBzul,RK in [kWh/m²a]
+HWBRef,Bem,RK (2) in [kWh/m²a]
+KB*zul,RK in [kWh/m³a]
+EEBzul,RK in [kWh/m²a]
+PEBzul,RK in [kWh/m²a]
+ab Inkrafttreten
+ab 1.1.2030 (3)
+Neubau
+Größere
+Renovierung
+9 × (1 + 3,0 / ℓc)
+1,0
+EEBzul,RK,NWGneu
+PEBzul,RK,NWGneu
+8 × (1 + 3,0 / ℓc)
+1,0
+EEBzul,RK,NWGneu
+PEBzul,RK,NWGneu
+14 × (1 + 2,8 / ℓc)
+2,0
+EEBzul,RK,NWGren
+PEBzul,RK,NWGren
+14 × (1 + 2,8 / ℓc)
+2,0
+EEBzul,RK,NWGren
+PEBzul,RK,NWGren
+… es wird an dieser Stelle auf die zeitlich stufenweise Einführung des Solargebotes hingewiesen
+… bezogen auf eine Geschoßhöhe von 3,00 m mit folgendem Nutzungsprofil: Gebäudekategorie 2 für Gebäude mit
+BGF ≤ 1000 m²; Gebäudekategorie 3 für Gebäude mit BGF > 1000 m²
+(3)
+… ab dem 1.1.2028 für neue Gebäude, die sich im Eigentum von öffentlichen Einrichtungen befinden
+(1)
+(2)
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 6 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+4.4.2.2
+7 von 34
+OIB-330.6-138/25
+OIB-Richtlinie 6
+Nachweisweg 2 für Nicht-Wohngebäude (NWG) (Gebäudekategorie 4 bis 12)
+Bezüglich Raumheizung und Warmwasser ist analog zu Punkt 4.4.1.2 vorzugehen.
+Mindestanforderungen an Nicht-Wohngebäude
+(NWG) (Gebäudekategorie 4 bis 12) gemäß
+Nachweisweg 2 (1)
+HWBRef,max,RK (2) in [kWh/m²a]
+KB*zul,RK in [kWh/m³a]
+EEBzul,RK in [kWh/m²a]
+PEBzul,RK in [kWh/m²a]
+HWBRef,max,RK (2) in [kWh/m²a]
+KB*zul,RK in [kWh/m³a]
+EEBzul,RK in [kWh/m²a]
+PEBzul,RK in [kWh/m²a]
+ab Inkrafttreten
+ab 1.1.2030 (3)
+Neubau
+Größere
+Renovierung
+13 × (1 + 3,0 / ℓc)
+1,0
+EEBzul,RK,NWGneu
+PEBzul,RK,NWGneu
+13 × (1 + 3,0 / ℓc)
+1,0
+EEBzul,RK,NWGneu
+PEBzul,RK,NWGneu
+20 × (1 + 2,5 / ℓc)
+2,0
+EEBzul,RK,NWGren
+PEBzul,RK,NWGren
+20 × (1 + 2,5 / ℓc)
+2,0
+EEBzul,RK,NWGren
+PEBzul,RK,NWGren
+… es wird an dieser Stelle auf die zeitlich stufenweise Einführung des Solargebotes hingewiesen
+… bezogen auf eine Geschoßhöhe von 3,00 m mit folgendem Nutzungsprofil: Gebäudekategorie 2 für Gebäude mit
+BGF ≤ 1000 m²; Gebäudekategorie 3 für Gebäude mit BGF > 1000 m²
+(3)
+… ab dem 1.1.2028 für neue Gebäude, die sich im Eigentum von öffentlichen Einrichtungen befinden
+(1)
+(2)
+4.4.3
+Sonstige Arten Energie verbrauchender Gebäude (SKG) (Gebäudekategorie 13)
+Es gelten die U-Wert-Anforderungen gemäß Punkt 4.5.5.
+4.5
+Anforderungen an wärmeübertragende Bauteile
+4.5.1
+Anforderungen an wärmeübertragende Bauteile beim Neubau (Gebäudekategorie 1 bis 12)
+Beim Neubau eines Gebäudes oder Gebäudeteiles der Gebäudekategorie 1 bis 12 dürfen bei konditionierten Räumen folgende Wärmedurchgangskoeffizienten (U-Werte) nicht überschritten werden. Für Dachschrägen mit einer Neigung von mehr als 60 Grad gegenüber der Horizontalen gelten die jeweiligen Anforderungen für Wände:
+Bauteil
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+WÄNDE gegen Außenluft (1)
+WÄNDE gegen unbeheizte oder nicht ausgebaute Dachräume (1)
+WÄNDE gegen unbeheizte, frostfrei zu haltende Gebäudeteile
+(ausgenommen Dachräume) sowie gegen Garagen (1)
+WÄNDE erdberührt (1)
+WÄNDE (Trennwände) zwischen Wohn- oder Betriebseinheiten oder
+konditionierten Treppenhäusern
+WÄNDE gegen andere Bauwerke an Nachbargrundstücks- bzw. Bauplatzgrenzen (1)
+WÄNDE (Zwischenwände) innerhalb von Wohn- und Betriebseinheiten
+FENSTER, FENSTERTÜREN, VERGLASTE TÜREN jeweils in
+Wohngebäuden (WG) gegen Außenluft (2,3)
+FENSTER, FENSTERTÜREN, VERGLASTE TÜREN jeweils in
+Nicht-Wohngebäuden (NWG) gegen Außenluft (2,3)
+sonstige TRANSPARENTE BAUTEILE vertikal gegen Außenluft (4)
+sonstige TRANSPARENTE BAUTEILE horizontal oder in Schrägen
+gegen Außenluft (4,5)
+sonstige TRANSPARENTE BAUTEILE vertikal gegen unbeheizte
+Gebäudeteile (4)
+DACHFLÄCHENFENSTER gegen Außenluft (5,6)
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+U-Wert
+[W/m²K]
+0,35
+0,35
+0,60
+0,40
+1,30
+0,50
+--1,40
+1,70
+1,70
+2,00
+2,50
+1,70
+Seite 7 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+OIB-330.6-138/25
+Bauteil
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+8 von 34
+OIB-Richtlinie 6
+U-Wert
+[W/m²K]
+TÜREN unverglast sowie VERGLASTE TÜREN mit Sprossen / Kämpfer
+gegen Außenluft (7)
+TÜREN unverglast gegen unbeheizte Gebäudeteile (7)
+TORE Rolltore, Sektionaltore u. dgl. gegen Außenluft (3,8)
+INNENTÜREN
+DECKEN und DACHSCHRÄGEN jeweils gegen Außenluft und
+gegen Dachräume (durchlüftet oder ungedämmt) (1)
+DECKEN gegen unbeheizte Gebäudeteile (1)
+DECKEN gegen getrennte Wohn- und Betriebseinheiten (1)
+DECKEN innerhalb von Wohn- und Betriebseinheiten (1)
+DECKEN über Außenluft (z.B. über Durchfahrten, Parkdecks) (1)
+DECKEN gegen Garagen (1)
+BÖDEN erdberührt (1)
+1,70
+2,50
+2,50
+--0,20
+0,40
+0,90
+--0,20
+0,30
+0,40
+... Für Wände, Decken und Böden kleinflächig gegen Außenluft, Erdreich und unbeheizten Gebäudeteilen darf für 2 %
+der jeweiligen Fläche der U-Wert bis zum Doppelten des Anforderungswertes betragen, sofern Punkt 4.6 eingehalten wird.
+(2)
+... Für Fenster ist für den Nachweis des U-Wertes das Prüfnormmaß von 1,23 m × 1,48 m anzuwenden, für Fenstertüren und verglaste Türen das Maß 1,48 m × 2,18 m.
+(3)
+... Insbesondere aus funktionalen Gründen (z.B. Schnelllauftore, automatische Glasschiebeeingangstüren, Karusselltüren) darf in begründeten Fällen dieser Wert überschritten werden.
+(4)
+... Für großflächige, verglaste Fassadenkonstruktionen sind die Abmessungen zur Ermittlung des U-Wertes durch die
+Symmetrieebenen zu begrenzen.
+(5)
+... Die definierte Anforderung bezieht sich auf die senkrechte Einbausituation; eine Umrechnung auf den tatsächlichen
+Einbauwinkel in Bezug auf die Anforderungserfüllung des U-Wertes muss nicht vorgenommen werden
+(6)
+... Für Dachflächenfenster ist für den Nachweis des U-Wertes das Prüfnormmaß von 1,23 m × 1,48 m anzuwenden.
+(7)
+... Für Türen ist das Prüfnormmaß 1,23 m × 2,18 m anzuwenden.
+(8)
+... Für Tore ist das Prüfnormmaß 2,00 m × 2,18 m anzuwenden.
+(1)
+4.5.2
+Anforderungen bei Gefälledämmungen
+Bei Gefälledämmung ist der Nachweis entsprechend den Regeln der Technik über den maximal
+zulässigen Leitwert, das ist das Produkt aus der Gesamtfläche und höchstzulässigem U-Wert, zu
+führen, wobei die Anforderungen nach Punkt 4.6 jedenfalls einzuhalten sind.
+4.5.3
+Anforderungen bei erdberührten Bauteilen
+Bei erdberührten Bauteilen darf der Nachweis auch über den maximal zulässigen Leitwert, das ist
+das Produkt aus erdberührter Fläche und höchstzulässigem U-Wert und Temperaturkorrekturfaktor, geführt werden, wobei die Anforderungen nach Punkt 4.6 jedenfalls einzuhalten sind.
+4.5.4
+Anforderungen bei Einzelmaßnahmen an die Gebäudehülle (Gebäudekategorie 1 bis 12)
+Bei der Renovierung (insbesondere thermische Sanierung, ausgenommen bei größerer Renovierung) eines Gebäudes oder Gebäudeteiles der Gebäudekategorie 1 bis 12 mittels Einzelmaßnahmen sowie bei der Erneuerung eines Bauteiles – unbeschadet seines prozentuellen Anteiles an der
+Gebäudehülle – dürfen bei konditionierten Räumen maximale Wärmedurchgangskoeffizienten
+(U-Werte), die nach einer der beiden folgenden Methoden ermittelt werden nicht überschritten werden:
+a) Bei Methode 1 ist ein Sanierungskonzept bzw. Renovierungspass zu erstellen, dessen Ziel die
+Erreichung der Anforderungen gemäß Punkt 4.4.1 für die größere Renovierung von Wohngebäuden bzw. Punkt 4.4.2 für die größere Renovierung von Nicht-Wohngebäuden ist. Erneuerte
+bzw. thermisch verbesserte Einzelkomponenten oder Schritte einer größeren Renovierung dürfen nicht einem solchen Sanierungskonzept bzw. Renovierungspass widersprechen.
+b) Bei Methode 2 kann auf ein Sanierungskonzept bzw. einen Renovierungspass verzichtet werden, wenn die maximalen Wärmedurchgangskoeffizienten für Bauteile der (thermischen) Gebäudehülle gemäß Punkt 4.5.1 um mindestens 24 % unterschritten werden. Bei Gefälledämmungen ist gemäß Punkt 4.5.2 und bei erdberührten Bauteilen gemäß Punkt 4.5.3 vorzugehen.
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 8 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+4.5.5
+OIB-330.6-138/25
+9 von 34
+OIB-Richtlinie 6
+Anforderungen bei Gebäuden oder Gebäudeteilen der Gebäudekategorie 13 (Sonstige konditionierte Gebäude) und Gebäuden gemäß Punkt 2.3.3
+Für wärmeübertragende Bauteile bei Gebäuden oder Gebäudeteilen der Gebäudekategorie 13 und
+Gebäuden gemäß Punkt 2.3.3 sind im Neubau und in der Renovierung die maximalen Wärmedurchgangskoeffizienten für Bauteile der (thermischen) Gebäudehülle gemäß Punkt 4.5.1 um mindestens 24 % zu unterschreiten. Werden solche Gebäude auf eine Innentemperatur von weniger
+als 16 °C beheizt, sind nur die Anforderungen an wärmeübertragende Bauteile gemäß Punkt 4.5.1
+einzuhalten.
+4.6
+Anforderungen zur Vermeidung von schadensbildender Kondensation und dem Risiko zur
+Schimmelbildung
+Bei Neubau und Renovierung von Gebäuden oder Gebäudeteilen sind in Abhängigkeit von deren
+Nutzung (nutzungsprofil-spezifische Feuchteproduktion) schadensbildende Kondensation an der
+inneren Bauteiloberfläche, schadensbildende Kondensation im Inneren von Bauteilen und das
+Risiko zur Schimmelbildung an der inneren Bauteiloberfläche zu vermeiden (gemäß ÖNORM
+B 8110-2).
+4.7
+Anforderungen an den sommerlichen Wärmeschutz
+Beim Neubau und bei größerer Renovierung von Wohngebäuden ist Punkt 4.7.1 einzuhalten. Beim
+Neubau und bei größerer Renovierung von Nicht-Wohngebäuden (NWG) ist Punkt 4.7.2 einzuhalten.
+4.7.1
+Der sommerliche Wärmeschutz von Aufenthaltsräumen in einem Wohngebäude (WG) ist eingehalten, wenn
+a) die operative Temperatur im Aufenthaltsraum bei einem sich täglich periodisch wiederholenden
+Außenklima mit dem standortabhängigen Tagesmittelwert TNAT,13 die Temperatur von
+1/3 × TNAT,13 + 21,8 °C nicht überschreitet, wobei in der Zeit zwischen 6:00 Uhr bis 22:00 Uhr
+angenommen werden darf, dass die öffenbaren Fenster solange geöffnet bleiben, als die Außentemperatur geringer ist als die innere operative Temperatur (gemäß ÖNORM B 8110-3).
+Öffenbare Fenster sind für den normativen Nachweis in der Zeit zwischen 22:00 Uhr und
+6:00 Uhr als geschlossen anzunehmen. Die übrigen Randbedingungen sind entsprechend dem
+Stand der Technik anzunehmen; oder
+b) wenn alle Lichteintrittsflächen im Aufenthaltsraum mit außenliegenden Abschattungseinrichtungen mit gtot ≤ 0,15 ausgestattet werden. Nordorientierte (mit einer maximalen Abweichung von
+± 22,5°) Lichteintrittsflächen dürfen dabei unberücksichtigt bleiben.
+Darüber hinaus sind Fassaden und Dächer mit jeweils überwiegenden Glasflächen auch bei NichtAufenthaltsräumen mit außenliegenden Abschattungseinrichtungen mit gtot ≤ 0,15 auszustatten, es
+sei denn der sommerliche Wärmeschutz wird für derartige Räume auf andere Art und Weise erbracht.
+4.7.2
+Der sommerliche Wärmeschutz in Nicht-Wohngebäuden (NWG) ist eingehalten, wenn der außeninduzierte Kühlbedarf KB* gemäß Punkt 4.4.2 eingehalten wird und in jedem Aufenthaltsraum, in
+dem auf eine aktive Kühlung verzichtet wird,
+a) die Anforderung an die operative Temperatur gemäß Punkt 4.7.1 a) erfüllt ist, wobei die tatsächlichen inneren Lasten zu berücksichtigen sind. Vor Witterung geschützte, einbruchsichere Lüftungsflügel dürfen in der Zeit zwischen 22:00 Uhr und 6:00 Uhr als offen berücksichtigt werden,
+oder
+b) ein vor Witterung geschützter, einbruchsicherer Lüftungsflügel vorgesehen wird und wenn alle
+Lichteintrittsflächen im Aufenthaltsraum mit außenliegenden Abschattungseinrichtungen mit
+gtot ≤ 0,15 ausgestattet werden. Nordorientierte (mit einer maximalen Abweichung von ± 22,5°)
+Lichteintrittsflächen dürfen dabei unberücksichtigt bleiben.
+Darüber hinaus sind Fassaden und Dächer mit jeweils überwiegenden Glasflächen auch bei NichtAufenthaltsräumen mit außenliegenden Abschattungseinrichtungen mit gtot ≤ 0,15 auszustatten, es
+sei denn der sommerliche Wärmeschutz wird für derartige Räume auf andere Art und Weise erbracht.
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 9 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+4.8
+OIB-330.6-138/25
+10 von 34
+OIB-Richtlinie 6
+Anforderungen an die Luft- und Winddichtheit
+Beim Neubau muss die Gebäudehülle luft- und winddicht ausgeführt sein, wobei die Luftwechselrate n50 – gemessen bei 50 Pa Druckdifferenz zwischen innen und außen, gemittelt über Unter- und
+Überdruck und bei geschlossenen Ab- und Zuluftöffnungen (Verfahren 1 gemäß ÖNORM B 9972)
+– den Wert 3,00 h-1 nicht überschreiten darf. Wird eine mechanisch betriebene Lüftungsanlage mit
+oder ohne Wärmerückgewinnung eingebaut, darf die Luftwechselrate n50 den Wert 1,50 h-1 nicht
+überschreiten.
+a) Bei Wohngebäuden der Gebäudekategorie 1, Doppel- und Reihenhäusern ist der jeweilige Wert
+für jedes Haus, bei Wohngebäuden der Gebäudekategorie 2 und 3 für jede Wohnung bzw.
+Wohneinheit einzuhalten. Ein Mitteln der einzelnen Wohnungen bzw. Wohneinheiten ist nicht
+zulässig. Der Wert ist auch für Treppenhäuser, die innerhalb der konditionierten Gebäudehülle
+liegen, inklusive der von diesen erschlossenen Wohnungen einzuhalten.
+b) Bei Nicht-Wohngebäuden (NWG) der Gebäudekategorien 4 bis 12 bezieht sich diese Anforderung auf jeden Brandabschnitt.
+4.9
+Anforderungen an das gebäudetechnische System
+4.9.1
+Gebäudetechnische Systeme bei Einzelmaßnahmen oder Maßnahmenbündeln
+Werden Einzelmaßnahmen oder Maßnahmenbündel am gebäudetechnischen System gesetzt, so
+hat die daraus resultierende Energieeffizienz, soweit wirtschaftlich und technisch machbar, zumindest jener des Referenzsystems zu entsprechen. Es ist auf die optimale Energienutzung, die ordnungsgemäße Installation, angemessene Dimensionierung, sowie die geeignete Einstellung und
+Überwachung und gegebenenfalls das hydraulische Abgleichsystem des gebäudetechnischen Systems in den Auslegungsbedingungen und typische oder durchschnittliche Betriebsbedingungen zu
+achten.
+4.9.2
+Zentrale Wärmebereitstellungsanlage
+Beim Neubau von Wohngebäuden (WG) mit mehr als zwei Wohnungen bzw. Wohneinheiten ist eine zentrale Wärmebereitstellungsanlage für Raumheizung und Warmwasser zu errichten, ausgenommen Systeme bzw. Teilsysteme mit dem Energieträger Elektrische Energie, wenn die energetischen Anforderungen im Vergleich mit dem Referenzsystem in Punkt 8.3 erfüllt werden. Reihenhäuser sind von dieser Bestimmung ausgenommen.
+4.9.3
+Wärmerückgewinnung
+Raumlufttechnische „Zu- und Abluftanlagen“ (darunter ist die Kombination aus einer Zu- und einer
+Abluftanlage zu verstehen und nicht eine Zu- oder Abluftanlage alleine) sind bei ihrem erstmaligen
+Einbau oder bei ihrer Erneuerung mit einer Einrichtung zur Wärmerückgewinnung auszustatten.
+4.9.4
+Kompensationsmaßnahmen gemäß Nachweisweg 2
+Werden zu Kompensationszwecken gemäß Nachweisweg 2 eine Photovoltaikanlage, eine Solarthermieanlage oder PVT-Hybridkollektoren bzw. eine Kombination daraus eingesetzt, so müssen
+sich diese auf der Liegenschaft, dem Bauplatz bzw. dem Standort des Gebäudes befinden.
+Durch Photovoltaik sind in Gebäuden mit primärer Tagesnutzung maximal 70 % des monatlichen
+Energiebedarfes bzw. in Gebäuden mit 24h-Nutzung maximal 60 % des monatlichen Energiebedarfes deckbar. Die 24h-Nutzung ergibt sich aus den Nutzungsprofilen gemäß ÖNORM B 8110-5
+(jedenfalls Wohngebäude, Krankenhäuser, Heime, Beherbergungsbetriebe). Bei Anwendung eines
+Batteriespeichers erhöhen sich diese Werte um 10 %-Punkte.
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 10 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+OIB-330.6-138/25
+11 von 34
+OIB-Richtlinie 6
+Deckelungsfaktor xmax
+Art der Nutzung
+24h-Nutzung (Wohngebäude, Krankenhäuser, Heime,
+Beherbergungsbetriebe)
+Nicht-24h-Nutzung (Bildungseinrichtungen, Gaststätten,
+Veranstaltungsstätten und Mehrzweckgebäude, Sportstätten, Verkaufsstätten und Sonstige konditionierte
+Gebäude)
+ohne Batteriespeicher
+mit Batteriespeicher
+60 %
+70 %
+70 %
+80 %
+Erträge, die nicht angerechnet werden, werden nach den normativen Regeln dem PhotovoltaikExport zugewiesen.
+4.9.5
+Anforderungen für Nullemissionsgebäude
+In Nullemissionsgebäuden der Gebäudekategorie 1 bis 12 bzw. Teilen davon muss der gesamte
+jährliche Endenergiebedarf gedeckt werden durch
+• auf der Liegenschaft, dem Bauplatz bzw. dem Standort des Gebäudes erzeugte Energie aus
+erneuerbaren Quellen, die den Kriterien des Artikels 7 der Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 zur Förderung der Nutzung von
+Energie aus erneuerbaren Quellen (Neufassung) genügt;
+• Energie aus erneuerbaren Quellen, welche von einer Erneuerbare-Energie-Gemeinschaft im
+Sinne des Artikels 22 der Richtlinie (EU) 2018/2001 geliefert wird;
+• Energie aus einem effizienten Fernwärme- und Fernkältesystem im Sinne des Artikels 26 (1)
+der Richtlinie (EU) 2023/1791 des Europäischen Parlaments und des Rates vom 13. September
+2023 zur Energieeffizienz und zur Änderung der Verordnung (EU) 2023/955 (Neufassung); oder
+• Energie aus kohlenstofffreien Quellen.
+Elektrische Energie darf auch aus dem Netz bezogen werden, zumal der Gesamtstromverbrauch in
+Österreich ab dem Jahr 2030 zu 100 % national bilanziell aus erneuerbaren Energiequellen gemäß
+Erneuerbaren-Ausbau-Gesetz gedeckt werden soll. Ebenso sind feste biogene Brennstoffe in Österreich zu 100 % national bilanziell regional, da statistisch die Exportmenge größer als die Importmenge ist.
+Energie aus erneuerbaren Quellen umfasst Energie aus Wind, Sonne, aerothermische, geothermische, hydrothermische Energie, Wasserkraft, Biomasse, erneuerbares Gas (z.B. Deponiegas,
+Klärgas, Biogas, gasförmige Biobrennstoffe, Grüngas, Synthesegas aus erneuerbarem Überschussstrom), Abwärme, Ablauge, Klärschlamm und Tiermehl.
+4.9.6
+Anforderungen bei größerer Renovierung
+Der gesamte jährliche Endenergiebedarf muss im Fall einer größeren Renovierung gemäß
+Punkt 4.9.5 gedeckt werden, soweit dies technisch, funktionell und wirtschaftlich realisierbar ist.
+4.9.7
+Fähigkeit des Gebäudes, auf externe Signale zu reagieren
+Ein Nullemissionsgebäude muss, sofern dies technisch, wirtschaftlich und funktionell ist, in der Lage sein, auf externe Signale zu reagieren und seinen Energieverbrauch bzw. seine Energieerzeugung oder -speicherung anzupassen.
+Neue Wohngebäude der Gebäudekategorie 1 bis 3 und Wohngebäude der Gebäudekategorie 2
+und 3, die einer größeren Renovierung unterzogen werden, sind mit dieser Fähigkeit ab Inkrafttreten dieser Richtlinie, sofern dies technisch, wirtschaftlich und funktionell realisierbar ist, auszustatten.
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 11 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+4.9.8
+12 von 34
+OIB-330.6-138/25
+OIB-Richtlinie 6
+Raumluftqualitätsanzeige
+Neue Nullemissionsgebäude der Gebäudekategorien 4 bis 12 sind mit Mess- und Kontrollvorrichtungen zur Überwachung und Regelung der Raumluftqualität auszustatten. In bestehenden Gebäuden der Gebäudekategorien 4 bis 12, die einer größeren Renovierung unterzogen werden, ist
+die Installation solcher Einrichtungen vorgeschrieben, sofern technisch und wirtschaftlich realisierbar.
+4.10
+Solargebot / Anforderungen zur Erzeugung von Solarenergie
+Das folgende Solargebot gilt, sofern dieses technisch geeignet sowie wirtschaftlich und funktional
+realisierbar ist, ab den unten angeführten Zeitpunkten.
+A
+B
+C
+D
+E
+F
+G
+Auslösepunkte für das Solargebot
+ab 1. Jänner 2027 auf allen neuen öffentlichen Gebäuden und
+auf allen neuen Nicht-Wohngebäuden und
+neuen Sonstigen konditionierten Gebäuden
+ab 1. Jänner 2030 auf allen neuen Wohngebäuden
+ab 1. Jänner 2030 auf allen neuen überdachten Parkplätzen (1),
+die physisch an Gebäude angrenzen (2)
+ab 1. Jänner 2028
+auf allen bestehenden öffentlichen
+ab 1. Jänner 2029
+Gebäuden
+ab 1. Jänner 2031
+ab 1. Jänner 2028 auf bestehenden Nicht-Wohngebäuden
+und bestehenden Sonstigen konditionierten
+Gebäuden, wenn das Gebäude einer
+größeren Renovierung oder einer
+Maßnahme unterzogen wird, die eine
+behördliche Genehmigung für Gebäuderenovierungen, Arbeiten auf dem Dach oder
+die Installation eines gebäudetechnischen
+Systems erfordert
+Gesamtnutzfläche
+mehr als 250 m²
+----mehr als 2.000 m²
+mehr als 750 m²
+mehr als 250 m²
+mehr als 500 m²
+… unter „überdachter Parkplatz“ wird eine Konstruktion mit Dach, mit mindestens drei Stellplätzen für Personenkraftwagen (PKW-Stellplätze), deren Raumklima nicht unter Einsatz von Energie konditioniert wird, verstanden; Tiefgaragenplätze sind in diesem Sinne keine solchen Parkplätze.
+(2)
+… unter „physisch an ein Gebäude angrenzend“ wird ein Parkplatz verstanden, der für die Bewohner und Besucher
+eines Gebäudes oder die Arbeitnehmer in einem Gebäude vorgesehen ist und der sich auf dem Grundstück des
+Gebäudes oder in unmittelbarer Nähe des Gebäudes befindet
+(1)
+Es ist auf einem Gebäude mit der charakteristischen Länge ℓc eine Photovoltaikanlage, eine Solarthermieanlage oder PVT-Hybridkollektoren mit
+PPV,OIB,min [kWp] = BGF [m²] / (ℓc [m] ×150 [m/kWp])
+oder
+PST,OIB,min [m²] = BGF [m²] / (ℓc [m] × 150 [m/kWp]) × 1,40 [m²/kWp]
+zu errichten, wobei 1,00 kWp einer Photovoltaikanlage bei einer Solarthermieanlagen bzw. PVTHybridanlagen der Kollektorfläche von 1,40 m² entspricht. Für mehr als zwei überdachte Stellplätze
+für Personenkraftwagen (im Sinne der Zeile C), die physisch an Gebäude angrenzen, die allenfalls
+auf mehreren Ebenen errichtet werden, ist das Maximum dieser Stellplätze für Personenkraftwagen (nmax,1…m) auf der Ebene mit den meisten Stellplätzen zu ermitteln.
+PPV,OIB-PKW-Stellplätze,min [kWp] = nmax,1…m × 1,00 [kWp]
+oder
+PST,OIB-PKW-Stellplätze,min [m²] = nmax,1…m × 1,00 [kWp] × 1,40 [m²/kWp]
+Hierbei gilt die Umrechnungsmöglichkeit im Sinne der Technologieneutralität wie oben angegeben.
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 12 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+5
+OIB-330.6-138/25
+13 von 34
+OIB-Richtlinie 6
+Mindestvorgaben – Schwellenwerte nach Artikel 9 (1) der Richtlinie (EU)
+2024/1275
+Werden im Rahmen von gesetzlichen Regelungen Anforderungen an Mindestvorgaben für die Gesamtenergieeffizienz an ein bestehendes Nicht-Wohngebäude gestellt, muss es die folgenden
+Werte unterschreiten bzw. muss es innerhalb einer gesetzlich geregelten Frist die folgenden Werte
+unterschreiten.
+Für NWG der Gebäudekategorie 4 bis 12 gelten folgende Schwellwerte:
+a) Der 16 %-Schwellwert (bis zum Jahr 2030) entsprechend dem 84 %-Fraktilwert liegt bei der
+73er-Linie (73 × (1 + 2,0 / ℓc)) bzw. für Energieausweise ab OIB-Richtlinie 6, Ausgabe September 2025 bei der 60er-Linie (60 × (1 + 2,0 / ℓc)).
+b) Der 26 %-Schwellwert (bis zum Jahr 2033) entsprechend dem 74 %-Fraktilwert liegt bei der
+66er-Linie (66 × (1 + 2,0 / ℓc)) bzw. für Energieausweise ab OIB-Richtlinie 6, Ausgabe September 2025 bei der der 54er-Linie (54 × (1 + 2,0 / ℓc)).
+Mindestanforderungen an
+Nicht-Wohngebäude (NWG)
+(Gebäudekategorie 4 bis 12)
+HWBRef,RK (1) in
+[kWh/m²a]
+HWBRef,RK (1) in
+[kWh/m²a]
+(1)
+entsprechend der
+OIB-Richtlinie 6,
+Ausgabe April 2019
+und Mai 2023
+entsprechend der
+Ausgaben bis einschließlich März 2015
+und ab der Ausgabe
+September 2025
+16 %-Schwellenwert
+bis zum Jahr 2030
+26 %-Schwellenwert
+bis zum Jahr 2033
+73 × (1 + 2,0 / ℓc)
+66 × (1 + 2,0 / ℓc)
+60 × (1 + 2,0 / ℓc)
+54 × (1 + 2,0 / ℓc)
+… bezogen auf eine Geschoßhöhe von 3,00 m mit folgendem Nutzungsprofil: Gebäudekategorie 2 für Gebäude mit
+BGF ≤ 1000 m²; Gebäudekategorie 3 für Gebäude mit BGF > 1000 m²
+Von diesen Regelungen ausgenommen sind jedenfalls Gebäude aus Punkt 2.2, Punkt 2.3.1 sowie
+andere Gebäude des Kulturerbes und Punkt 2.3.3. Diese Ausnahmen gelten nur soweit die Einhaltung der Vorgaben eine unannehmbare Veränderung ihrer Eigenart oder ihrer äußeren Erscheinung bedeuten würde, oder wenn ihre Renovierung technisch oder wirtschaftlich nicht vertretbar
+ist.
+Wenn im Rahmen der Einhaltung von Mindestvorgaben bautechnische oder baurechtliche Gründe
+einer Erfüllung der Anforderungen entgegenstehen, ändern sich die Anforderungen in diesem
+Ausmaß.
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 13 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+6
+14 von 34
+OIB-330.6-138/25
+OIB-Richtlinie 6
+Ausweis über die Gesamtenergieeffizienz (Energieausweis)
+Der Energieausweis besteht aus
+• den ersten zwei Seiten (im Falle von SKG auch aus mehr Seiten, denn ab der 3. Seite strukturierte Auflistung der U-Werte) gemäß dem im Anhang dieser Richtlinie festgelegten Layout und
+• einem technischen Anhang.
+Die Energieausweise sind vollständig auszufüllen. Im technischen Anhang sind
+• die verwendeten Normen und Richtlinien,
+• die angewendeten normgemäßen Vereinfachungen,
+• die verwendeten sonstigen Hilfsmittel,
+• die nachvollziehbare Ermittlung der geometrischen, bauphysikalischen und haustechnischen
+Eingabedaten sowie
+• die Ratschläge und Empfehlungen von Maßnahmen für bestehende Gebäude entsprechend
+Punkt 6 des OIB-Leitfadens „Energietechnisches Verhalten von Gebäuden“
+detailliert anzugeben.
+Energieausweise sind von qualifizierten und hiezu befugten Personen auf der Grundlage einer Inaugenscheinnahme am Standort auszustellen. Die Inaugenscheinnahme am Standort kann falls
+anwendbar mit virtuellen Mitteln durchgeführt werden.
+Für die grafische Darstellung der Gesamtenergieeffizienzklassen auf der ersten Seite des Energieausweises werden folgende Klassengrenzen für den Referenz-Heizwärmebedarf und den Endenergiebedarf, jeweils bezogen auf das Standortklima herangezogen:
+Dekarbonisiert
+(Biogene Energieträger, ern. Fernwärme und
+FW aus KWK sowie elektrische Energie)
+HWBRef,SK
+EEBSK
+Klasse
+[kWh/m²a]
+[kWh/m²a]
+Fossil
+(Fossile Energieträger und n.ern. Fernwärme)
+Klasse
+HWBRef,SK
+EEBSK
+[kWh/m²a]
+[kWh/m²a]
+A
+≤ 40
+≤ 90
+Afossil
+---
+---
+B
+> 40 bis 60
+> 90 bis 110
+Bfossil
+≤ 60
+≤ 110
+C
+> 60 bis 75
+> 110 bis 125
+Cfossil
+> 60 bis 75
+> 110 bis 125
+D
+> 75 bis 85
+> 125 bis 140
+Dfossil
+> 75 bis 85
+> 125 bis 140
+E
+> 85 bis 100
+> 140 bis 155
+Efossil
+> 85 bis 100
+> 140 bis 155
+F
+> 100 bis 120
+> 155 bis 175
+Ffossil
+> 100 bis 120
+> 155 bis 175
+G
+> 120
+> 175
+Gfossil
+> 120
+> 175
+Wird ein Renovierungspass gemäß dem OIB-Leitfaden „Energietechnisches Verhalten von Gebäuden“ ausgestellt, können die vorgesehen Ratschläge und Empfehlungen von Maßnahmen für bestehende Gebäude im technischen Anhang des Energieausweises entfallen; stattdessen ist ein
+Verweis auf den Renovierungspass aufzunehmen. Renovierungspässe sind von qualifizierten und
+hiezu befugten Personen auf der Grundlage einer Inaugenscheinnahme am Standort auszustellen.
+Die Inaugenscheinnahme am Standort kann falls anwendbar mit virtuellen Mitteln durchgeführt
+werden. Es ist am Energieausweis durch eine Ja-/Nein-Angabe zum Wärmeverteilsystem zu bestätigen, ob dieses in der Lage ist, mit einem Wärmebereitstellungssystem in Brennwert-Technologie
+oder Wärmepumpen-Technologie betrieben zu werden oder ob die Wärmeabgabe mit einer Flächenheizung erfolgt (NT-Wärmeverteilsystem).
+Der Anteil von am Standort erzeugter erneuerbarer Energie ist am Energieausweis anzugeben.
+Der Ermittlungsweg ist im OIB-Leitfaden „Energietechnisches Verhalten von Gebäuden“ dargestellt.
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 14 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+7
+15 von 34
+OIB-330.6-138/25
+OIB-Richtlinie 6
+Konversionsfaktoren (ex-ante-Ermittlung)
+Die Konversionsfaktoren zur Ermittlung des PEB (fPE), des nichterneuerbaren Anteils des PEB
+(fPE,n.ern.), des erneuerbaren Anteils des PEB (fPE,ern.) sowie von CO2eq (fCO2eq) sind der nachfolgenden Tabelle zu entnehmen.
+fPE
+[---]
+Energieträger 2026 bis 2035
+1
+2
+3
+4
+5
+6
+7
+8
+9
+(1)
+8
+Fossile Brennstoffe fest
+Fossile Brennstoffe flüssig
+Fossile Brennstoffe gasförmig
+Biogene Brennstoffe fest
+Elektrische Energie
+Fernwärme aus Heizwerk (erneuerbar)
+Fernwärme aus Heizwerk (nicht erneuerbar)
+Fernwärme aus KWK (1)
+Abwärme
+1,46
+1,20
+1,10
+1,13
+1,43
+1,27
+1,19
+0,71
+0,30
+fPE,n.ern.
+[---]
+1,46
+1,20
+1,10
+0,10
+0,43
+0,07
+0,80
+0,05
+0,00
+fPE,ern.
+[---]
+0,00
+0,00
+0,00
+1,03
+1,00
+1,20
+0,39
+0,66
+0,30
+fCO2eq
+[g/kWh]
+360
+271
+201
+9
+74
+25
+118
+22
+22
+... Im Falle eines Einzelnachweises sind die Randbedingungen den Erläuternden Bemerkungen zu OIB-Richtlinie 6
+bzw. dem OIB-Leitfaden „Energietechnisches Verhalten von Gebäuden“ zu entnehmen.
+Referenzausstattungen
+Haustechnische Ausstattungen, die im Folgenden nicht explizit festgelegt werden, sind in der Referenzausstattung gleich zu setzen mit der geplanten Ausstattung bzw. Ausführung.
+Für Heizkessel sind folgende Referenzkennwerte zur Ermittlung von Wirkungsgraden und Bereitschaftsverlusten (gemäß ÖNORM H 5056-1) einzusetzen:
+Energieträger
+Feste Brennstoffe, händisch beschickt
+Biogene fest, automatisch beschickt
+Flüssige Brennstoffe
+Gasförmige Brennstoffe
+Faktor
+A
+B
+C
+D
+E
+F
+71,30
+87,20
+95,40
+100,00
+7,70
+1,00
+1,00
+1,00
+69,30
+85,70
+101,20
+106,70
+7,70
+1,00
+1,00
+1,00
+3,80
+1,80
+1,20
+1,20
+0,80
+0,50
+0,50
+0,50
+Für Wärmepumpensysteme stellt eine Luft/Wasser-Wärmepumpe mit einem thermodynamischen
+Referenzgütegrad f0 = 0,36 (gemäß ÖNORM H 5056-1) die Referenzwärmepumpe dar.
+Bei Nicht-Wohngebäuden sind folgende Werte für fKT (gemäß ÖNORM H 5050-1) anzuwenden:
+Art der Kühlung
+fKT
+bei nicht vorhandener Kühlung
+Kühlung mittels Absorptionskältemaschine
+Kühlung mittels Kompressionskältemaschine
+passive Kühlung
+0,0
+1,5
+0,3
+0,3
+Bei Nicht-Wohngebäuden (NWG) ist zur Ermittlung des maximal zulässigen Endenergiebedarfes
+fBel = 0,5 (gemäß ÖNORM H 5050-1) einzusetzen.
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 15 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+8.1
+OIB-330.6-138/25
+16 von 34
+OIB-Richtlinie 6
+Wärmeabgabe- und Wärmeverteilsystem
+Objektdaten
+• Gebäudezentrale kombinierte Wärmebereitstellung
+• Systemtemperaturen und Wärmeabgabe:
+o Für Wärmebereitstellung außer Wärmepumpen:
+ Wärmeabgabe: kleinflächige Wärmeabgabe
+ Für Gebäude der Gebäudekategorie 1: Systemtemperaturen: 55 °C / 45 °C
+ Für Gebäude der Gebäudekategorie 2 bis 12: Systemtemperaturen: 60 °C / 35 °C
+o Für Wärmepumpensysteme:
+ Wärmeabgabe: Flächenheizung
+ Für alle Gebäude: Systemtemperaturen: 40 °C / 30 °C
+o Warmwasserwärmeabgabe:
+ Zweigriffarmaturen
+• Regelung:
+o Für Radiatorenheizung:
+ Raumthermostat-Zonenregelung mit Zeitsteuerung
+o Für Flächenheizung:
+ Einzelraumregelung mit elektronischem Regelgerät mit Optimierungsfunktion
+• Wärmeverteilung:
+o Verteilleitungen im unkonditionierten Gebäudebereich, Dämmdicke ist gleich Rohrdurchmesser (vor 2025), Armaturen gedämmt
+o Steigleitungen im konditionierten Gebäudebereich, Dämmdicke ist gleich Rohrdurchmesser
+(vor 2025), Armaturen gedämmt
+o Stichleitungen: im konditionierten Gebäudebereich, Kunststoff
+o Anbindeleitungen: im konditionierten Gebäudebereich, Dämmdicke ist gleich 1/3 des Rohrdurchmessers (vor 2025), Armaturen gedämmt
+o im Falle von Zwei-Leiter-Systemen ist als Referenzausstattung ein Vier-Leiter-System anzunehmen.
+8.2
+Wärmespeicher- und Wärmebereitstellungssystem
+8.2.1
+Energieträger fossil fest
+• Warmwasser-Wärmespeicherung:
+o indirekt beheizt, Verluste von Wärmespeichern Baujahr ab 1994, gedämmte Anschlussteile,
+Standort im nicht konditionierten Bereich
+• Warmwasser-Wärmebereitstellung:
+o kombiniert mit Raumheizung
+• Raumheizung-Wärmespeicherung:
+o Speicher für händisch beschickte Systeme, Verluste von Wärmespeichern, Baujahr ab 1994,
+gedämmte Anschlussteile, Standort im nicht konditionierten Bereich
+• Raumheizung-Wärmebereitstellung:
+o Heizkessel für feste Brennstoffe, Kohle, händisch beschickt, gleitende Betriebsweise, siehe
+Referenzkennwert in Punkt 8, gebäudezentral, Standort im nicht konditionierten Bereich
+8.2.2
+Energieträger fossil/biogen flüssig
+Warmwasser-Wärmespeicherung:
+o indirekt beheizt, Verluste von Wärmespeichern, Baujahr ab 1994, gedämmte Anschlussteile,
+Standort im nicht konditionierten Bereich
+• Warmwasser-Wärmebereitstellung:
+o kombiniert mit Raumheizung
+• Raumheizung-Wärmespeicherung:
+o kein Speicher
+• Raumheizung-Wärmebereitstellung:
+o modulierender Brennwertkessel, Heizöl extra leicht, siehe Referenzkennwert in Punkt 8, gebäudezentral, automatisch beschickte bzw. gleitende Betriebsweise, Standort im nicht konditionierten Bereich
+•
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 16 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+8.2.3
+OIB-330.6-138/25
+17 von 34
+OIB-Richtlinie 6
+Energieträger fossil/biogen gasförmig
+Warmwasser-Wärmespeicherung:
+o indirekt beheizt, Verluste von Wärmespeichern, Baujahr ab 1994, gedämmte Anschlussteile,
+Standort im nicht konditionierten Bereich
+• Warmwasser-Wärmebereitstellung:
+o kombiniert mit Raumheizung
+• Raumheizung-Wärmespeicherung:
+o kein Speicher
+• Raumheizung-Wärmebereitstellung:
+o modulierender Brennwertkessel im nicht konditionierten Bereich, siehe Referenzkennwert in
+Punkt 8, gebäudezentral, gleitende Betriebsweise, Gebläseunterstützung
+•
+8.2.4
+Energieträger Biomasse
+Warmwasser-Wärmespeicherung:
+o indirekt beheizt, Verluste von Wärmespeichern, Baujahr ab 1994, gedämmte Anschlussteile,
+Standort im nicht konditionierten Bereich
+• Warmwasser-Wärmebereitstellung:
+o kombiniert mit Raumheizung
+• Raumheizung-Wärmespeicherung:
+o Lastausgleichsspeicher, Verluste von Wärmespeichern, Baujahr ab 1994, gedämmte Anschlussteile
+• Raumheizung-Wärmebereitstellung:
+o modulierender Pelletskessel im nicht konditionierten Bereich, gleitender Betrieb, siehe Referenzkennwert in Punkt 8, gebäudezentral, automatisch beschickt, Gebläseunterstützung,
+Fördergebläse
+•
+8.2.5
+Energieträger Fernwärme
+Warmwasser-Wärmespeicherung:
+o indirekt beheizt, Verluste von Wärmespeichern, Baujahr ab 1994, gedämmte Anschlussteile,
+Standort im nicht konditionierten Bereich
+• Warmwasser-Wärmebereitstellung:
+o kombiniert mit Raumheizung
+• Raumheizung-Wärmespeicherung:
+o kein Speicher
+• Raumheizung-Wärmebereitstellung:
+o Wärmetauscher wärmegedämmt, automatisch betrieben, gleitender Betrieb, Standort im
+nicht konditionierten Bereich, gebäudezentral
+•
+8.2.6
+Wärmepumpentechnologie Luft/Wasser-Wärmepumpe
+Warmwasser-Wärmespeicherung:
+o indirekt beheizt, Verluste von Wärmepumpenspeichern, Baujahr ab 1994, gedämmte Anschlussteile, Standort im nicht konditionierten Bereich
+• Warmwasser-Wärmebereitstellung:
+o kombiniert mit Raumheizung
+• Raumheizung-Wärmespeicherung:
+o kein Speicher
+• Raumheizung-Wärmebereitstellung:
+o Luft/Wasser-Wärmepumpe mit dem thermodynamischen Referenzgütegrad in Punkt 8, nicht
+modulierend, gleitender Betrieb, Standort im nicht konditionierten Bereich, gebäudezentral
+•
+8.2.7
+Wärmepumpentechnologie Sole/Wasser-Wärmepumpe (Flachkollektor)
+• Warmwasser-Wärmespeicherung:
+o indirekt beheizt, Verluste von Wärmepumpenspeichern, Baujahr ab 1994, gedämmte Anschlussteile, Standort im nicht konditionierten Bereich
+• Warmwasser-Wärmebereitstellung:
+o kombiniert mit Raumheizung
+• Raumheizung-Wärmespeicherung:
+o kein Speicher
+• Raumheizung-Wärmebereitstellung:
+o Luft/Wasser-Wärmepumpe mit dem thermodynamischen Referenzgütegrad in Punkt 8, nicht
+modulierend, gleitender Betrieb, Standort im nicht konditionierten Bereich, gebäudezentral
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 17 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+8.2.8
+OIB-330.6-138/25
+18 von 34
+OIB-Richtlinie 6
+Wärmepumpentechnologie Sole/Wasser-Wärmepumpe (Tiefensonde)
+Warmwasser-Wärmespeicherung:
+o indirekt beheizt, Verluste von Wärmepumpenspeichern, Baujahr ab 1994, gedämmte Anschlussteile, Standort im nicht konditionierten Bereich
+• Warmwasser-Wärmebereitstellung:
+o kombiniert mit Raumheizung
+• Raumheizung-Wärmespeicherung:
+o kein Speicher
+• Raumheizung-Wärmebereitstellung:
+o Luft/Wasser-Wärmepumpe mit dem thermodynamischen Referenzgütegrad in Punkt 8, nicht
+modulierend, gleitender Betrieb, Standort im nicht konditionierten Bereich, gebäudezentral
+•
+8.2.9
+Wärmepumpentechnologie Grundwasser-Wärmepumpe
+• Warmwasser-Wärmespeicherung:
+o indirekt beheizt, Verluste von Wärmepumpenspeichern, Baujahr ab 1994, gedämmte Anschlussteile, Standort im nicht konditionierten Bereich
+• Warmwasser-Wärmebereitstellung:
+o kombiniert mit Raumheizung
+• Raumheizung-Wärmespeicherung:
+o kein Speicher
+• Raumheizung-Wärmebereitstellung:
+o Luft/Wasser-Wärmepumpe mit dem thermodynamischen Referenzgütegrad in Punkt 8, nicht
+modulierend, gleitender Betrieb, Standort im nicht konditionierten Bereich, gebäudezentral
+8.2.10
+Wärmepumpentechnologie Direktverdampfer-Wärmepumpe
+• Warmwasser-Wärmespeicherung:
+o indirekt beheizt, Verluste von Wärmepumpenspeichern, Baujahr ab 1994, gedämmte Anschlussteile, Standort im nicht konditionierten Bereich
+• Warmwasser-Wärmebereitstellung:
+o kombiniert mit Raumheizung
+• Raumheizung-Wärmespeicherung:
+o kein Speicher
+• Raumheizung-Wärmebereitstellung:
+o Luft/Wasser-Wärmepumpe mit dem thermodynamischen Referenzgütegrad in Punkt 8, nicht
+modulierend, gleitender Betrieb, Standort im nicht konditionierten Bereich, gebäudezentral
+8.2.11
+Gas-Wärmepumpe
+• Warmwasser-Wärmespeicherung:
+o indirekt beheizt, Verluste von Wärmepumpenspeichern, Baujahr ab 1994, gedämmte Anschlussteile, Standort im nicht konditionierten Bereich
+• Warmwasser-Wärmebereitstellung:
+o kombiniert mit Raumheizung
+• Raumheizung-Wärmespeicherung:
+o kein Speicher
+• Raumheizung-Wärmebereitstellung:
+o Gas-Wärmepumpe entsprechend der eingesetzten Technologie (Gasmotor-Wärmepumpe,
+Gas-Absorptions-Wärmepumpe, Adsorptions/Zeolith-Wärmepumpe), gleitender Betrieb,
+Standort im nicht konditionierten Bereich, gebäudezentral
+8.2.12
+Kraft-Wärmekopplungsanlagen
+• Warmwasser-Wärmespeicherung:
+o indirekt beheizt, Verluste von Wärmespeichern, Baujahr ab 1994, gedämmte Anschlussteile,
+Standort im nicht konditionierten Bereich
+• Warmwasser-Wärmebereitstellung:
+o kombiniert mit Raumheizung
+• Raumheizung-Wärmespeicherung:
+o kein Speicher
+• Raumheizung-Wärmebereitstellung:
+o Kraft-Wärmekopplungsanlagen entsprechend der eingesetzten Technologie (Ottomotor,
+Dieselmotor, Brennstoffzelle, Stirlingmotor) modulierend, gleitender Betrieb, Standort im
+nicht konditionierten Bereich, gebäudezentral
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 18 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+8.3
+OIB-330.6-138/25
+19 von 34
+OIB-Richtlinie 6
+Auf Elektrischer Energie basierte Wärmespeicher- und Wärmebereitstellungssysteme für
+dezentrale Systeme
+Objektdaten
+• Gebäudezentrale kombinierte Wärmebereitstellung
+• Systemtemperaturen und Wärmeabgabe:
+o Wärmeabgabe: Flächenheizung
+o Für alle Gebäude: Systemtemperaturen: 40 °C / 30 °C
+o Warmwasserwärmeabgabe:
+ Zweigriffarmaturen
+• Regelung:
+ Einzelraumregelung mit elektronischem Regelgerät mit Optimierungsfunktion
+• Wärmeverteilung:
+o Verteilleitungen im unkonditionierten Gebäudebereich, Dämmdicke ist gleich Rohrdurchmesser (vor 2025), Armaturen gedämmt
+o Steigleitungen im konditionierten Gebäudebereich, Dämmdicke ist gleich Rohrdurchmesser
+(vor 2025), Armaturen gedämmt
+o Stichleitungen: im konditionierten Gebäudebereich, Kunststoff
+o Anbindeleitungen: im konditionierten Gebäudebereich, Dämmdicke ist gleich 1/3 des Rohrdurchmessers (vor 2025), Armaturen gedämmt
+o mit Zirkulation für Gebäude der Gebäudekategorie 2 bis 12
+o ohne Zirkulation für Gebäude der Gebäudekategorie 1
+• Warmwasser-Wärmespeicherung:
+o indirekt beheizt, Verluste von Wärmepumpenspeichern, Baujahr ab 1994, gedämmte Anschlussteile, Standort im nicht konditionierten Bereich
+• Warmwasser-Wärmebereitstellung:
+o kombiniert mit Raumheizung
+• Raumheizung-Wärmespeicherung:
+o kein Speicher
+• Raumheizung-Wärmebereitstellung:
+o Luft/Wasser-Wärmepumpe mit dem thermodynamischen Referenzgütegrad in Punkt 8, nicht
+modulierend, gleitender Betrieb, Standort im nicht konditionierten Bereich, gebäudezentral
+• aus den Ergebnissen werden die Energieaufwandszahlen eAWZ,Ref,RH und eAWZ,Ref,TW gemäß
+OIB-Leitfaden „Energietechnisches Verhalten von Gebäuden“ abgeleitet
+8.3.1
+8.3.2
+Warmwasser direkt mit Elektrischer Energie
+• Warmwasser-Wärmebereitstellung
+o Der maximal zulässige Strombedarf bei Stromdirektheizung wird durch Anwendung der
+Energieaufwandszahl eAWZ,Ref,TW gemäß OIB-Leitfaden „Energietechnisches Verhalten von
+Gebäuden“ errechnet
+Raumheizung direkt mit Elektrischer Energie
+Raumheizung-Wärmebereitstellung:
+o Der maximal zulässige Strombedarf bei Stromdirektheizung wird durch Anwendung der
+Energieaufwandszahl eAWZ,Ref,RH gemäß OIB-Leitfaden „Energietechnisches Verhalten von
+Gebäuden“ errechnet
+•
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 19 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+OIB-330.6-138/25
+20 von 34
+OIB-Richtlinie 6
+Anhang
+•
+•
+•
+•
+Muster Energieausweis Wohngebäude (WG)
+Muster Energieausweis Nicht-Wohngebäude (NWG) ohne Kühlung
+Muster Energieausweis Nicht-Wohngebäude (NWG) mit Kühlung
+Muster Energieausweis Sonstige konditionierte Gebäude (SKG)
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 20 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+21 von 34
+OIB-330.6-138/25
+OIB-Richtlinie 6
+Muster Energieausweis Wohngebäude (WG) Seite 1 (ohne QR-Code)
+r--------,
+Energieausweis für Wohngebäude
+OIB-Richtlinie 6
+0 ia
+Ausgabe: September 2025
+1
+1
+OSTERREICHISCHES
+1
+1
+Logo
+:
+INSTITIIT FOR BAUTECHNIK
+:
+1. -
+BEZEICHNUNG
+Umsetzungsstand
+Gebäude(-teil)
+Baujahr
+Nutzungsprofil
+Letzte Veränderung
+Straße
+Katastralgemeinde
+PLZ/Ort
+KG-Nr.
+Grundstücksnr.
+Seehöhe
+-
+-
+-
+-
+-
+-
+.1
+-
+Planung oder Bestand
+### m
+Klimaregion
+SPEZIFISCHER REFERENZ-HEIZWÄRMEBEDARF und ENDENERGIEBEDARF (Raumheizung inkl. Raumlüftung, Warmwasser und
+Haushaltsstrom) jeweils unter STANDORTKLIMA-(SK)-Bedingungen
+Thermische Gebäudehülle
+HWBRef, SK
+Gesamtenergieeffizienz
+EEBSK
+B
+(Beispiel)
+Cfossil
+(Beispiel)
+Endenergiebedarf
+QEEB,SK =
+###.### kWh/a
+EEBSK =
+###,# kWh/m²a
+Primärenergiebedarf
+QPEB,SK =
+###.### kWh/a
+PEBSK =
+###,# kWh/m²a
+QCO2eq,SK =
+###.### kgCO2eq/a
+CO2eq,SK =
+###,# kgCO2eq/m²a
+Betriebsbedingte Treibhausgasemissionen
+Anteil von am Standort erzeugter erneuerbarer Energie
+xern.,SK =
+##,# %
+Lebenszyklus-Treibhauspotenzial (erst anzugeben ab rechtlicher Verpflichtung)
+GWPLC =
+###,# kgCO2eq/m²
+Referenz-Heizwärmebedarf (HWBRef ): Wärmemenge, die den konditionierten
+Räumen zugeführt werden muss, um die Bemessungs-Innentemperatur einzuhalten
+ohne Berücksichtigung der Wärmeverluste des gebäudetechnischen Systems sowie
+ohne allfällige Erträge aus Wärmerückgewinnung. Der HWBRef ist ein Indikator für die
+Energieeffizienz der thermischen Gebäudehülle.
+Primärenergiebedarf (PEB): Energiemenge, bestehend aus dem Endenergiebedarf
+einschließlich der Verluste in Vorketten, wobei zukünftige Effizienzsteigerungen durch
+eine ex-ante Betrachtung berücksichtigt werden. Der PEB setzt sich aus einem erneuerbaren (PEBern.) und einem nicht erneuerbaren (PEBn.ern.) Anteil zusammen.
+Standortklima (SK): Klima am Gebäudestandort, das auf Basis der Primärdaten
+(1970 bis 1999) der Zentralanstalt für Meteorologie und Geodynamik für die Jahre 1978
+bis 2007 aktualisiert wurde.
+Endenergiebedarf (EEB): Energiemenge, die zur Deckung aller im Energieausweis berücksichtigten Bedarfe (EPB-Dienste) eines Gebäudes erforderlich ist. Der EEB umfasst
+den Bedarf für Heizung, Lüftung und Warmwasser, sowie dem Haushaltsstrombedarf,
+abzüglich allfälliger Endenergieerträge und zuzüglich eines jeweilig notwendigen
+Hilfsenergiebedarfs. Der EEB ist der Indikator für die Gesamtenergieeffizienz des
+Gebäudes.
+Betriebsbedingte Treibhausgasemissionen (CO2eq ): Gesamte dem Endenergiebedarf zuzurechnenden Treibhausgasemissionen, einschließlich jener Vorketten, die
+Bestandteil der Bundesländer Luftschadstoff-Inventur 1990–2022 des Umweltbundesamtes sind, wobei zukünftige Effizienzsteigerungen durch eine ex-ante Betrachtung
+berücksichtigt werden.
+Lebenszyklus-Treibhauspotenzial (GWPLC ): Treibhauspotenzial eines Gebäudes über
+den gesamten Lebenszyklus bei einem Bezugszeitraum von 50 Jahren.
+Werden auf diesem Energieausweis Energieeffizienzklassen unterhalb (schlechter als) der Stufe C ausgewiesen, so gilt dies als Aufforderung an den Gebäudeeigentümer
+zum Besuch einer zentralen Anlaufstelle (Energieberatungsstelle), um eine Renovierungsberatung zu erhalten, und zwar – je nachdem was früher eintritt – entweder
+unmittelbar nach Ablauf der Gültigkeit des Energieausweises oder fünf Jahre nach Ausstellung des Energieausweises.
+Bezüglich weiterer Begriffe wird auf das Dokument „OIB-Richtlinien – Begriffsbestimmungen“ auf www.oib.or.at verwiesen.
+Alle Werte gelten unter der Annahme eines normierten Benutzerverhaltens. Sie geben den Jahresbedarf pro Quadratmeter beheizter Brutto-Grundfläche an.
+Dieser Energieausweis entspricht den Vorgaben der OIB-Richtlinie 6 „Energieeinsparung und Wärmeschutz“ des Österreichischen Instituts für Bautechnik in Umsetzung der
+Richtlinie (EU) 2024/1275 des Europäischen Parlaments und des Rates vom 24. April 2024 über die Gesamtenergieeffizienz von Gebäuden (Neufassung). Der Ermittlungszeitraum
+für die Konversionsfaktoren für Primärenergie und Treibhausgasemissionen ist 2026 bis 2035. Dabei wurden übliche Allokationsregeln angewandt.
+1
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 21 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+22 von 34
+OIB-330.6-138/25
+OIB-Richtlinie 6
+Muster Energieausweis Wohngebäude (WG) Seite 1 (mit QR-Code)
+r--------,
+Energieausweis für Wohngebäude
+OIB-Richtlinie 6
+0 ia
+Ausgabe: September 2025
+1
+1
+OSTERREICHISCHES
+1
+1
+Logo
+:
+INSTITIIT FOR BAUTECHNIK
+:
+1. -
+BEZEICHNUNG
+Umsetzungsstand
+Gebäude(-teil)
+Baujahr
+Nutzungsprofil
+Letzte Veränderung
+Straße
+Katastralgemeinde
+PLZ/Ort
+KG-Nr.
+Grundstücksnr.
+Seehöhe
+-
+-
+-
+-
+-
+-
+-
+.1
+Planung oder Bestand
+### m
+Klimaregion
+SPEZIFISCHER REFERENZ-HEIZWÄRMEBEDARF und ENDENERGIEBEDARF (Raumheizung inkl. Raumlüftung, Warmwasser und
+Haushaltsstrom) jeweils unter STANDORTKLIMA-(SK)-Bedingungen
+Thermische Gebäudehülle
+HWBRef, SK
+Gesamtenergieeffizienz
+EEBSK
+B
+(Beispiel)
+Cfossil
+(Beispiel)
+Endenergiebedarf
+QEEB,SK =
+###.### kWh/a
+EEBSK =
+###,# kWh/m²a
+Primärenergiebedarf
+QPEB,SK =
+###.### kWh/a
+PEBSK =
+###,# kWh/m²a
+QCO2eq,SK =
+###.### kgCO2eq/a
+CO2eq,SK =
+###,# kgCO2eq/m²a
+Betriebsbedingte Treibhausgasemissionen
+Anteil von am Standort erzeugter erneuerbarer Energie
+xern.,SK =
+##,# %
+Lebenszyklus-Treibhauspotenzial (erst anzugeben ab rechtlicher Verpflichtung)
+GWPLC =
+###,# kgCO2eq/m²
+Referenz-Heizwärmebedarf (HWBRef ): Wärmemenge, die den konditionierten
+Räumen zugeführt werden muss, um die Bemessungs-Innentemperatur einzuhalten
+ohne Berücksichtigung der Wärmeverluste des gebäudetechnischen Systems sowie
+ohne allfällige Erträge aus Wärmerückgewinnung. Der HWBRef ist ein Indikator für die
+Energieeffizienz der thermischen Gebäudehülle.
+Primärenergiebedarf (PEB): Energiemenge, bestehend aus dem Endenergiebedarf
+einschließlich der Verluste in Vorketten, wobei zukünftige Effizienzsteigerungen durch
+eine ex-ante Betrachtung berücksichtigt werden. Der PEB setzt sich aus einem erneuerbaren (PEBern.) und einem nicht erneuerbaren (PEBn.ern.) Anteil zusammen.
+Standortklima (SK): Klima am Gebäudestandort, das auf Basis der Primärdaten
+(1970 bis 1999) der Zentralanstalt für Meteorologie und Geodynamik für die Jahre 1978
+bis 2007 aktualisiert wurde.
+Endenergiebedarf (EEB): Energiemenge, die zur Deckung aller im Energieausweis berücksichtigten Bedarfe (EPB-Dienste) eines Gebäudes erforderlich ist. Der EEB umfasst
+den Bedarf für Heizung, Lüftung und Warmwasser, sowie dem Haushaltsstrombedarf,
+abzüglich allfälliger Endenergieerträge und zuzüglich eines jeweilig notwendigen
+Hilfsenergiebedarfs. Der EEB ist der Indikator für die Gesamtenergieeffizienz des
+Gebäudes.
+Betriebsbedingte Treibhausgasemissionen (CO2eq ): Gesamte dem Endenergiebedarf zuzurechnenden Treibhausgasemissionen, einschließlich jener Vorketten, die
+Bestandteil der Bundesländer Luftschadstoff-Inventur 1990–2022 des Umweltbundesamtes sind, wobei zukünftige Effizienzsteigerungen durch eine ex-ante Betrachtung
+berücksichtigt werden.
+Lebenszyklus-Treibhauspotenzial (GWPLC ): Treibhauspotenzial eines Gebäudes über
+den gesamten Lebenszyklus bei einem Bezugszeitraum von 50 Jahren.
+Werden auf diesem Energieausweis Energieeffizienzklassen unterhalb (schlechter als) der Stufe C ausgewiesen, so gilt dies als Aufforderung an den Gebäudeeigentümer zum Besuch einer zentralen Anlaufstelle (Energieberatungsstelle), um eine Renovierungsberatung zu
+erhalten, und zwar – je nachdem was früher eintritt – entweder unmittelbar nach Ablauf der Gültigkeit des Energieausweises oder fünf
+Jahre nach Ausstellung des Energieausweises.
+Bezüglich weiterer Begriffe wird auf das Dokument „OIB-Richtlinien – Begriffsbestimmungen“ auf www.oib.or.at verwiesen.
+Alle Werte gelten unter der Annahme eines normierten Benutzerverhaltens. Sie geben den Jahresbedarf pro Quadratmeter beheizter BruttoGrundfläche an.
+QR-Code
+Dieser Energieausweis entspricht den Vorgaben der OIB-Richtlinie 6 „Energieeinsparung und Wärmeschutz“ des Österreichischen Instituts für
+Bautechnik in Umsetzung der Richtlinie (EU) 2024/1275 des Europäischen Parlaments und des Rates vom 24. April 2024 über die Gesamtenergieeffizienz von Gebäuden (Neufassung). Der Ermittlungszeitraum für die Konversionsfaktoren für Primärenergie und Treibhausgasemissionen
+ist 2026 bis 2035. Dabei wurden übliche Allokationsregeln angewandt.
+1
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 22 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+23 von 34
+OIB-330.6-138/25
+OIB-Richtlinie 6
+Muster Energieausweis Wohngebäude (WG) Seite 2
+r--------,
+Energieausweis für Wohngebäude
+OIB-Richtlinie 6
+0 ia
+Ausgabe: September 2025
+1
+1
+OSTERREICHISCHES
+1
+1
+Logo
+:
+INSTITIIT FOR BAUTECHNIK
+:
+1. -
+GEBÄUDEKENNDATEN
+-
+-
+-
+-
+-
+-
+.1
+-
+EA-Art:
+Brutto-Grundfläche (BGF)
+#.###,# m²
+Kompaktheit (A/V)
+#,## 1/m
+Solarthermieanlage
+Bezugsfläche (BF)
+#.###,# m²
+charakteristische Länge ( c)
+#,## m
+Photovoltaikanlage
+Brutto-Volumen (VB)
+#.###,# m³
+Norm-Außentemperatur
+#,# °C
+Stromspeicher
+Gebäude-Hüllfläche (A)
+#.###,# m²
+Bemessungstemperatur (Heizfall)
+20,0 °C
+WW-WB-System (primär)
+Teil-BGF
+#.###,# m²
+Teil-BF
+#.###,# m²
+Teil-VB
+#.###,# m³
+Bauweise
+##,# m²
+##,# kWp
+#.###,# kWh
+WW-WB-System (sekundär, opt.)
+RH-WB-System (primär)
+mittlerer U-Wert
+#,## W/m²K
+Art der Lüftungsanlage
+RH-WB-System (sekundär, opt.)
+NT-Wärmeverteilsystem
+Ja / Nein
+Reaktion auf ext. Signale möglich
+Ja / Nein
+WÄRME- UND ENERGIEBEDARF (Referenzklima, RK)
+Anforderungen NEUBAU /
+GRÖßERE RENOVIERUNG
+Ergebnisse
+Referenz-Heizwärmebedarf
+HWBRef,RK =
+###,# kWh/m2a
+entspricht / entspricht nicht
+HWBRef,Bem,RK =
+###,# kWh/m²a
+Referenz-Heizwärmebedarf
+HWBRef,RK =
+###,# kWh/m2a
+entspricht / entspricht nicht
+HWBRef,max,RK =
+###,# kWh/m²a
+Endenergiebedarf
+EEBRK =
+###,# kWh/m2a
+entspricht / entspricht nicht
+EEBzul,RK =
+###,# kWh/m²a
+Primärenergiebedarf
+PEBRK =
+###,# kWh/m2a
+entspricht / entspricht nicht
+PEBzul,RK =
+###,# kWh/m²a
+PEBTaxo,RK =
+###,# kWh/m2a
+entspricht / entspricht nicht
+PEBTaxo,zul,RK =
+###,# kWh/m²a
+PPV/ST =
+###,# kWp oder m²
+entspricht / entspricht nicht
+PPV/ST,OIB,min = ###,# kWp oder m²
+Primärenergiebedarf (Taxonomie)
+Solargebot (Photovoltaik/Solarthermie)
+WÄRME- UND ENERGIEBEDARF (Standortklima, SK)
+QHWB,Ref,SK =
+###.### kWh/a
+HWBRef,SK =
+###,# kWh/m2a
+Heizwärmebedarf
+QHWB,SK =
+###.### kWh/a
+HWBSK =
+###,# kWh/m2a
+Warmwasserwärmebedarf
+QWWWB =
+###.### kWh/a
+WWWB =
+###,# kWh/m2a
+Heizenergiebedarf
+QHEB,SK =
+###.### kWh/a
+HEBSK =
+###,# kWh/m2a
+Energieaufwandszahl Raumheizung
+eAWZ,RH =
+#,##
+Energieaufwandszahl Warmwasser
+eAWZ,WW =
+#,##
+Referenz-Heizwärmebedarf
+Energieaufwandszahl Heizen
+Haushaltsstrombedarf
+QHHSB =
+###.### kWh/a
+eAWZ,H =
+#,##
+HHSB =
+###,# kWh/m2a
+QEEB,SK =
+###.### kWh/a
+EEBSK =
+###,# kWh/m2a
+Primärenergiebedarf nicht erneuerbar
+QPEBn.ern.,SK =
+###.### kWh/a
+PEBn.ern.,SK =
+###,# kWh/m2a
+Primärenergiebedarf erneuerbar
+QPEBern.,SK =
+###.### kWh/a
+PEBern.,SK =
+###,# kWh/m2a
+Photovoltaik/Solarthermie-Ertrag
+QPVE/STE,Brutto,SK =
+###.### kWh/a
+PV/STEBrutto,SK =
+###,# kWh/m2a
+QPVE,Exp,SK =
+###.### kWh/a
+PVEExp,SK =
+###,# kWh/m2a
+Endenergiebedarf
+Photovoltaik-Export
+ERSTELLT
+GWR-Zahl
+Ersteller
+Ausstellungsdatum
+Unterschrift
+Gültigkeitsdatum
+Geschäftszahl
+Die Energiekennzahlen dieses Energieausweises dienen ausschließlich der Information. Aufgrund der normativen Eingangsparameter können bei tatsächlicher Nutzung erhebliche Abweichungen von den angegeben Werten auftreten. Insbesondere Nutzungseinheiten unterschiedlicher Lage können aus Gründen der Geometrie und Lage hinsichtlich ihrer Energiekennzahlen von den hier angegebenen abweichen.
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+2
+Seite 23 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+24 von 34
+OIB-330.6-138/25
+OIB-Richtlinie 6
+Muster Energieausweis Nicht-Wohngebäude (NWG) ohne Kühlung Seite 1 (ohne QR-Code)
+Energieausweis für Nicht-Wohngebäude ohne Kühlung
+OIB-Richtlinie 6
+0 ia
+Ausgabe: September 2025
+OSTERREICHISCHES
+INSTITIIT FOR BAUTECHNIK
+BEZEICHNUNG
+Umsetzungsstand
+Gebäude(-teil)
+Baujahr
+Nutzungsprofil
+Letzte Veränderung
+Straße
+Katastralgemeinde
+PLZ/Ort
+KG-Nr.
+Grundstücksnr.
+Seehöhe
+r--------,
+1
+1
+1
+1
+Logo
+:
+:
+1. -
+-
+-
+-
+-
+-
+-
+.1
+-
+Planung oder Bestand
+### m
+Klimaregion
+SPEZIFISCHER REFERENZ-HEIZWÄRMEBEDARF und ENDENERGIEBEDARF (Raumheizung inkl. Raumlüftung, Warmwasser,
+Beleuchtung und Betriebsstrom) jeweils unter STANDORTKLIMA-(SK)-Bedingungen
+Thermische Gebäudehülle
+HWBRef, SK
+Gesamtenergieeffizienz
+EEBSK
+B
+(Beispiel)
+Cfossil
+(Beispiel)
+Endenergiebedarf
+QEEB,SK =
+###.### kWh/a
+EEBSK =
+###,# kWh/m²a
+Primärenergiebedarf
+QPEB,SK =
+###.### kWh/a
+PEBSK =
+###,# kWh/m²a
+QCO2eq,SK =
+###.### kgCO2eq/a
+CO2eq,SK =
+###,# kgCO2eq/m²a
+Betriebsbedingte Treibhausgasemissionen
+Anteil von am Standort erzeugter erneuerbarer Energie
+xern.,SK =
+##,# %
+Lebenszyklus-Treibhauspotenzial (erst anzugeben ab rechtlicher Verpflichtung)
+GWPLC =
+###,# kgCO2eq/m²
+Referenz-Heizwärmebedarf (HWBRef ): Wärmemenge, die den konditionierten
+Räumen zugeführt werden muss, um die Bemessungs-Innentemperatur einzuhalten
+ohne Berücksichtigung der Wärmeverluste des gebäudetechnischen Systems sowie
+ohne allfällige Erträge aus Wärmerückgewinnung. Der HWBRef ist ein Indikator für die
+Energieeffizienz der thermischen Gebäudehülle.
+Primärenergiebedarf (PEB): Energiemenge, bestehend aus dem Endenergiebedarf
+einschließlich der Verluste in Vorketten, wobei zukünftige Effizienzsteigerungen durch
+eine ex-ante Betrachtung berücksichtigt werden. Der PEB setzt sich aus einem erneuerbaren (PEBern.) und einem nicht erneuerbaren (PEBn.ern.) Anteil zusammen.
+Standortklima (SK): Klima am Gebäudestandort, das auf Basis der Primärdaten
+(1970 bis 1999) der Zentralanstalt für Meteorologie und Geodynamik für die Jahre 1978
+bis 2007 aktualisiert wurde.
+Endenergiebedarf (EEB): Energiemenge, die zur Deckung aller im Energieausweis berücksichtigten Bedarfe (EPB-Dienste) eines Gebäudes erforderlich ist. Der EEB umfasst
+den Bedarf für Heizung, Lüftung (inkl. Befeuchtung), Warmwasser und Beleuchtung,
+sowie dem Betriebsstrombedarf, abzüglich allfälliger Endenergieerträge und zuzüglich
+eines jeweilig notwendigen Hilfsenergiebedarfs. Der EEB ist der Indikator für die
+Gesamtenergieeffizienz des Gebäudes.
+Betriebsbedingte Treibhausgasemissionen (CO2eq ): Gesamte dem Endenergiebedarf zuzurechnenden Treibhausgasemissionen, einschließlich jener Vorketten, die
+Bestandteil der Bundesländer Luftschadstoff-Inventur 1990–2022 des Umweltbundesamtes sind, wobei zukünftige Effizienzsteigerungen durch eine ex-ante Betrachtung
+berücksichtigt werden.
+Lebenszyklus-Treibhauspotenzial (GWPLC ): Treibhauspotenzial eines Gebäudes über
+den gesamten Lebenszyklus bei einem Bezugszeitraum von 50 Jahren.
+Werden auf diesem Energieausweis Energieeffizienzklassen unterhalb (schlechter als) der Stufe C ausgewiesen, so gilt dies als Aufforderung an den Gebäudeeigentümer
+zum Besuch einer zentralen Anlaufstelle (Energieberatungsstelle), um eine Renovierungsberatung zu erhalten, und zwar – je nachdem was früher eintritt – entweder
+unmittelbar nach Ablauf der Gültigkeit des Energieausweises oder fünf Jahre nach Ausstellung des Energieausweises.
+Bezüglich weiterer Begriffe wird auf das Dokument „OIB-Richtlinien – Begriffsbestimmungen“ auf www.oib.or.at verwiesen.
+Alle Werte gelten unter der Annahme eines normierten Benutzerverhaltens. Sie geben den Jahresbedarf pro Quadratmeter beheizter Brutto-Grundfläche an.
+Dieser Energieausweis entspricht den Vorgaben der OIB-Richtlinie 6 „Energieeinsparung und Wärmeschutz“ des Österreichischen Instituts für Bautechnik in Umsetzung der
+Richtlinie (EU) 2024/1275 des Europäischen Parlaments und des Rates vom 24. April 2024 über die Gesamtenergieeffizienz von Gebäuden (Neufassung). Der Ermittlungszeitraum
+für die Konversionsfaktoren für Primärenergie und Treibhausgasemissionen ist 2026 bis 2035. Dabei wurden übliche Allokationsregeln angewandt.
+1
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 24 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+25 von 34
+OIB-330.6-138/25
+OIB-Richtlinie 6
+Muster Energieausweis Nicht-Wohngebäude (NWG) ohne Kühlung Seite 1 (mit QR-Code)
+Energieausweis für Nicht-Wohngebäude ohne Kühlung
+OIB-Richtlinie 6
+0 ia
+Ausgabe: September 2025
+OSTERREICHISCHES
+INSTITIIT FOR BAUTECHNIK
+BEZEICHNUNG
+Umsetzungsstand
+Gebäude(-teil)
+Baujahr
+Nutzungsprofil
+Letzte Veränderung
+Straße
+Katastralgemeinde
+PLZ/Ort
+KG-Nr.
+Grundstücksnr.
+Seehöhe
+r--------,
+1
+1
+1
+1
+Logo
+:
+:
+1. -
+-
+-
+-
+-
+-
+-
+-
+.1
+Planung oder Bestand
+### m
+Klimaregion
+SPEZIFISCHER REFERENZ-HEIZWÄRMEBEDARF und ENDENERGIEBEDARF (Raumheizung inkl. Raumlüftung, Warmwasser,
+Beleuchtung und Betriebsstrom) jeweils unter STANDORTKLIMA-(SK)-Bedingungen
+Thermische Gebäudehülle
+HWBRef, SK
+Gesamtenergieeffizienz
+EEBSK
+B
+(Beispiel)
+Cfossil
+(Beispiel)
+Endenergiebedarf
+QEEB,SK =
+###.### kWh/a
+EEBSK =
+###,# kWh/m²a
+Primärenergiebedarf
+QPEB,SK =
+###.### kWh/a
+PEBSK =
+###,# kWh/m²a
+QCO2eq,SK =
+###.### kgCO2eq/a
+CO2eq,SK =
+###,# kgCO2eq/m²a
+Betriebsbedingte Treibhausgasemissionen
+Anteil von am Standort erzeugter erneuerbarer Energie
+xern.,SK =
+##,# %
+Lebenszyklus-Treibhauspotenzial (erst anzugeben ab rechtlicher Verpflichtung)
+GWPLC =
+###,# kgCO2eq/m²
+Referenz-Heizwärmebedarf (HWBRef ): Wärmemenge, die den konditionierten
+Räumen zugeführt werden muss, um die Bemessungs-Innentemperatur einzuhalten
+ohne Berücksichtigung der Wärmeverluste des gebäudetechnischen Systems sowie
+ohne allfällige Erträge aus Wärmerückgewinnung. Der HWBRef ist ein Indikator für die
+Energieeffizienz der thermischen Gebäudehülle.
+Primärenergiebedarf (PEB): Energiemenge, bestehend aus dem Endenergiebedarf
+einschließlich der Verluste in Vorketten, wobei zukünftige Effizienzsteigerungen durch
+eine ex-ante Betrachtung berücksichtigt werden. Der PEB setzt sich aus einem erneuerbaren (PEBern.) und einem nicht erneuerbaren (PEBn.ern.) Anteil zusammen.
+Standortklima (SK): Klima am Gebäudestandort, das auf Basis der Primärdaten
+(1970 bis 1999) der Zentralanstalt für Meteorologie und Geodynamik für die Jahre 1978
+bis 2007 aktualisiert wurde.
+Endenergiebedarf (EEB): Energiemenge, die zur Deckung aller im Energieausweis berücksichtigten Bedarfe (EPB-Dienste) eines Gebäudes erforderlich ist. Der EEB umfasst
+den Bedarf für Heizung, Lüftung (inkl. Befeuchtung), Warmwasser und Beleuchtung,
+sowie dem Betriebsstrombedarf, abzüglich allfälliger Endenergieerträge und zuzüglich
+eines jeweilig notwendigen Hilfsenergiebedarfs. Der EEB ist der Indikator für die
+Gesamtenergieeffizienz des Gebäudes.
+Betriebsbedingte Treibhausgasemissionen (CO2eq ): Gesamte dem Endenergiebedarf zuzurechnenden Treibhausgasemissionen, einschließlich jener Vorketten, die
+Bestandteil der Bundesländer Luftschadstoff-Inventur 1990–2022 des Umweltbundesamtes sind, wobei zukünftige Effizienzsteigerungen durch eine ex-ante Betrachtung
+berücksichtigt werden.
+Lebenszyklus-Treibhauspotenzial (GWPLC ): Treibhauspotenzial eines Gebäudes über
+den gesamten Lebenszyklus bei einem Bezugszeitraum von 50 Jahren.
+Werden auf diesem Energieausweis Energieeffizienzklassen unterhalb (schlechter als) der Stufe C ausgewiesen, so gilt dies als Aufforderung an den Gebäudeeigentümer zum Besuch einer zentralen Anlaufstelle (Energieberatungsstelle), um eine Renovierungsberatung zu
+erhalten, und zwar – je nachdem was früher eintritt – entweder unmittelbar nach Ablauf der Gültigkeit des Energieausweises oder fünf
+Jahre nach Ausstellung des Energieausweises.
+Bezüglich weiterer Begriffe wird auf das Dokument „OIB-Richtlinien – Begriffsbestimmungen“ auf www.oib.or.at verwiesen.
+Alle Werte gelten unter der Annahme eines normierten Benutzerverhaltens. Sie geben den Jahresbedarf pro Quadratmeter beheizter BruttoGrundfläche an.
+QR-Code
+Dieser Energieausweis entspricht den Vorgaben der OIB-Richtlinie 6 „Energieeinsparung und Wärmeschutz“ des Österreichischen Instituts für
+Bautechnik in Umsetzung der Richtlinie (EU) 2024/1275 des Europäischen Parlaments und des Rates vom 24. April 2024 über die Gesamtenergieeffizienz von Gebäuden (Neufassung). Der Ermittlungszeitraum für die Konversionsfaktoren für Primärenergie und Treibhausgasemissionen
+ist 2026 bis 2035. Dabei wurden übliche Allokationsregeln angewandt.
+1
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 25 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+26 von 34
+OIB-330.6-138/25
+OIB-Richtlinie 6
+Muster Energieausweis Nicht-Wohngebäude (NWG) ohne Kühlung Seite 2
+r--------,
+Energieausweis für Nicht-Wohngebäude ohne Kühlung
+OIB-Richtlinie 6
+0 ia
+Ausgabe: September 2025
+1
+1
+OSTERREICHISCHES
+1
+1
+Logo
+:
+INSTITIIT FOR BAUTECHNIK
+:
+1. -
+GEBÄUDEKENNDATEN
+-
+-
+-
+-
+-
+-
+.1
+-
+EA-Art:
+Brutto-Grundfläche (BGF)
+#.###,# m²
+Kompaktheit (A/V)
+#,## 1/m
+Solarthermieanlage
+Bezugsfläche (BF)
+#.###,# m²
+charakteristische Länge ( c)
+#,## m
+Photovoltaikanlage
+Brutto-Volumen (VB)
+#.###,# m³
+Norm-Außentemperatur
+#,# °C
+Stromspeicher
+Gebäude-Hüllfläche (A)
+#.###,# m²
+Bemessungstemperatur (Heizfall)
+20,0 °C
+WW-WB-System (primär)
+Teil-BGF
+#.###,# m²
+Bemessungstemperatur (Kühlfall)
+26,0 °C
+WW-WB-System (sekundär, opt.)
+Teil-BF
+#.###,# m²
+Teil-VB
+#.###,# m³
+mittlerer U-Wert
+#,## W/m²K
+Bauweise
+##,# m²
+##,# kWp
+#.###,# kWh
+RH-WB-System (primär)
+Art der Lüftungsanlage
+Raumluftqualitätsüberwachung
+Ja / Nein
+RH-WB-System (sekundär, opt.)
+NT-Wärmeverteilsystem
+Ja / Nein
+Reaktion auf ext. Signale möglich
+Ja / Nein
+WÄRME- UND ENERGIEBEDARF (Referenzklima, RK)
+Anforderungen NEUBAU /
+GRÖßERE RENOVIERUNG
+Ergebnisse
+Referenz-Heizwärmebedarf
+HWBRef,RK =
+###,# kWh/m2a
+entspricht / entspricht nicht
+HWBRef,Bem,RK =
+###,# kWh/m²a
+Referenz-Heizwärmebedarf
+HWBRef,RK =
+###,# kWh/m2a
+entspricht / entspricht nicht
+HWBRef,max,RK =
+###,# kWh/m²a
+KB*RK =
+###,# kWh/m3a
+entspricht / entspricht nicht
+KB*zul,RK =
+###,# kWh/m3a
+Endenergiebedarf
+EEBRK =
+###,# kWh/m2a
+entspricht / entspricht nicht
+EEBzul,RK =
+###,# kWh/m²a
+Primärenergiebedarf
+PEBRK =
+###,# kWh/m2a
+entspricht / entspricht nicht
+PEBzul,RK =
+###,# kWh/m²a
+PEBTaxo,RK =
+###,# kWh/m2a
+entspricht / entspricht nicht
+PEBTaxo,zul,RK =
+###,# kWh/m²a
+PPV/ST =
+###,# kWp oder m²
+entspricht / entspricht nicht
+PPV/ST,OIB,min = ###,# kWp oder m²
+Außeninduzierter Kühlbedarf
+Primärenergiebedarf (Taxonomie)
+Solargebot (Photovoltaik/Solarthermie)
+WÄRME- UND ENERGIEBEDARF (Standortklima, SK)
+QHWB,Ref,SK =
+###.### kWh/a
+HWBRef,SK =
+###,# kWh/m2a
+Heizwärmebedarf
+QHWB,SK =
+###.### kWh/a
+HWBSK =
+###,# kWh/m2a
+Warmwasserwärmebedarf
+QWWWB =
+###.### kWh/a
+WWWB =
+###,# kWh/m2a
+Heizenergiebedarf
+QHEB,SK =
+###.### kWh/a
+HEBSK =
+###,# kWh/m2a
+Energieaufwandszahl Raumheizung
+eAWZ,RH =
+#,##
+Energieaufwandszahl Warmwasser
+eAWZ,WW =
+#,##
+Referenz-Heizwärmebedarf
+Energieaufwandszahl Heizen
+eAWZ,H =
+#,##
+QBSB =
+###.### kWh/a
+BSB =
+###,# kWh/m2a
+Befeuchtungsenergiebedarf
+QBefEB,SK =
+###.### kWh/a
+BefEBSK =
+###,# kWh/m2a
+Beleuchtungsenergiebedarf
+QBelEB =
+###.### kWh/a
+BelEB =
+###,# kWh/m2a
+Endenergiebedarf
+QEEB,SK =
+###.### kWh/a
+EEBSK =
+###,# kWh/m2a
+Primärenergiebedarf nicht erneuerbar
+QPEBn.ern.,SK =
+###.### kWh/a
+PEBn.ern.,SK =
+###,# kWh/m2a
+Primärenergiebedarf erneuerbar
+QPEBern.,SK =
+###.### kWh/a
+PEBern.,SK =
+###,# kWh/m2a
+Photovoltaik/Solarthermie-Ertrag
+QPVE/STE,Brutto,SK =
+###.### kWh/a
+PV/STEBrutto,SK =
+###,# kWh/m2a
+QPVE,Exp,SK =
+###.### kWh/a
+PVEExp,SK =
+###,# kWh/m2a
+Betriebsstrombedarf
+Photovoltaik-Export
+ERSTELLT
+GWR-Zahl
+Ersteller
+Ausstellungsdatum
+Unterschrift
+Gültigkeitsdatum
+Geschäftszahl
+Die Energiekennzahlen dieses Energieausweises dienen ausschließlich der Information. Aufgrund der normativen Eingangsparameter können bei tatsächlicher Nutzung erhebliche Abweichungen von den angegeben Werten auftreten. Insbesondere Nutzungseinheiten unterschiedlicher Lage können aus Gründen der Geometrie und Lage hinsichtlich ihrer Energiekennzahlen von den hier angegebenen abweichen.
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+2
+Seite 26 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+27 von 34
+OIB-330.6-138/25
+OIB-Richtlinie 6
+Muster Energieausweis Nicht-Wohngebäude (NWG) mit Kühlung Seite 1 (ohne QR-Code)
+r--------,
+Energieausweis für Nicht-Wohngebäude mit Kühlung
+OIB-Richtlinie 6
+0 ia
+Ausgabe: September 2025
+1
+1
+OSTERREICHISCHES
+:
+INSTITIIT FOR BAUTECHNIK
+BEZEICHNUNG
+Umsetzungsstand
+Gebäude(-teil)
+Baujahr
+Nutzungsprofil
+Letzte Veränderung
+Straße
+Katastralgemeinde
+PLZ/Ort
+KG-Nr.
+Grundstücksnr.
+Seehöhe
+1
+1
+Logo
+:
+1. -
+-
+-
+-
+-
+-
+-
+.1
+-
+Planung oder Bestand
+### m
+Klimaregion
+SPEZIFISCHER REFERENZ-HEIZWÄRMEBEDARF und ENDENERGIEBEDARF (Raumheizung inkl. Raumlüftung, Raumkühlung,
+Warmwasser, Beleuchtung und Betriebsstrom) jeweils unter STANDORTKLIMA-(SK)-Bedingungen
+Thermische Gebäudehülle
+HWBRef, SK
+Gesamtenergieeffizienz
+EEBSK
+B
+(Beispiel)
+Cfossil
+(Beispiel)
+Endenergiebedarf
+QEEB,SK =
+###.### kWh/a
+EEBSK =
+###,# kWh/m²a
+Primärenergiebedarf
+QPEB,SK =
+###.### kWh/a
+PEBSK =
+###,# kWh/m²a
+QCO2eq,SK =
+###.### kgCO2eq/a
+CO2eq,SK =
+###,# kgCO2eq/m²a
+Betriebsbedingte Treibhausgasemissionen
+Anteil von am Standort erzeugter erneuerbarer Energie
+xern.,SK =
+##,# %
+Lebenszyklus-Treibhauspotenzial (erst anzugeben ab rechtlicher Verpflichtung)
+GWPLC =
+###,# kgCO2eq/m²
+Referenz-Heizwärmebedarf (HWBRef ): Wärmemenge, die den konditionierten
+Räumen zugeführt werden muss, um die Bemessungs-Innentemperatur einzuhalten
+ohne Berücksichtigung der Wärmeverluste des gebäudetechnischen Systems sowie
+ohne allfällige Erträge aus Wärmerückgewinnung. Der HWBRef ist ein Indikator für die
+Energieeffizienz der thermischen Gebäudehülle.
+Primärenergiebedarf (PEB): Energiemenge, bestehend aus dem Endenergiebedarf
+einschließlich der Verluste in Vorketten, wobei zukünftige Effizienzsteigerungen durch
+eine ex-ante Betrachtung berücksichtigt werden. Der PEB setzt sich aus einem erneuerbaren (PEBern.) und einem nicht erneuerbaren (PEBn.ern.) Anteil zusammen.
+Standortklima (SK): Klima am Gebäudestandort, das auf Basis der Primärdaten
+(1970 bis 1999) der Zentralanstalt für Meteorologie und Geodynamik für die Jahre 1978
+bis 2007 aktualisiert wurde.
+Endenergiebedarf (EEB): Energiemenge, die zur Deckung aller im Energieausweis
+berücksichtigten Bedarfe (EPB-Dienste) eines Gebäudes erforderlich ist. Der EEB umfasst den Bedarf für Heizung, Kühlung, Lüftung (inkl. Befeuchtung und Entfeuchtung),
+Warmwasser und Beleuchtung, sowie dem Betriebsstrombedarf, abzüglich allfälliger
+Endenergieerträge und zuzüglich eines jeweilig notwendigen Hilfsenergiebedarfs.
+Der EEB ist der Indikator für die Gesamtenergieeffizienz des Gebäudes.
+Betriebsbedingte Treibhausgasemissionen (CO2eq ): Gesamte dem Endenergiebedarf zuzurechnenden Treibhausgasemissionen, einschließlich jener Vorketten, die
+Bestandteil der Bundesländer Luftschadstoff-Inventur 1990–2022 des Umweltbundesamtes sind, wobei zukünftige Effizienzsteigerungen durch eine ex-ante Betrachtung
+berücksichtigt werden.
+Lebenszyklus-Treibhauspotenzial (GWPLC ): Treibhauspotenzial eines Gebäudes über
+den gesamten Lebenszyklus bei einem Bezugszeitraum von 50 Jahren.
+Werden auf diesem Energieausweis Energieeffizienzklassen unterhalb (schlechter als) der Stufe C ausgewiesen, so gilt dies als Aufforderung an den Gebäudeeigentümer
+zum Besuch einer zentralen Anlaufstelle (Energieberatungsstelle), um eine Renovierungsberatung zu erhalten, und zwar – je nachdem was früher eintritt – entweder
+unmittelbar nach Ablauf der Gültigkeit des Energieausweises oder fünf Jahre nach Ausstellung des Energieausweises.
+Bezüglich weiterer Begriffe wird auf das Dokument „OIB-Richtlinien – Begriffsbestimmungen“ auf www.oib.or.at verwiesen.
+Alle Werte gelten unter der Annahme eines normierten Benutzerverhaltens. Sie geben den Jahresbedarf pro Quadratmeter beheizter Brutto-Grundfläche an.
+Dieser Energieausweis entspricht den Vorgaben der OIB-Richtlinie 6 „Energieeinsparung und Wärmeschutz“ des Österreichischen Instituts für Bautechnik in Umsetzung der
+Richtlinie (EU) 2024/1275 des Europäischen Parlaments und des Rates vom 24. April 2024 über die Gesamtenergieeffizienz von Gebäuden (Neufassung). Der Ermittlungszeitraum
+für die Konversionsfaktoren für Primärenergie und Treibhausgasemissionen ist 2026 bis 2035. Dabei wurden übliche Allokationsregeln angewandt.
+1
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 27 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+28 von 34
+OIB-330.6-138/25
+OIB-Richtlinie 6
+Muster Energieausweis Nicht-Wohngebäude (NWG) mit Kühlung Seite 1 (mit QR-Code)
+r--------,
+Energieausweis für Nicht-Wohngebäude mit Kühlung
+OIB-Richtlinie 6
+0 ia
+Ausgabe: September 2025
+1
+1
+OSTERREICHISCHES
+:
+INSTITIIT FOR BAUTECHNIK
+BEZEICHNUNG
+Umsetzungsstand
+Gebäude(-teil)
+Baujahr
+Nutzungsprofil
+Letzte Veränderung
+Straße
+Katastralgemeinde
+PLZ/Ort
+KG-Nr.
+Grundstücksnr.
+Seehöhe
+1
+1
+Logo
+:
+1. -
+-
+-
+-
+-
+-
+-
+-
+.1
+Planung oder Bestand
+### m
+Klimaregion
+SPEZIFISCHER REFERENZ-HEIZWÄRMEBEDARF und ENDENERGIEBEDARF (Raumheizung inkl. Raumlüftung, Raumkühlung,
+Warmwasser, Beleuchtung und Betriebsstrom) jeweils unter STANDORTKLIMA-(SK)-Bedingungen
+Thermische Gebäudehülle
+HWBRef, SK
+Gesamtenergieeffizienz
+EEBSK
+B
+(Beispiel)
+Cfossil
+(Beispiel)
+Endenergiebedarf
+QEEB,SK =
+###.### kWh/a
+EEBSK =
+###,# kWh/m²a
+Primärenergiebedarf
+QPEB,SK =
+###.### kWh/a
+PEBSK =
+###,# kWh/m²a
+QCO2eq,SK =
+###.### kgCO2eq/a
+CO2eq,SK =
+###,# kgCO2eq/m²a
+Betriebsbedingte Treibhausgasemissionen
+Anteil von am Standort erzeugter erneuerbarer Energie
+xern.,SK =
+##,# %
+Lebenszyklus-Treibhauspotenzial (erst anzugeben ab rechtlicher Verpflichtung)
+GWPLC =
+###,# kgCO2eq/m²
+Referenz-Heizwärmebedarf (HWBRef ): Wärmemenge, die den konditionierten
+Räumen zugeführt werden muss, um die Bemessungs-Innentemperatur einzuhalten
+ohne Berücksichtigung der Wärmeverluste des gebäudetechnischen Systems sowie
+ohne allfällige Erträge aus Wärmerückgewinnung. Der HWBRef ist ein Indikator für die
+Energieeffizienz der thermischen Gebäudehülle.
+Primärenergiebedarf (PEB): Energiemenge, bestehend aus dem Endenergiebedarf
+einschließlich der Verluste in Vorketten, wobei zukünftige Effizienzsteigerungen durch
+eine ex-ante Betrachtung berücksichtigt werden. Der PEB setzt sich aus einem erneuerbaren (PEBern.) und einem nicht erneuerbaren (PEBn.ern.) Anteil zusammen.
+Standortklima (SK): Klima am Gebäudestandort, das auf Basis der Primärdaten
+(1970 bis 1999) der Zentralanstalt für Meteorologie und Geodynamik für die Jahre 1978
+bis 2007 aktualisiert wurde.
+Endenergiebedarf (EEB): Energiemenge, die zur Deckung aller im Energieausweis
+berücksichtigten Bedarfe (EPB-Dienste) eines Gebäudes erforderlich ist. Der EEB umfasst den Bedarf für Heizung, Kühlung, Lüftung (inkl. Befeuchtung und Entfeuchtung),
+Warmwasser und Beleuchtung, sowie dem Betriebsstrombedarf, abzüglich allfälliger
+Endenergieerträge und zuzüglich eines jeweilig notwendigen Hilfsenergiebedarfs.
+Der EEB ist der Indikator für die Gesamtenergieeffizienz des Gebäudes.
+Betriebsbedingte Treibhausgasemissionen (CO2eq ): Gesamte dem Endenergiebedarf zuzurechnenden Treibhausgasemissionen, einschließlich jener Vorketten, die
+Bestandteil der Bundesländer Luftschadstoff-Inventur 1990–2022 des Umweltbundesamtes sind, wobei zukünftige Effizienzsteigerungen durch eine ex-ante Betrachtung
+berücksichtigt werden.
+Lebenszyklus-Treibhauspotenzial (GWPLC ): Treibhauspotenzial eines Gebäudes über
+den gesamten Lebenszyklus bei einem Bezugszeitraum von 50 Jahren.
+Werden auf diesem Energieausweis Energieeffizienzklassen unterhalb (schlechter als) der Stufe C ausgewiesen, so gilt dies als Aufforderung an den Gebäudeeigentümer zum Besuch einer zentralen Anlaufstelle (Energieberatungsstelle), um eine Renovierungsberatung zu
+erhalten, und zwar – je nachdem was früher eintritt – entweder unmittelbar nach Ablauf der Gültigkeit des Energieausweises oder fünf
+Jahre nach Ausstellung des Energieausweises.
+Bezüglich weiterer Begriffe wird auf das Dokument „OIB-Richtlinien – Begriffsbestimmungen“ auf www.oib.or.at verwiesen.
+Alle Werte gelten unter der Annahme eines normierten Benutzerverhaltens. Sie geben den Jahresbedarf pro Quadratmeter beheizter BruttoGrundfläche an.
+QR-Code
+Dieser Energieausweis entspricht den Vorgaben der OIB-Richtlinie 6 „Energieeinsparung und Wärmeschutz“ des Österreichischen Instituts für
+Bautechnik in Umsetzung der Richtlinie (EU) 2024/1275 des Europäischen Parlaments und des Rates vom 24. April 2024 über die Gesamtenergieeffizienz von Gebäuden (Neufassung). Der Ermittlungszeitraum für die Konversionsfaktoren für Primärenergie und Treibhausgasemissionen
+ist 2026 bis 2035. Dabei wurden übliche Allokationsregeln angewandt.
+1
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 28 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+29 von 34
+OIB-330.6-138/25
+OIB-Richtlinie 6
+Muster Energieausweis Nicht-Wohngebäude (NWG) mit Kühlung Seite 2
+r--------,
+Energieausweis für Nicht-Wohngebäude mit Kühlung
+OIB-Richtlinie 6
+0 ia
+Ausgabe: September 2025
+1
+1
+OSTERREICHISCHES
+1
+1
+Logo
+:
+INSTITIIT FOR BAUTECHNIK
+:
+1. -
+GEBÄUDEKENNDATEN
+-
+-
+-
+-
+-
+-
+.1
+-
+EA-Art:
+Brutto-Grundfläche (BGF)
+#.###,# m²
+Kompaktheit (A/V)
+#,## 1/m
+Solarthermieanlage
+Bezugsfläche (BF)
+#.###,# m²
+charakteristische Länge ( c)
+#,## m
+Photovoltaikanlage
+Brutto-Volumen (VB)
+#.###,# m³
+Norm-Außentemperatur
+#,# °C
+Stromspeicher
+Gebäude-Hüllfläche (A)
+#.###,# m²
+Bemessungstemperatur (Heizfall)
+20,0 °C
+WW-WB-System (primär)
+Teil-BGF
+#.###,# m²
+Bemessungstemperatur (Kühlfall)
+26,0 °C
+WW-WB-System (sekundär, opt.)
+Teil-BF
+#.###,# m²
+Teil-VB
+#.###,# m³
+mittlerer U-Wert
+#,## W/m²K
+##,# kWp
+#.###,# kWh
+RH-WB-System (primär)
+Art der Lüftungsanlage
+Bauweise
+##,# m²
+RH-WB-System (sekundär, opt.)
+NT-Wärmeverteilsystem
+Ja / Nein
+Kältebereitstellungs-System
+Raumluftqualitätsüberwachung
+Ja / Nein
+Reaktion auf ext. Signale möglich
+WÄRME- UND ENERGIEBEDARF (Referenzklima, RK)
+Ja / Nein
+Anforderungen NEUBAU /
+GRÖßERE RENOVIERUNG
+Ergebnisse
+Referenz-Heizwärmebedarf
+HWBRef,RK =
+###,# kWh/m2a
+entspricht / entspricht nicht
+HWBRef,Bem,RK =
+###,# kWh/m²a
+Referenz-Heizwärmebedarf
+HWBRef,RK =
+###,# kWh/m2a
+entspricht / entspricht nicht
+HWBRef,max,RK =
+###,# kWh/m²a
+KB*RK =
+###,# kWh/m3a
+entspricht / entspricht nicht
+KB*zul,RK =
+###,# kWh/m3a
+Endenergiebedarf
+EEBRK =
+###,# kWh/m2a
+entspricht / entspricht nicht
+EEBzul,RK =
+###,# kWh/m²a
+Primärenergiebedarf
+PEBRK =
+###,# kWh/m2a
+entspricht / entspricht nicht
+PEBzul,RK =
+###,# kWh/m²a
+PEBTaxo,RK =
+###,# kWh/m2a
+entspricht / entspricht nicht
+PEBTaxo,zul,RK =
+###,# kWh/m²a
+PPV/ST =
+###,# kWp oder m²
+entspricht / entspricht nicht
+PPV/ST,OIB,min = ###,# kWp oder m²
+Außeninduzierter Kühlbedarf
+Primärenergiebedarf (Taxonomie)
+Solargebot (Photovoltaik/Solarthermie)
+WÄRME- UND ENERGIEBEDARF (Standortklima, SK)
+QHWB,Ref,SK =
+###.### kWh/a
+HWBRef,SK =
+###,# kWh/m2a
+Heizwärmebedarf
+QHWB,SK =
+###.### kWh/a
+HWBSK =
+###,# kWh/m2a
+Warmwasserwärmebedarf
+QWWWB =
+###.### kWh/a
+WWWB =
+###,# kWh/m2a
+Heizenergiebedarf
+QHEB,SK =
+###.### kWh/a
+HEBSK =
+###,# kWh/m2a
+Energieaufwandszahl Raumheizung
+eAWZ,RH =
+#,##
+Energieaufwandszahl Warmwasser
+eAWZ,WW =
+#,##
+Referenz-Heizwärmebedarf
+Energieaufwandszahl Heizen
+eAWZ,H =
+QBSB =
+###.### kWh/a
+Kühlbedarf
+QKB,SK =
+Kühlenergiebedarf
+QKEB,SK =
+Betriebsstrombedarf
+#,##
+BSB =
+###,# kWh/m2a
+###.### kWh/a
+KBSK =
+###,# kWh/m2a
+###.### kWh/a
+KEBSK =
+###,# kWh/m2a
+Energieaufwandszahl Kühlen
+eAWZ,K =
+#,##
+QBefEB,SK =
+###.### kWh/a
+BefEBSK =
+###,# kWh/m2a
+Beleuchtungsenergiebedarf
+QBelEB =
+###.### kWh/a
+BelEB =
+###,# kWh/m2a
+Endenergiebedarf
+QEEB,SK =
+###.### kWh/a
+EEBSK =
+###,# kWh/m2a
+Primärenergiebedarf nicht erneuerbar
+QPEBn.ern.,SK =
+###.### kWh/a
+PEBn.ern.,SK =
+###,# kWh/m2a
+Primärenergiebedarf erneuerbar
+QPEBern.,SK =
+###.### kWh/a
+PEBern.,SK =
+###,# kWh/m2a
+Photovoltaik/Solarthermie-Ertrag
+QPVE/STE,Brutto,SK =
+###.### kWh/a
+PV/STEBrutto,SK =
+###,# kWh/m2a
+QPVE,Exp,SK =
+###.### kWh/a
+PVEExp,SK =
+###,# kWh/m2a
+Befeuchtungsenergiebedarf
+Photovoltaik-Export
+ERSTELLT
+GWR-Zahl
+Ersteller
+Ausstellungsdatum
+Unterschrift
+Gültigkeitsdatum
+Geschäftszahl
+Die Energiekennzahlen dieses Energieausweises dienen ausschließlich der Information. Aufgrund der normativen Eingangsparameter können bei tatsächlicher Nutzung erhebliche Abweichungen von den angegeben Werten auftreten. Insbesondere Nutzungseinheiten unterschiedlicher Lage können aus Gründen der Geometrie und Lage hinsichtlich ihrer Energiekennzahlen von den hier angegebenen abweichen.
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+2
+Seite 29 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+30 von 34
+OIB-330.6-138/25
+OIB-Richtlinie 6
+Muster Energieausweis Sonstige konditionierte Gebäude (SKG) Seite 1 (ohne QR-Code)
+Energieausweis für Sonstige konditionierte Gebäude
+OIB-Richtlinie 6
+0 ia
+Ausgabe: September 2025
+OSTERREICHISCHES
+INSTITIIT FOR BAUTECHNIK
+BEZEICHNUNG
+Umsetzungsstand
+Gebäude(-teil)
+Baujahr
+Nutzungsprofil
+Letzte Veränderung
+Straße
+Katastralgemeinde
+PLZ/Ort
+KG-Nr.
+Grundstücksnr.
+Seehöhe
+r--------,
+1
+1
+1
+1
+Logo
+:
+1. -
+:
+-
+-
+-
+-
+-
+-
+.1
+-
+Planung oder Bestand
+### m
+Klimaregion
+SPEZIFISCHER REFERENZ-HEIZWÄRMEBEDARF unter STANDORTKLIMA-(SK)-Bedingungen
+Thermische Gebäudehülle
+HWBRef, SK
+B
+(Beispiel)
+Referenz-Heizwärmebedarf (HWBRef ): Wärmemenge, die den konditionierten
+Räumen zugeführt werden muss, um die Bemessungs-Innentemperatur einzuhalten
+ohne Berücksichtigung der Wärmeverluste des gebäudetechnischen Systems sowie
+ohne allfällige Erträge aus Wärmerückgewinnung. Der HWBRef ist ein Indikator für die
+Energieeffizienz der thermischen Gebäudehülle.
+Standortklima (SK): Klima am Gebäudestandort, das auf Basis der Primärdaten
+(1970 bis 1999) der Zentralanstalt für Meteorologie und Geodynamik für die Jahre 1978
+bis 2007 aktualisiert wurde.
+Werden auf diesem Energieausweis Energieeffizienzklassen unterhalb (schlechter als) der Stufe C ausgewiesen, so gilt dies als Aufforderung an den Gebäudeeigentümer
+zum Besuch einer zentralen Anlaufstelle (Energieberatungsstelle), um eine Renovierungsberatung zu erhalten, und zwar – je nachdem was früher eintritt – entweder
+unmittelbar nach Ablauf der Gültigkeit des Energieausweises oder fünf Jahre nach Ausstellung des Energieausweises.
+Bezüglich weiterer Begriffe wird auf das Dokument „OIB-Richtlinien – Begriffsbestimmungen“ auf www.oib.or.at verwiesen.
+Alle Werte gelten unter der Annahme eines normierten Benutzerverhaltens. Sie geben den Jahresbedarf pro Quadratmeter beheizter Brutto-Grundfläche an.
+Dieser Energieausweis entspricht den Vorgaben der OIB-Richtlinie 6 „Energieeinsparung und Wärmeschutz“ des Österreichischen Instituts für Bautechnik in Umsetzung der
+Richtlinie (EU) 2024/1275 des Europäischen Parlaments und des Rates vom 24. April 2024 über die Gesamtenergieeffizienz von Gebäuden (Neufassung). Der Ermittlungszeitraum
+für die Konversionsfaktoren für Primärenergie und Treibhausgasemissionen ist 2026 bis 2035. Dabei wurden übliche Allokationsregeln angewandt.
+1
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 30 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+31 von 34
+OIB-330.6-138/25
+OIB-Richtlinie 6
+Muster Energieausweis Sonstige konditionierte Gebäude (SKG) Seite 1 (mit QR-Code)
+Energieausweis für Sonstige konditionierte Gebäude
+OIB-Richtlinie 6
+0 ia
+Ausgabe: September 2025
+OSTERREICHISCHES
+INSTITIIT FOR BAUTECHNIK
+BEZEICHNUNG
+Umsetzungsstand
+Gebäude(-teil)
+Baujahr
+Nutzungsprofil
+Letzte Veränderung
+Straße
+Katastralgemeinde
+PLZ/Ort
+KG-Nr.
+Grundstücksnr.
+Seehöhe
+r--------,
+1
+1
+1
+1
+Logo
+:
+:
+1. -
+-
+-
+-
+-
+-
+-
+-
+.1
+Planung oder Bestand
+### m
+Klimaregion
+SPEZIFISCHER REFERENZ-HEIZWÄRMEBEDARF unter STANDORTKLIMA-(SK)-Bedingungen
+Thermische Gebäudehülle
+HWBRef, SK
+B
+(Beispiel)
+Referenz-Heizwärmebedarf (HWBRef ): Wärmemenge, die den konditionierten
+Räumen zugeführt werden muss, um die Bemessungs-Innentemperatur einzuhalten
+ohne Berücksichtigung der Wärmeverluste des gebäudetechnischen Systems sowie
+ohne allfällige Erträge aus Wärmerückgewinnung. Der HWBRef ist ein Indikator für die
+Energieeffizienz der thermischen Gebäudehülle.
+Standortklima (SK): Klima am Gebäudestandort, das auf Basis der Primärdaten
+(1970 bis 1999) der Zentralanstalt für Meteorologie und Geodynamik für die Jahre 1978
+bis 2007 aktualisiert wurde.
+Werden auf diesem Energieausweis Energieeffizienzklassen unterhalb (schlechter als) der Stufe C ausgewiesen, so gilt dies als Aufforderung an den Gebäudeeigentümer zum Besuch einer zentralen Anlaufstelle (Energieberatungsstelle), um eine Renovierungsberatung zu
+erhalten, und zwar – je nachdem was früher eintritt – entweder unmittelbar nach Ablauf der Gültigkeit des Energieausweises oder fünf
+Jahre nach Ausstellung des Energieausweises.
+Bezüglich weiterer Begriffe wird auf das Dokument „OIB-Richtlinien – Begriffsbestimmungen“ auf www.oib.or.at verwiesen.
+Alle Werte gelten unter der Annahme eines normierten Benutzerverhaltens. Sie geben den Jahresbedarf pro Quadratmeter beheizter BruttoGrundfläche an.
+QR-Code
+Dieser Energieausweis entspricht den Vorgaben der OIB-Richtlinie 6 „Energieeinsparung und Wärmeschutz“ des Österreichischen Instituts für
+Bautechnik in Umsetzung der Richtlinie (EU) 2024/1275 des Europäischen Parlaments und des Rates vom 24. April 2024 über die Gesamtenergieeffizienz von Gebäuden (Neufassung). Der Ermittlungszeitraum für die Konversionsfaktoren für Primärenergie und Treibhausgasemissionen
+ist 2026 bis 2035. Dabei wurden übliche Allokationsregeln angewandt.
+1
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 31 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+32 von 34
+OIB-330.6-138/25
+OIB-Richtlinie 6
+Muster Energieausweis Sonstige konditionierte Gebäude (SKG) Seite 2
+Energieausweis für Sonstige konditionierte Gebäude
+OIB-Richtlinie 6
+0 ia
+Ausgabe: September 2025
+OSTERREICHISCHES
+INSTITIIT FOR BAUTECHNIK
+r--------,
+1
+1
+1
+1
+Logo
+:
+:
+1. -
+GEBÄUDEKENNDATEN
+-
+-
+-
+-
+-
+-
+.1
+-
+EA-Art:
+Brutto-Grundfläche (BGF)
+#.###,# m²
+Kompaktheit (A/V)
+#,## 1/m
+Solarthermieanlage
+Bezugsfläche (BF)
+#.###,# m²
+charakteristische Länge ( c)
+#,## m
+Photovoltaikanlage
+Brutto-Volumen (VB)
+#.###,# m³
+Norm-Außentemperatur
+#,# °C
+Stromspeicher
+Gebäude-Hüllfläche (A)
+#.###,# m²
+Bemessungstemperatur (Heizfall)
+20,0 °C
+WW-WB-System (primär)
+Teil-BGF
+#.###,# m²
+Bemessungstemperatur (Kühlfall)
+26,0 °C
+WW-WB-System (sekundär, opt.)
+Teil-BF
+#.###,# m²
+Teil-VB
+#.###,# m³
+mittlerer U-Wert
+#,## W/m²K
+Bauweise
+##,# m²
+##,# kWp
+#.###,# kWh
+RH-WB-System (primär)
+Art der Lüftungsanlage
+RH-WB-System (sekundär, opt.)
+NT-Wärmeverteilsystem
+Ja / Nein
+Kältebereitstellungs-System
+Raumluftqualitätsüberwachung
+Ja / Nein
+Reaktion auf ext. Signale möglich
+Ja / Nein
+WÄRME- UND ENERGIEBEDARF (Referenzklima, RK)
+Ergebnisse
+Referenz-Heizwärmebedarf
+Außeninduzierter Kühlbedarf
+HWBRef,RK =
+###,# kWh/m2a
+KB*RK =
+###,# kWh/m3a
+WÄRME- UND ENERGIEBEDARF (Standortklima, SK)
+Referenz-Heizwärmebedarf
+ERSTELLT
+QHWB,Ref,SK =
+###.### kWh/a
+GWR-Zahl
+Ersteller
+Ausstellungsdatum
+Unterschrift
+HWBRef,SK =
+###,# kWh/m2a
+Gültigkeitsdatum
+Geschäftszahl
+Die Energiekennzahlen dieses Energieausweises dienen ausschließlich der Information. Aufgrund der normativen Eingangsparameter können bei tatsächlicher Nutzung erhebliche Abweichungen von den angegeben Werten auftreten. Insbesondere Nutzungseinheiten unterschiedlicher Lage können aus Gründen der Geometrie und Lage hinsichtlich ihrer Energiekennzahlen von den hier angegebenen abweichen.
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+2
+Seite 32 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+33 von 34
+OIB-330.6-138/25
+OIB-Richtlinie 6
+Muster Energieausweis Sonstige konditionierte Gebäude (SKG) Seite 3ff
+r--------,
+Energieausweis für Sonstige konditionierte Gebäude
+OIB-Richtlinie 6
+0 ia
+Ausgabe: September 2025
+1
+1
+OSTERREICHISCHES
+1
+1
+Logo
+:
+INSTITIIT FOR BAUTECHNIK
+1. -
+:
+-
+-
+-
+-
+-
+-
+-
+.1
+BAUTEILTYP/BAUTEIL
+WÄNDE gegen Außenluft
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+WÄNDE gegen unbeheizte oder nicht ausgebaute Dachräume
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+WÄNDE gegen unbeheizte, frostfrei zu haltende Gebäudeteile (ausgenommen Dachräume) sowie gegen Garagen
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+WÄNDE erdberührt
+WÄNDE (Trennwände) zwischen Wohn- oder Betriebseinheiten oder konditionierten Treppenhäusern
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+WÄNDE gegen andere Bauwerke an Nachbargrundstücks- bzw. Bauplatzgrenzen
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+FENSTER, FENSTERTÜREN, VERGLASTE TÜREN gegen Außenluft
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+sonstige TRANSPARENTE BAUTEILE vertikal gegen Außenluft
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+sonstige transparente Bauteile horizontal oder in Schrägen gegen Außenluft
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+sonstige TRANSPARENTE BAUTEILE vertikal gegen unbeheizte Gebäudeteile
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+DACHFLÄCHENFENSTER gegen Außenluft
+TÜREN unverglast sowie VERGLASTE TÜREN mit Sprossen / Kämpfer gegen Außenluft
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+TÜREN unverglast gegen unbeheizte Gebäudeteile
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+3
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 33 von 34
+LGBl. für Wien - Ausgegeben am 15. Juli 2026 - Nr. 26
+Österreichisches Institut für Bautechnik
+34 von 34
+OIB-330.6-138/25
+OIB-Richtlinie 6
+r--------,
+Energieausweis für Sonstige konditionierte Gebäude
+OIB-Richtlinie 6
+0 ia
+Ausgabe: September 2025
+1
+1
+OSTERREICHISCHES
+1
+1
+Logo
+:
+INSTITIIT FOR BAUTECHNIK
+1. -
+:
+-
+-
+-
+-
+-
+-
+-
+.1
+BAUTEILTYP/BAUTEIL
+TORE Rolltore, Sektionaltore u. dgl. gegen Außenluft
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+DECKEN und DACHSCHRÄGEN jeweils gegen Außenluft und gegen Dachräume (durchlüftet oder ungedämmt)
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+DECKEN gegen unbeheizte Gebäudeteile
+DECKEN gegen getrennte Wohn- und Betriebseinheiten
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+DECKEN über Außenluft (z.B. über Durchfahrten, Parkdecks)
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+Wärmedurchgangskoeffizient
+UXXX =
+#,## W/m²K
+entspricht / entspricht nicht
+UXXX,zul =
+#,## W/m²K
+DECKEN gegen Garagen
+BÖDEN erdberührt
+4
+OIB-Richtlinie 6 Ausgabe September 2025
+www.ris.bka.gv.at
+Seite 34 von 34
+Dieses Dokument wurde amtssigniert.
+Diese Amtssignatur gilt für Wien als Gemeinde und Land.
+Information zur Prüfung des elektronischen Siegels
+bzw. der elektronischen Signatur finden Sie unter:
+https://www.wien.gv.at/amtssignatur
