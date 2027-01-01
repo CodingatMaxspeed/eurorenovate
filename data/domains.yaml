@@ -23,3 +23,86 @@ FR:
   - gouv.fr
   - assemblee-nationale.fr
   - senat.fr
+AT:
+  - gv.at
+  - oib.or.at
+BE:
+  - vlaanderen.be
+  - wallonie.be
+  - environnement.brussels
+BG:
+  - government.bg
+  - parliament.bg
+HR:
+  - gov.hr
+  - nn.hr
+CY:
+  - gov.cy
+CZ:
+  - gov.cz
+DK:
+  - ens.dk
+  - sbst.dk
+  - retsinformation.dk
+  - ft.dk
+EE:
+  - riigiteataja.ee
+  - kliimaministeerium.ee
+  - mkm.ee
+FI:
+  - ym.fi
+  - valtioneuvosto.fi
+  - finlex.fi
+  - eduskunta.fi
+GR:
+  - gov.gr
+  - et.gr
+HU:
+  - gov.hu
+  - njt.hu
+  - kormany.hu
+IE:
+  - gov.ie
+  - irishstatutebook.ie
+  - seai.ie
+IT:
+  - gov.it
+  - gazzettaufficiale.it
+  - camera.it
+  - senato.it
+LV:
+  - gov.lv
+  - likumi.lv
+  - vestnesis.lv
+LT:
+  - lrv.lt
+  - lrs.lt
+  - e-tar.lt
+LU:
+  - public.lu
+MT:
+  - gov.mt
+  - legislation.mt
+PL:
+  - gov.pl
+PT:
+  - gov.pt
+  - diariodarepublica.pt
+RO:
+  - gov.ro
+  - mdlpa.ro
+  - just.ro
+SK:
+  - slov-lex.sk
+  - gov.sk
+SI:
+  - gov.si
+  - uradni-list.si
+  - pisrs.si
+ES:
+  - gob.es
+  - boe.es
+SE:
+  - boverket.se
+  - regeringen.se
+  - riksdagen.se

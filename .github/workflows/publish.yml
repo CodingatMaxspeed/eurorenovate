@@ -1,7 +1,8 @@
 name: Publish site
 
 # Runs when a merge to main changes what the site shows, and on demand.
-# The daily watcher only touches data/snapshots/, so it never triggers this.
+# The daily watcher starts it too, because the plan table and the day of the
+# last check come from data/snapshots/.
 # The release build refuses to run while the legal notice in data/site.yaml
 # is incomplete.
 
@@ -13,6 +14,7 @@ on:
       - "data/entries/**"
       - "data/site.yaml"
       - "data/sources.yaml"
+      - "data/milestones.yaml"
       - "site/**"
       - "tools/**"
 

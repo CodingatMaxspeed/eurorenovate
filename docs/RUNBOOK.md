@@ -28,6 +28,29 @@ write an entry only when the page itself shows that the event happened, its
 date, and its link to the directive or to the national act implementing it.
 When unsure, write no entry and note the case in the journal (step 5).
 
+## 2b. Look beyond the watched pages
+
+Most steps happen on pages nobody watches. Each week, search for steps in four
+member states, in rotation:
+
+    python -m tools.scout
+
+It prints the four countries and their official domains. Use at most eight web
+searches in total. Search in the national language for the directive
+(2024/1275, EPBD) together with the law gazette, the ministry or parliament,
+limited to the printed domains, and look for steps since the last entry of that
+country. Also check once whether the Commission published an infringement
+package with EPBD cases since the last review (energy.ec.europa.eu).
+
+The same rules apply as for watched pages. A search result is only a pointer:
+the quote is copied from the official page itself. A page that the checks cannot
+fetch cannot be cited; name it in the journal instead. Finding nothing is a
+normal result.
+
+The renovation plan table and the calendar are not your job. The table is read
+from the Commission's page by a program, the dates in `data/milestones.yaml`
+are changed only in a normal pull request.
+
 ## 3. Write entries for relevant changes
 
 One file per event in `data/entries/<year>/<date>-<cc>-<slug>.yaml`. The rules
@@ -57,10 +80,10 @@ to be noise. This moves the baseline, so the same diff is not shown again.
     python -m unittest
     python -m tools.build_site
 
-Nothing pending and nothing broken: stop here. Open no pull request.
+No new entry, nothing pending and nothing broken: stop here. Open no pull request.
 
 Otherwise add a dated section to `JOURNAL.md`: per changed source relevant or
-noise, the entries written, cases left out because they were unclear, and the
+noise, the four countries of step 2b, the entries written, cases left out because they were unclear, and the
 watcher status from step 1. Commit to a branch `review/<yyyy>-w<ww>` and open
 one pull request with the same text.
 

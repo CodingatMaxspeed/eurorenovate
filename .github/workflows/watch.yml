@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  actions: write  # to start the publish workflow
 
 concurrency:
   group: watch
@@ -41,6 +42,14 @@ jobs:
           git add data/snapshots
           git diff --cached --quiet || git commit -m "watch: $(date -u +%F)"
           git push
+      # A push made with the workflow token does not start other workflows, so
+      # the site is published explicitly. It shows the day of the last check and
+      # the renovation plan table, which both come from the snapshots.
+      - name: Publish the refreshed site
+        if: github.ref == 'refs/heads/main' && steps.watch.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish.yml --ref main
       - name: Fail if no source could be fetched
         if: steps.watch.outcome == 'failure'
         run: exit 1
