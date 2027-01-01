@@ -41,3 +41,12 @@ Append-only. Every human intervention and every change to the rules, with the re
   workflow is active. A second daily slot is added and a run started by hand.
 - Publishing now runs automatically on merges that change what the site
   shows. The human merge stays the approval point.
+
+## 2027-01-01
+
+- First review since the launch, done by Claude in a chat with the owner. The
+  weekly review task had been proposed on 4 December but never set up, so four
+  sources had been waiting for up to a month.
+- The French consultations page lists only its newest items. The snapshots of
+  the whole month were searched as well, so that items that had already
+  scrolled off were not missed. Nothing on EPBD transposition was found.
