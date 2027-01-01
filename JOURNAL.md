@@ -55,3 +55,21 @@ Append-only. Every human intervention and every change to the rules, with the re
   now merges its own pull request when every check has passed. In return:
   doubt means no entry, a new scope check limits such pull requests to adding
   entries, and the site says that no person reads entries before publication.
+
+## 2027-01-01, evening
+
+- The owner asked for more countries and for a site that is useful to readers.
+  Added: eight watched countries (AT, BE, CZ, DK, ES, IE, SE, SK), official
+  domains for all 27, a daily table of renovation plans read from the
+  Commission's page by a program, the dates of the directive with a calendar,
+  a page and a feed for every member state, and a rotation in which the review
+  looks at four unwatched countries a week.
+- 19 entries written from official pages fetched by the watcher on a test
+  branch, so that every quote was copied from the text the checks will see.
+- Not citable because the checks cannot fetch them: ym.fi, valtioneuvosto.fi
+  (HTTP 403), eduskunta.fi and diariodarepublica.pt (need JavaScript), gov.pl
+  (no connection), seai.ie and gov.ie (HTTP 403), energie.wallonie.be (timeout).
+  Finland's parliament passed its act on the energy performance of buildings on
+  12 November 2026 according to eduskunta.fi; the entry is missing for that reason.
+- "Feed" in the navigation opened raw XML, which the owner took for a crash.
+  It is replaced by a page that explains how to follow the changes.

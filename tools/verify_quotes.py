@@ -4,6 +4,8 @@
     python -m tools.verify_quotes --since origin/main  # only entries changed since that ref
     python -m tools.verify_quotes data/entries/2026/x.yaml
 
+With --since, the quotes in data/milestones.yaml are checked too if that file changed.
+
 Needs network access, so it runs in GitHub Actions rather than in the
 writing session. This is the check that stops an invented or paraphrased
 quote from being published: the page is fetched fresh and the quote must be
@@ -30,6 +32,38 @@ def changed_entries(ref: str) -> list[Path]:
         cwd=common.ROOT, capture_output=True, text=True, check=True,
     ).stdout
     return [common.ROOT / line for line in out.splitlines() if line.endswith(".yaml")]
+
+
+def milestones_changed(ref: str) -> bool:
+    return bool(subprocess.run(
+        ["git", "diff", "--name-only", f"{ref}...HEAD", "--", "data/milestones.yaml"],
+        cwd=common.ROOT, capture_output=True, text=True, check=True).stdout.strip())
+
+
+def verify_milestones(items: list[dict], fetch: Callable[[str], Fetched] = common.fetch, pause: float = 0.0) -> list[dict]:
+    allowed = common.load_yaml(common.DATA / "domains.yaml")["EU"]
+    pages: dict[str, str | FetchError] = {}
+    results = []
+    for item in items:
+        url = item["url"]
+        result = {"file": f"milestone {item['id']}", "url": url}
+        if not common.host_allowed(common.host_of(url), allowed):
+            results.append(dict(result, ok=False, detail="host not allowlisted; not fetched"))
+            continue
+        if url not in pages:
+            if pages and pause:
+                time.sleep(pause)
+            try:
+                pages[url] = fetch(url).text
+            except FetchError as exc:
+                pages[url] = exc
+        page = pages[url]
+        if isinstance(page, FetchError):
+            results.append(dict(result, ok=False, detail=f"could not fetch source: {page}"))
+        else:
+            ok = common.quote_in_text(item["quote"], page)
+            results.append(dict(result, ok=ok, detail="quote found" if ok else "quote NOT found in source text"))
+    return results
 
 
 def verify(
@@ -82,11 +116,14 @@ def main(argv: list[str] | None = None) -> int:
         paths = changed_entries(args.since)
     else:
         paths = sorted(common.ENTRIES.rglob("*.yaml"))
-    if not paths:
+    with_milestones = not args.files and (not args.since or milestones_changed(args.since))
+    if not paths and not with_milestones:
         print("No entries to verify.")
         return 0
 
     results = verify(paths, pause=args.pause)
+    if with_milestones:
+        results += verify_milestones(common.load_yaml(common.DATA / "milestones.yaml")["milestones"], pause=args.pause)
     lines = ["### Quote verification", "", "| Entry | Result | Detail |", "|---|---|---|"]
     for r in results:
         lines.append(f"| `{r['file']}` | {'ok' if r['ok'] else 'FAIL'} | {r['detail']} |")

@@ -204,6 +204,32 @@ def check_entry(path: Path, entry, domains: dict, today: date) -> list[str]:
     return errors
 
 
+MILESTONE_KEYS = {"id", "date", "title", "who", "quote", "url"}
+
+
+def check_milestones(items, domains: dict) -> list[str]:
+    if not isinstance(items, list):
+        return ["milestones.yaml: 'milestones' must be a list"]
+    errors, seen = [], set()
+    for item in items:
+        label = f"milestones.yaml:{item.get('id')}"
+        for key in sorted(MILESTONE_KEYS - set(item)):
+            errors.append(f"{label}: missing '{key}'")
+        for key in sorted(set(item) - MILESTONE_KEYS - {"label"}):
+            errors.append(f"{label}: unknown field '{key}'")
+        if item.get("id") in seen:
+            errors.append(f"{label}: duplicate id")
+        seen.add(item.get("id"))
+        if _as_date(item.get("date")) is None:
+            errors.append(f"{label}: date is not a valid ISO date")
+        if not QUOTE_MIN_WORDS <= common.word_count(str(item.get("quote", ""))) <= QUOTE_MAX_WORDS:
+            errors.append(f"{label}: quote must have {QUOTE_MIN_WORDS} to {QUOTE_MAX_WORDS} words")
+        url = str(item.get("url", ""))
+        if not url.startswith("https://") or not common.host_allowed(common.host_of(url), domains.get("EU", [])):
+            errors.append(f"{label}: url must be https on an EU domain")
+    return errors
+
+
 def load_entries(entries_dir: Path) -> list[tuple[Path, dict]]:
     return [(p, common.load_yaml(p)) for p in sorted(entries_dir.rglob("*.yaml"))]
 
@@ -215,6 +241,9 @@ def check_all(data: Path, today: date | None = None) -> list[str]:
     if errors:
         return errors
     errors += check_sources(common.load_yaml(data / "sources.yaml").get("sources"), domains)
+    milestones = data / "milestones.yaml"
+    if milestones.exists():
+        errors += check_milestones(common.load_yaml(milestones).get("milestones"), domains)
     seen_ids, seen_pairs = {}, {}
     for path, entry in load_entries(data / "entries"):
         entry_errors = check_entry(path, entry, domains, today)

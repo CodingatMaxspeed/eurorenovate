@@ -1,16 +1,20 @@
 # EuroRenovate
 
-A dated, sourced log of how EU member states transpose Directive (EU) 2024/1275
+Who has delivered, what changed and what comes next as EU member states transpose Directive (EU) 2024/1275
 (the Energy Performance of Buildings Directive, EPBD). Each entry is a date, a
-link to an official page and a short verbatim quote from it. Nothing else.
+link to an official page and a short verbatim quote from it. The table of
+renovation plans is read from the Commission's page every day by a program.
 
-Status: pilot. Watched so far: EU level, Germany, the Netherlands, France.
+Watched daily: EU level, Austria, Belgium (Flanders), Czechia, Denmark, France,
+Germany, Ireland, the Netherlands, Slovakia, Spain and Sweden. The other member
+states are looked at in rotation, four a week.
 Published at eurorenovate.com.
 
 ## How it runs
 
     daily    .github/workflows/watch.yml   fetch the pages in data/sources.yaml,
-             (no language model)           store their text, record what changed
+             (no language model)           store their text, record what changed,
+                                           publish the refreshed plan table
 
     weekly   Claude, as a scheduled task   read the diffs, discard noise, write
              following docs/RUNBOOK.md     entries in a pull request
@@ -33,10 +37,13 @@ that its title or date was understood correctly.
 
     data/sources.yaml     pages that are watched
     data/domains.yaml     official domains an entry may cite
+    data/milestones.yaml  dates set by the directive, each with a checked quote
     data/entries/<year>/  one YAML file per entry (rules: tools/gates.py)
     data/snapshots/       text of each watched page; reviewed/ is the triage baseline
     data/site.yaml        site settings and the legal notice
     tools/                watcher, diff, gates, scope and quote check, site builder
+    tools/plans.py        reads the plan table from the Commission's page
+    tools/scout.py        which countries the review looks at this week
     site/                 stylesheet, fonts and the outline map
     docs/RUNBOOK.md       what the weekly review does, step by step
     JOURNAL.md            every human intervention and why

@@ -1,9 +1,12 @@
 # Pages the watcher fetches once a day (see tools/watch.py).
 #
 # checked: true   the watcher has fetched this page and got its text
-# checked: true  a candidate that has not been fetched successfully yet
+# checked: false  a candidate that has not been fetched successfully yet
+# ignore:        a pattern; lines matching it are dropped (a date that changes daily)
 #
-# Pilot scope: EU level, Germany, the Netherlands, France.
+# Scope: EU level and eleven member states. Finland's ministry and parliament refuse
+# automated requests, Poland's government site does not answer GitHub's network, and
+# Portugal's law gazette needs JavaScript; no readable official page found for them yet.
 sources:
   - id: eu-epbd-directive
     country: EU
@@ -52,4 +55,75 @@ sources:
     publisher: Ministères Aménagement du territoire et Transition écologique
     url: https://www.consultations-publiques.developpement-durable.gouv.fr/
     note: Public consultations on draft decrees. Broad and noisy; to be replaced by a narrower page once one is found.
+    checked: true
+
+  - id: at-oib
+    country: AT
+    publisher: Österreichisches Institut für Bautechnik (OIB)
+    url: https://www.oib.or.at/
+    note: "News and documents of the institute that writes OIB Guideline 6, the technical basis of the nine building laws."
+    checked: true
+
+  - id: be-vlaanderen-epbd
+    country: BE
+    publisher: Vlaanderen, EPB-pedia
+    url: https://www.vlaanderen.be/epb-pedia/epb-beleid/klimaatbeleid/europese-richtlijn
+    note: "Flemish overview page on the directive. Flanders only."
+    checked: true
+
+  - id: cz-mpo-efficiency
+    country: CZ
+    publisher: Ministerstvo průmyslu a obchodu
+    url: https://mpo.gov.cz/cz/energetika/energeticka-ucinnost/aktuality/
+    note: "Ministry news on energy efficiency, including the amendment of Act 406/2000."
+    checked: true
+
+  - id: dk-ens-buildings
+    country: DK
+    publisher: Energistyrelsen
+    url: https://ens.dk/forsyning-og-forbrug/byggeri-og-renovering
+    note: "Danish Energy Agency page on the directive and the renovation plan."
+    checked: true
+
+  - id: dk-sbst-eu
+    country: DK
+    publisher: Social- og Boligstyrelsen
+    url: https://www.sbst.dk/byggeri/helhedsorienteret-bygningsreglement/tids-og-handlingsplan/nye-regler-skal-udvikles-i-samspil-med-eu-regulering
+    note: "Housing authority page on EU rules and the building regulations."
+    checked: true
+
+  - id: es-miteco-epbd
+    country: ES
+    publisher: Ministerio para la Transición Ecológica (MITECO)
+    url: https://www.miteco.gob.es/es/energia/eficiencia/epbd2024.html
+    note: "Ministry page on the directive."
+    checked: true
+
+  - id: es-miteco-consultations
+    country: ES
+    publisher: Ministerio para la Transición Ecológica (MITECO)
+    url: https://www.miteco.gob.es/es/energia/participacion.html
+    note: "Open and recent energy consultations."
+    checked: true
+
+  - id: ie-statutory-instruments
+    country: IE
+    publisher: Irish Statute Book
+    url: https://www.irishstatutebook.ie/eli/2027/si/
+    note: "Statutory instruments of 2027. The list appears with the first one of the year; the address changes every January."
+    checked: false
+
+  - id: se-boverket-epbd
+    country: SE
+    publisher: Boverket
+    url: https://www.boverket.se/epbd
+    note: "Swedish building authority page on the directive. Prints the day of access, which is ignored."
+    ignore: '(Hämtad|Besökt) \d{4}-\d{2}-\d{2}'
+    checked: true
+
+  - id: sk-law-555-2005
+    country: SK
+    publisher: Slov-Lex, Ministerstvo spravodlivosti SR
+    url: https://static.slov-lex.sk/static/SK/ZZ/2005/555/
+    note: "Version history of the Energy Performance of Buildings Act 555/2005."
     checked: true

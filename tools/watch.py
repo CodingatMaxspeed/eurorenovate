@@ -19,6 +19,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 import time
 from datetime import datetime, timezone
@@ -37,6 +38,13 @@ def _read_json(path: Path, default):
 
 def _write_json(path: Path, value) -> None:
     path.write_text(json.dumps(value, indent=2, sort_keys=True, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def drop_ignored(text: str, pattern: str | None) -> str:
+    """Remove lines that change on every visit, such as a printed date of access."""
+    if not pattern:
+        return text
+    return "".join(line for line in text.splitlines(keepends=True) if not re.search(pattern, line))
 
 
 def run(
@@ -67,7 +75,7 @@ def run(
             state.setdefault("first_failed_at", stamp)
             result.update(outcome="error", detail=str(exc), failures=state["consecutive_failures"])
         else:
-            text = fetched.text
+            text = drop_ignored(fetched.text, source.get("ignore"))
             digest = common.sha256_text(text)
             thin = len(text) < common.THIN_CHARS
             snapshot_file = snapshots / f"{sid}.txt"

@@ -101,8 +101,9 @@ a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.
   mask-image: radial-gradient(ellipse 62% 60% at 46% 52%, #000 62%, transparent 100%); }
 .map .context { fill: #142a24; }
 .map .state { fill: var(--pine-rise); stroke: var(--pine); stroke-width: 1.4; stroke-linejoin: round; }
-.map .watched { fill: var(--verdigris); }
-.map a:hover .watched, .map a:focus-visible .watched { fill: var(--on-pine); }
+.map .is-draft { fill: #4f9a86; }
+.map .is-final { fill: var(--on-pine); }
+.map a:hover .state, .map a:focus-visible .state { fill: var(--verdigris); }
 .map .latest-ring { fill: none; stroke: var(--on-pine); stroke-width: 2; }
 .map .latest-dot { fill: var(--pine); stroke: var(--on-pine); stroke-width: 2; }
 .map .pulse { fill: none; stroke: var(--on-pine); stroke-width: 1.5; transform-box: fill-box; transform-origin: center; animation: pulse 2.6s ease-out 0.6s 3 both; }
@@ -110,7 +111,8 @@ a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.
 @media (prefers-reduced-motion: reduce) { .map .pulse { animation: none; opacity: 0; } html { scroll-behavior: auto; } }
 .legend { list-style: none; margin: -1.5rem 0 0; padding: 0 0 1.5rem; display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; color: var(--on-pine-dim); font-size: 0.9375rem; position: relative; }
 .legend li::before { content: ""; display: inline-block; width: 0.6875rem; height: 0.6875rem; margin-right: 0.5rem; border-radius: 50%; background: var(--pine-rise); }
-.legend .is-watched::before { background: var(--verdigris); }
+.legend .is-draft::before { background: #4f9a86; }
+.legend .is-final::before { background: var(--on-pine); }
 .legend .is-latest::before { background: transparent; box-shadow: inset 0 0 0 2px var(--on-pine); }
 
 .latest { border-top: 1px solid var(--pine-line); }
@@ -149,15 +151,57 @@ a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.
 
 .empty { margin: 0; padding-block: 2rem; border-block: 1px solid var(--hair); max-width: 44rem; color: var(--dim); font: 500 1.75rem/1.25 var(--serif); }
 
-/* Coverage: the 27 member states and the EU level, set like the list of signatories */
-.coverage { list-style: none; margin: 0; padding: 0; columns: 4 15rem; column-gap: clamp(1.5rem, 3vw, 3rem); }
-.coverage li { break-inside: avoid; display: flex; align-items: baseline; gap: 0.75rem; padding: 0.5rem 0 0.625rem; border-top: 1px solid var(--hair); }
-.coverage .name { font: 500 1.75rem/1.1 var(--serif); letter-spacing: -0.008em; }
-.coverage .name a { text-decoration: none; }
-.coverage .name a:hover { color: var(--accent); }
-.coverage .count { margin-left: auto; color: var(--accent); font-size: 1rem; font-weight: 700; white-space: nowrap; }
-.coverage .unwatched .name { color: var(--dim); }
-.coverage .unwatched .count { color: var(--dim); font-weight: 400; }
+.checked { margin: 1.5rem 0 2rem; color: var(--on-pine-dim); font-size: 1rem; }
+.pine .band-head p { color: var(--on-pine-dim); }
+.more a, .table-note a { color: var(--accent); }
+.pine .more a { color: var(--verdigris); }
+
+/* Renovation plans: one row per member state */
+.table-wrap { overflow-x: auto; }
+.plans { width: 100%; border-collapse: collapse; text-align: left; }
+.plans th, .plans td { padding: 0.625rem 1.5rem 0.625rem 0; border-top: 1px solid var(--hair); vertical-align: baseline; }
+.plans thead th { border-top: 0; color: var(--dim); font-weight: 400; }
+.plans tbody th { font: 500 1.625rem/1.1 var(--serif); letter-spacing: -0.008em; white-space: nowrap; }
+.plans tbody th::before { content: ""; display: inline-block; width: 0.6875rem; height: 0.6875rem; margin-right: 0.75rem; border-radius: 50%; box-shadow: inset 0 0 0 2px var(--dim); }
+.plans .is-draft th::before { background: #4f9a86; box-shadow: none; }
+.plans .is-final th::before { background: var(--ink); box-shadow: none; }
+.plans th a { text-decoration: none; }
+.plans th a:hover { color: var(--accent); }
+.plans tbody tr:hover { background: var(--paper); }
+.plans .off { color: var(--dim); }
+.table-note { margin: 1.5rem 0 0; max-width: 44rem; color: var(--dim); font-size: 1rem; }
+
+/* Dates set by the directive */
+.dates { list-style: none; margin: 0; padding: 0; }
+.dates li { display: grid; grid-template-columns: minmax(0, 0.32fr) minmax(0, 1fr); column-gap: clamp(1.5rem, 4vw, 4rem); padding-block: 1.5rem; border-top: 1px solid var(--hair); }
+.pine .dates li { border-color: var(--pine-line); }
+.dates p, .dates h3 { margin: 0; }
+.dates .when { font: 500 clamp(1.5rem, 2.2vw, 2rem)/1.1 var(--serif); font-variant-numeric: lining-nums; }
+.dates h3 { max-width: 42rem; font: 700 1.25rem/1.35 var(--sans); }
+.dates div p { margin-top: 0.25rem; color: var(--dim); }
+.pine .dates div p { color: var(--on-pine-dim); }
+.dates .past { color: var(--dim); }
+.dates + .prose { margin-top: clamp(3rem, 6vw, 5rem); }
+.actions.on-paper { margin: 0 0 3rem; }
+.button.dark { background: var(--accent); color: var(--paper); }
+.button.dark:hover { background: var(--ink); }
+.on-paper .plain { color: var(--accent); }
+.on-paper .plain:hover { color: var(--ink); }
+
+.small-head { margin: 0 0 1.5rem; font: 500 clamp(2rem, 3.4vw, 3rem)/1 var(--serif); letter-spacing: -0.018em; }
+.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem clamp(1.5rem, 4vw, 4rem); margin: 0; }
+.facts div { padding-top: 0.875rem; border-top: 1px solid var(--ink); }
+.facts dt { color: var(--dim); }
+.facts dd { margin: 0.25rem 0 0; font: 500 1.75rem/1.1 var(--serif); font-variant-numeric: lining-nums; }
+.empty a { color: var(--accent); }
+.jump { list-style: none; margin: 0 0 3rem; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; }
+.jump a { color: var(--accent); font-weight: 700; text-decoration: none; }
+.jump a:hover { text-decoration: underline; }
+.jump span { color: var(--dim); font-weight: 400; }
+.address { display: inline-block; max-width: 100%; padding: 0.75rem 1rem; border: 1px solid var(--hair); background: var(--paper-tint); font: 600 1.0625rem/1.4 var(--sans); overflow-wrap: anywhere; user-select: all; }
+.tint .address { background: var(--paper); }
+.prose .columns { columns: 3 10rem; list-style: none; padding: 0; }
+.prose .columns li { margin: 0; padding-block: 0.25rem; }
 
 /* How it works: three steps in the order they happen */
 .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem clamp(1.5rem, 4vw, 4rem); counter-reset: step; }
@@ -194,7 +238,7 @@ a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.
 /* The font shorthand resets numeral style, so lining figures are restored here:
    old-style 1 reads as I in dates, article numbers and step numbers. */
 .wordmark, .hero h1, .latest .label b, .latest .headline, .band-head h2, .entry .when time, .entry .quote,
-.empty, .coverage .name, .steps li::before, .steps h3, .pagehead h1, .prose h2 { font-variant-numeric: lining-nums; }
+.empty, .plans tbody th, .small-head, .steps li::before, .steps h3, .pagehead h1, .prose h2 { font-variant-numeric: lining-nums; }
 
 @media (max-width: 60rem) {
   .hero .inner, .band-head, .foot .inner { grid-template-columns: 1fr; }
@@ -213,7 +257,14 @@ a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.
   .entry .quote { hyphens: auto; }
   .entry .source span { display: block; margin: 0.25rem 0 0; }
   .latest .label b { display: inline; margin-left: 0.625rem; font-size: 1.375rem; }
-  .coverage { columns: 1; }
-  .coverage .name { font-size: 1.5rem; }
+  .dates li, .facts { grid-template-columns: 1fr; row-gap: 0.5rem; }
+  .facts { row-gap: 1.5rem; }
+  .plans thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .plans, .plans tbody, .plans tr, .plans th, .plans td { display: block; }
+  .plans tr { padding-block: 0.875rem; border-top: 1px solid var(--hair); }
+  .plans th, .plans td { padding: 0; border: 0; }
+  .plans td { display: flex; justify-content: space-between; gap: 1rem; padding-top: 0.125rem; text-align: right; }
+  .plans td::before { content: attr(data-label); flex: none; color: var(--dim); text-align: left; }
+  .plans td.off:not(:nth-child(2)) { display: none; }
   .foot nav { grid-template-columns: 1fr; }
 }

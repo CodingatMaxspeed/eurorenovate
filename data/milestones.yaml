@@ -1,0 +1,88 @@
+# Dates the directive itself sets, as stated on Commission pages.
+# date: the day it applies, or the last day of the period for a year-only target.
+# label: what is shown instead of the day when the source names only a month or year.
+# The quote is checked against the page like the quote of an entry.
+milestones:
+  - id: final-renovation-plans
+    date: 2026-12-31
+    title: Final national building renovation plans are due
+    who: Member states
+    quote: EU countries submit their final national building renovation plans
+    url: https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive_en
+  - id: solar-new-non-residential
+    date: 2026-12-31
+    title: Solar on new public and non-residential buildings above 250 m²
+    who: New buildings
+    quote: New public and non-residential buildings > 250m2
+    url: https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive/solar-energy-buildings_en
+  - id: solar-existing-public-2000
+    date: 2027-12-31
+    title: Solar on existing public buildings above 2,000 m², and on larger non-residential buildings when they are renovated
+    who: Existing buildings
+    quote: Existing public buildings >2 000m2
+    url: https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive/solar-energy-buildings_en
+  - id: zero-emission-public
+    date: 2028-01-01
+    title: New buildings owned by public bodies must be zero-emission buildings
+    who: New buildings
+    quote: New buildings owned by public bodies will have to comply with this new standard
+    url: https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive/zero-emission-buildings_en
+  - id: life-cycle-carbon-large
+    date: 2028-01-01
+    label: January 2028
+    title: Life-cycle carbon is disclosed for new buildings above 1,000 m²
+    who: New buildings
+    quote: from January 2028 for new buildings with a floor area exceeding 1 000 m²
+    url: https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive_en
+  - id: solar-existing-public-750
+    date: 2028-12-31
+    title: Solar on existing public buildings above 750 m²
+    who: Existing buildings
+    quote: Existing public buildings >750m2
+    url: https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive/solar-energy-buildings_en
+  - id: solar-new-residential
+    date: 2029-12-31
+    title: Solar on new homes and on new roofed car parks next to buildings
+    who: New buildings
+    quote: All new roofed car parks physically adjacent to buildings
+    url: https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive/solar-energy-buildings_en
+  - id: zero-emission-all
+    date: 2030-01-01
+    title: All new buildings must be zero-emission buildings
+    who: New buildings
+    quote: and all new buildings as of 1 January 2030
+    url: https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive/zero-emission-buildings_en
+  - id: life-cycle-carbon-all
+    date: 2030-01-01
+    label: January 2030
+    title: Life-cycle carbon is disclosed for all new buildings
+    who: New buildings
+    quote: and from January 2030 for all new buildings
+    url: https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive_en
+  - id: worst-performing-16
+    date: 2030-12-31
+    label: "2030"
+    title: Standards reach the 16% worst-performing non-residential buildings, and homes use 16% less primary energy on average
+    who: Existing buildings
+    quote: renovation of the 16% worst-performing buildings by 2030
+    url: https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive_en
+  - id: solar-existing-public-250
+    date: 2030-12-31
+    title: Solar on existing public buildings above 250 m²
+    who: Existing buildings
+    quote: Existing public buildings >250m2
+    url: https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive/solar-energy-buildings_en
+  - id: worst-performing-26
+    date: 2033-12-31
+    label: "2033"
+    title: Standards reach the 26% worst-performing non-residential buildings
+    who: Existing buildings
+    quote: of the 26% worst-performing buildings by 2033
+    url: https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive_en
+  - id: residential-2035
+    date: 2035-12-31
+    label: "2035"
+    title: Homes use 20 to 22% less primary energy on average than in 2020
+    who: Existing buildings
+    quote: by 16% by 2030 and 20-22% by 2035
+    url: https://energy.ec.europa.eu/topics/energy-efficiency/energy-performance-buildings/energy-performance-buildings-directive_en
