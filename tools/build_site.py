@@ -51,10 +51,19 @@ def load(data: Path) -> dict:
         "watched": sorted({s["country"] for s in sources}),
         "site": common.load_yaml(data / "site.yaml"),
         "plans": plans.load(data / "snapshots"),
+        "failing": failing_since(data / "snapshots" / "index.json"),
         "milestones": sorted(
             (dict(m, date=_date(m["date"])) for m in common.load_yaml(data / "milestones.yaml")["milestones"]),
             key=lambda m: (m["date"], m["id"])) if (data / "milestones.yaml").exists() else [],
     }
+
+
+def failing_since(index: Path) -> dict[str, date]:
+    """Sources the watcher could not read at its last attempt, with the day that began."""
+    if not index.exists():
+        return {}
+    states = json.loads(index.read_text(encoding="utf-8"))
+    return {sid: _date(s["first_failed_at"][:10]) for sid, s in states.items() if s.get("first_failed_at")}
 
 
 def missing_imprint(site: dict) -> list[str]:
@@ -339,7 +348,7 @@ def index_page(ctx: dict) -> str:
 <p>An AI system picks and writes the entries. Automatic checks decide whether a quote is genuine. {len(watched_states)} member states and the EU level are watched daily; the others are looked at in turn.</p>
 </div>
 <ol class="steps">
-<li><h3>Watched daily</h3><p>{len(ctx['sources'])} official pages are fetched every day and compared with the day before.</p></li>
+<li><h3>Watched daily</h3><p>{len(ctx['sources'])} official pages are requested every day and compared with the last version read.</p></li>
 <li><h3>Reviewed weekly</h3><p>An AI system reads what changed and writes the entries. No person checks them before they appear.</p></li>
 <li><h3>Checked at the source</h3><p>Every quote must be found, word for word, on the official page it cites. A paraphrase fails.</p></li>
 </ol>
@@ -413,6 +422,11 @@ def follow_page(ctx: dict) -> str:
                  description="Get new EPBD transposition changes in a feed reader, deadlines in your calendar, or the data as JSON.")
 
 
+def unreachable(ctx: dict, sid: str) -> str:
+    since = ctx["failing"].get(sid)
+    return f", not reachable since {human(since)}" if since else ""
+
+
 def country_page(ctx: dict, code: str) -> str:
     name = COUNTRIES[code]
     base = ctx["site"]["base_url"].rstrip("/")
@@ -441,7 +455,7 @@ def country_page(ctx: dict, code: str) -> str:
     if sources:
         items = "\n".join(
             f'<li><a href="{escape(s["url"], quote=True)}" rel="external noopener">{escape(s["publisher"])}</a>'
-            f' ({escape(urlparse(s["url"]).hostname or "")})</li>' for s in sources)
+            f' ({escape(urlparse(s["url"]).hostname or "")}){unreachable(ctx, s["id"])}</li>' for s in sources)
         watched = f"""<h2>Pages checked daily</h2>
 <p>A change on one of these pages is reviewed within a week. Changes published elsewhere can be missed.</p>
 <ul>{items}</ul>
@@ -494,7 +508,7 @@ def about_page(ctx: dict) -> str:
     inner = f"""<p>EuroRenovate records dated changes in how EU member states transpose Directive (EU) 2024/1275, the Energy Performance of Buildings Directive. An entry says what happened, when, and quotes a few words from an official page so that you can check it yourself.</p>
 
 <h2>What is watched</h2>
-<p>A fixed list of official pages is fetched every day and compared with the previous day. At present the list covers the EU level and {escape(names)}. Each country page names the pages checked for it. The remaining member states are looked at in rotation, four a week. Some authorities block automated requests; their pages cannot be watched.</p>
+<p>A fixed list of official pages is requested twice a day and compared with the last version read. At present the list covers the EU level and {escape(names)}. Each country page names the pages checked for it. The remaining member states are looked at in rotation, four a week. Some authorities block automated requests; their pages cannot be watched.</p>
 <h2>Where the renovation plan table comes from</h2>
 <p>A program reads the Commission's list of plans every day and copies the dates. No AI system is involved. If the Commission lists a plan late, the table is late too.</p>
 

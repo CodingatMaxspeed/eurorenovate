@@ -63,13 +63,20 @@ def run(
     index = _read_json(snapshots / "index.json", {})
     results = []
 
-    for i, source in enumerate(sources):
+    # A source that cannot be reached is tried once more after all the others.
+    # An answer such as 404 is final and is not repeated.
+    queue, again = list(sources), set()
+    for source in queue:
         sid = source["id"]
         state = dict(index.get(sid, {}))
         result = {"id": sid, "country": source["country"]}
         try:
             fetched = fetch(source["url"])
         except FetchError as exc:
+            if sid not in again and not str(exc).startswith("HTTP "):
+                again.add(sid)
+                queue.append(source)
+                continue
             state["consecutive_failures"] = state.get("consecutive_failures", 0) + 1
             state["last_error"] = str(exc)
             state.setdefault("first_failed_at", stamp)
@@ -98,7 +105,7 @@ def run(
             result.update(outcome=outcome, chars=len(text), thin=thin)
         index[sid] = state
         results.append(result)
-        if pause and i < len(sources) - 1:
+        if pause and source is not queue[-1]:
             time.sleep(pause)
 
     known = {s["id"] for s in sources}
