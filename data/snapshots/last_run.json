@@ -2,11 +2,12 @@
   "changed": [],
   "errors": [
     "de-geg-consolidated",
-    "ie-statutory-instruments"
+    "ie-statutory-instruments",
+    "se-boverket-epbd"
   ],
-  "ok": 15,
+  "ok": 14,
   "pending_review": [],
-  "ran_at": "2027-01-01T21:30:25Z",
+  "ran_at": "2027-01-01T22:27:40Z",
   "sources": 17,
   "thin": []
 }

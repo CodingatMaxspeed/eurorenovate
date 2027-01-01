@@ -38,7 +38,7 @@
   "de-geg-consolidated": {
     "changed_at": "2026-11-30T13:14:14Z",
     "chars": 8185,
-    "consecutive_failures": 5,
+    "consecutive_failures": 6,
     "content_type": "text/html",
     "first_failed_at": "2027-01-01T13:36:54Z",
     "http_status": 200,
@@ -61,7 +61,7 @@
     "chars": 6226,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 13630,
+    "raw_bytes": 13632,
     "sha256": "ced1438668dd37d9f2e69ef5214c4530ef859e07d381376de04f64375f9fc09c",
     "thin": false
   },
@@ -106,12 +106,12 @@
     "chars": 4255,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 9796,
+    "raw_bytes": 9767,
     "sha256": "eb5b74c9a486da3ac8cffb6222fe7675482eed7ab8c3077fc823c9a619e7f893",
     "thin": false
   },
   "ie-statutory-instruments": {
-    "consecutive_failures": 4,
+    "consecutive_failures": 5,
     "first_failed_at": "2027-01-01T21:14:56Z",
     "last_error": "HTTP 404"
   },
@@ -120,7 +120,7 @@
     "chars": 9200,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 15129,
+    "raw_bytes": 15136,
     "sha256": "c4ef4f4591c72f6350301214df08dd5099f0179fe71f53b6f7488106f30ce857",
     "thin": false
   },
@@ -129,15 +129,18 @@
     "chars": 2554,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 40789,
+    "raw_bytes": 40791,
     "sha256": "527d9b4838bef678ecb88ab486a90a5851934599a011c0d94f199a031c69dc78",
     "thin": false
   },
   "se-boverket-epbd": {
     "changed_at": "2027-01-01T21:14:56Z",
     "chars": 95674,
+    "consecutive_failures": 1,
     "content_type": "text/html; charset=utf-8",
+    "first_failed_at": "2027-01-01T22:27:40Z",
     "http_status": 200,
+    "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
     "raw_bytes": 120506,
     "sha256": "b2ca3a33e0ef296d47efe1d4aa4892c686aa34ad8f7adc6269832e9637e1923e",
     "thin": false
