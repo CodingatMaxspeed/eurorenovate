@@ -5,26 +5,29 @@ A dated, sourced log of how EU member states transpose Directive (EU) 2024/1275
 link to an official page and a short verbatim quote from it. Nothing else.
 
 Status: pilot. Watched so far: EU level, Germany, the Netherlands, France.
-The site is not published yet.
+Published at eurorenovate.com.
 
 ## How it runs
 
     daily    .github/workflows/watch.yml   fetch the pages in data/sources.yaml,
              (no language model)           store their text, record what changed
 
-    weekly   Claude, as a scheduled task   read the diffs, discard noise, propose
+    weekly   Claude, as a scheduled task   read the diffs, discard noise, write
              following docs/RUNBOOK.md     entries in a pull request
 
     per PR   .github/workflows/checks.yml  offline gates, tests, and a fresh fetch of
              (no language model)           every cited page to find the quote on it
 
-    merge    a person                      reads the pull request and merges it
+    merge    the same scheduled task       merges its own pull request, only when
+                                           every check has passed
 
     publish  .github/workflows/publish.yml build the static site and deploy it
 
-The parts that decide what is true are deterministic. The language model only
-proposes; it cannot merge, and a quote that is not literally on the cited
-official page cannot pass the checks.
+No person reads an entry before it is published. What limits the language model
+is deterministic: a quote that is not literally on the cited official page
+cannot pass the checks, and a review pull request that does anything other than
+add entries fails (tools/scope.py). The checks prove the wording of a quote, not
+that its title or date was understood correctly.
 
 ## Layout
 
@@ -33,7 +36,7 @@ official page cannot pass the checks.
     data/entries/<year>/  one YAML file per entry (rules: tools/gates.py)
     data/snapshots/       text of each watched page; reviewed/ is the triage baseline
     data/site.yaml        site settings and the legal notice
-    tools/                watcher, diff, gates, quote check, site builder
+    tools/                watcher, diff, gates, scope and quote check, site builder
     site/                 stylesheet, fonts and the outline map
     docs/RUNBOOK.md       what the weekly review does, step by step
     JOURNAL.md            every human intervention and why

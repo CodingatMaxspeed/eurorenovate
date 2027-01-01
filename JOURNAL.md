@@ -50,3 +50,8 @@ Append-only. Every human intervention and every change to the rules, with the re
 - The French consultations page lists only its newest items. The snapshots of
   the whole month were searched as well, so that items that had already
   scrolled off were not missed. Nothing on EPBD transposition was found.
+- Pull request #2 merged by Claude on the owner's explicit instruction in chat.
+- The owner decided that the site runs without his input. The weekly review
+  now merges its own pull request when every check has passed. In return:
+  doubt means no entry, a new scope check limits such pull requests to adding
+  entries, and the site says that no person reads entries before publication.
