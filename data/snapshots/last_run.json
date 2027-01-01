@@ -1,16 +1,12 @@
 {
   "changed": [],
   "errors": [
-    "de-geg-consolidated"
+    "de-geg-consolidated",
+    "ie-statutory-instruments"
   ],
-  "ok": 6,
-  "pending_review": [
-    "de-bbsr-portal",
-    "eu-nbrp",
-    "fr-consultations",
-    "nl-iplo-timeline"
-  ],
-  "ran_at": "2027-01-01T13:36:54Z",
-  "sources": 7,
+  "ok": 15,
+  "pending_review": [],
+  "ran_at": "2027-01-01T21:14:56Z",
+  "sources": 17,
   "thin": []
 }
