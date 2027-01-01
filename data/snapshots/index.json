@@ -31,14 +31,14 @@
     "chars": 6501,
     "content_type": "text/html;charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 12220,
+    "raw_bytes": 12222,
     "sha256": "08a4bfc1a24cacc78670a22a99714331ad9306749eb88811b05273f90af5bbe3",
     "thin": false
   },
   "de-geg-consolidated": {
     "changed_at": "2026-11-30T13:14:14Z",
     "chars": 8185,
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "content_type": "text/html",
     "first_failed_at": "2027-01-01T13:36:54Z",
     "http_status": 200,
@@ -66,12 +66,12 @@
     "thin": false
   },
   "es-miteco-consultations": {
-    "changed_at": "2027-01-01T21:14:56Z",
+    "changed_at": "2027-01-01T21:20:37Z",
     "chars": 18459,
     "content_type": "text/html; charset=UTF-8",
     "http_status": 200,
     "raw_bytes": 181287,
-    "sha256": "05fce3dc4360c5e8dcfcfc7d40574b7c9f35c8eb1d2fd5c54d033c42b5ef09d1",
+    "sha256": "6794a3312bc2f906fc3ab41536ae16dd4b3d16b889689960404d52218e3641ad",
     "thin": false
   },
   "es-miteco-epbd": {
@@ -106,12 +106,12 @@
     "chars": 4255,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 9756,
+    "raw_bytes": 9911,
     "sha256": "eb5b74c9a486da3ac8cffb6222fe7675482eed7ab8c3077fc823c9a619e7f893",
     "thin": false
   },
   "ie-statutory-instruments": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "first_failed_at": "2027-01-01T21:14:56Z",
     "last_error": "HTTP 404"
   },
@@ -120,7 +120,7 @@
     "chars": 9200,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 15136,
+    "raw_bytes": 15129,
     "sha256": "c4ef4f4591c72f6350301214df08dd5099f0179fe71f53b6f7488106f30ce857",
     "thin": false
   },
@@ -129,7 +129,7 @@
     "chars": 2554,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 40798,
+    "raw_bytes": 40796,
     "sha256": "527d9b4838bef678ecb88ab486a90a5851934599a011c0d94f199a031c69dc78",
     "thin": false
   },
@@ -138,7 +138,7 @@
     "chars": 95674,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 120510,
+    "raw_bytes": 120504,
     "sha256": "b2ca3a33e0ef296d47efe1d4aa4892c686aa34ad8f7adc6269832e9637e1923e",
     "thin": false
   },
