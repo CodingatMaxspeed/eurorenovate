@@ -30,6 +30,9 @@ jobs:
         run: python -m tools.gates
       - name: Tests
         run: python -m unittest
+      - name: Scope of an unattended review
+        if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'review/')
+        run: python -m tools.scope --since "origin/${{ github.base_ref }}"
       - name: Verify new quotes against the live sources
         if: github.event_name == 'pull_request'
         run: python -m tools.verify_quotes --since "origin/${{ github.base_ref }}"

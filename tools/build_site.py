@@ -109,7 +109,7 @@ def shell(ctx: dict, *, title: str, body: str, depth: int, current: str, descrip
 <a href="{up}about/">How this works</a><a href="{up}imprint/">Legal notice</a>
 <a href="{up}feed.xml">Atom feed</a><a href="{up}entries.json">Data as JSON</a>
 </nav>
-<p class="small">An independent project, not affiliated with the European Union or any government. Entries are proposed by an AI system and approved by a person. Titles and translations are machine-written. Not legal advice.</p>
+<p class="small">An independent project, not affiliated with the European Union or any government. Entries are selected and written by an AI system and published without human review. Quotes are checked against the source automatically. Not legal advice.</p>
 </div>
 </footer>
 </body>
@@ -265,11 +265,11 @@ def index_page(ctx: dict) -> str:
 <div class="inner">
 <div class="band-head">
 <h2 id="method">Nothing appears without its source</h2>
-<p>The steps that decide what is true are automatic and strict. The AI system only proposes.</p>
+<p>The AI system picks and writes the entries. Strict automatic checks decide whether a quote is genuine.</p>
 </div>
 <ol class="steps">
 <li><h3>Watched daily</h3><p>Official pages of the EU and the member states are fetched every day and compared with the day before.</p></li>
-<li><h3>Reviewed weekly</h3><p>An AI system reads what changed and proposes entries. A person approves each one before it appears.</p></li>
+<li><h3>Reviewed weekly</h3><p>An AI system reads what changed and writes the entries. No person checks them before they appear.</p></li>
 <li><h3>Checked at the source</h3><p>Every quote must be found, word for word, on the official page it cites. A paraphrase fails.</p></li>
 </ol>
 <p class="more"><a href="about/">How this works in detail</a></p>
@@ -346,7 +346,7 @@ def about_page(ctx: dict) -> str:
 <p>A fixed list of official pages is fetched once a day and compared with the previous day. At present the list covers the EU level and {escape(names)}. Each country page names the pages checked for it.</p>
 
 <h2>Who writes the entries</h2>
-<p>An AI system (Claude, made by Anthropic) reviews the detected changes once a week, decides which ones concern the directive, and proposes entries. A person reads each proposal and approves it before it appears. The title of an entry and any translation of a quote are written by the AI system. The quote itself is copied from the source.</p>
+<p>An AI system (Claude, made by Anthropic) reviews the detected changes once a week, decides which ones concern the directive, and writes the entries. They are published automatically once the checks pass. No person reads them first. The title of an entry and any translation of a quote are written by the AI system. The quote itself is copied from the source.</p>
 
 <h2>What is checked automatically</h2>
 <ul>
@@ -385,7 +385,7 @@ def imprint_page(ctx: dict) -> str:
 <p>Email: <a href="mailto:{e['email']}">{e['email']}</a></p>"""
     inner = f"""{details}
 <h2>Content</h2>
-<p>EuroRenovate is an independent project and not affiliated with the European Union or any government. Entries are produced with the help of an AI system and reviewed by a person. They are provided without any guarantee of accuracy or completeness and are not legal advice. Quotes remain the work of the cited authorities.</p>
+<p>EuroRenovate is an independent project and not affiliated with the European Union or any government. Entries are produced by an AI system and published without human review. They are provided without any guarantee of accuracy or completeness and are not legal advice. Quotes remain the work of the cited authorities.</p>
 <h2>Privacy</h2>
 <p>This site sets no cookies, loads nothing from third parties and runs no analytics. Fonts are served from this site.</p>
 <p>The site is hosted on GitHub Pages, a service of GitHub, Inc., USA. To deliver the pages and protect the service, GitHub processes the IP address of every visitor and may keep it in its server logs.</p>
