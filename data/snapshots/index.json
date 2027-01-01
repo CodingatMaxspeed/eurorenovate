@@ -67,11 +67,11 @@
   },
   "es-miteco-consultations": {
     "changed_at": "2027-01-01T21:20:37Z",
-    "chars": 18459,
+    "chars": 16911,
     "content_type": "text/html; charset=UTF-8",
     "http_status": 200,
     "raw_bytes": 181287,
-    "sha256": "6794a3312bc2f906fc3ab41536ae16dd4b3d16b889689960404d52218e3641ad",
+    "sha256": "8a4399a791b442cb5990f1b44cd5cfc1ea5a19f1379ebe3d1b63a1121e19faf7",
     "thin": false
   },
   "es-miteco-epbd": {

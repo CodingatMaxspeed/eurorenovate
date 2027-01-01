@@ -47,6 +47,11 @@ def drop_ignored(text: str, pattern: str | None) -> str:
     return "".join(line for line in text.splitlines(keepends=True) if not re.search(pattern, line))
 
 
+def in_any_order(text: str) -> str:
+    """Sorted lines, for pages that list the same items in a different order on every visit."""
+    return "\n".join(sorted({line.strip() for line in text.splitlines() if line.strip()})) + "\n"
+
+
 def run(
     sources: list[dict],
     snapshots: Path,
@@ -83,6 +88,8 @@ def run(
             result.update(outcome="error", detail=str(exc), failures=state["consecutive_failures"])
         else:
             text = drop_ignored(fetched.text, source.get("ignore"))
+            if source.get("any_order"):
+                text = in_any_order(text)
             digest = common.sha256_text(text)
             thin = len(text) < common.THIN_CHARS
             snapshot_file = snapshots / f"{sid}.txt"

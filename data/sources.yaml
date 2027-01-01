@@ -3,6 +3,7 @@
 # checked: true   the watcher has fetched this page and got its text
 # checked: false  a candidate that has not been fetched successfully yet
 # ignore:        a pattern; lines matching it are dropped (a date that changes daily)
+# any_order:     true if the page lists the same items in a different order on every visit
 #
 # Scope: EU level and eleven member states. Finland's ministry and parliament refuse
 # automated requests, Poland's government site does not answer GitHub's network, and
@@ -103,7 +104,8 @@ sources:
     country: ES
     publisher: Ministerio para la Transición Ecológica (MITECO)
     url: https://www.miteco.gob.es/es/energia/participacion.html
-    note: "Open and recent energy consultations."
+    note: "Open and recent energy consultations. The order of the items changes on every visit."
+    any_order: true
     checked: true
 
   - id: ie-statutory-instruments
