@@ -73,3 +73,5 @@ Append-only. Every human intervention and every change to the rules, with the re
   12 November 2026 according to eduskunta.fi; the entry is missing for that reason.
 - "Feed" in the navigation opened raw XML, which the owner took for a crash.
   It is replaced by a page that explains how to follow the changes.
+
+Later the same evening: the German consolidated act (gesetze-im-internet.de) timed out in nine of the last twelve runs. The watcher now tries unreachable sources once more at the end of a run, and a country page says since when a source has not been reachable. If the site stays unreachable for two weeks, look for another official address of the act. The Irish page answers 404 until the first statutory instrument of 2027 exists.
