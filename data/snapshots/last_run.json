@@ -1,22 +1,17 @@
 {
   "changed": [],
   "errors": [
-    "at-ris-tirol",
-    "be-wallonie",
     "de-geg-consolidated",
-    "fi-ym-bill",
-    "fi-ym-decrees",
-    "fi-ym-epbd",
-    "ie-gov",
-    "ie-seai",
-    "pl-gov-epbd"
+    "fi-eduskunta-pdf",
+    "fi-vn-decision",
+    "fi-vn-news",
+    "ie-si-2027"
   ],
-  "ok": 35,
+  "ok": 14,
   "pending_review": [],
-  "ran_at": "2027-01-01T20:57:37Z",
-  "sources": 44,
+  "ran_at": "2027-01-01T21:05:33Z",
+  "sources": 19,
   "thin": [
-    "fi-eduskunta",
-    "pt-dre"
+    "it-senato-486"
   ]
 }

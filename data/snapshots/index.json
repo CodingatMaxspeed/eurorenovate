@@ -1,66 +1,29 @@
 {
-  "at-oib": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 7843,
-    "content_type": "text/html; charset=UTF-8",
-    "http_status": 200,
-    "raw_bytes": 44529,
-    "sha256": "599de2388974d30e2f1e6672452aa7e73421442630d6403778898cf06735e93b",
-    "thin": false
-  },
-  "at-parlament-me78": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 3964,
+  "at-parl-476": {
+    "changed_at": "2027-01-01T21:05:33Z",
+    "chars": 8941,
     "content_type": "text/html",
     "http_status": 200,
-    "raw_bytes": 58938,
-    "sha256": "719921f4e13ff91f8524adc330aff06e24941f661b836aaacb01ff55fbd658dd",
+    "raw_bytes": 165573,
+    "sha256": "2ac76efd0ea5a461e503a364028e5b70d92412155023d02b3601b03d2b4205d4",
     "thin": false
   },
-  "at-ris-tirol": {
-    "consecutive_failures": 1,
-    "first_failed_at": "2027-01-01T20:57:37Z",
-    "last_error": "response larger than 8388608 bytes"
-  },
-  "at-ris-wien": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 108563,
-    "content_type": "application/pdf",
-    "http_status": 200,
-    "raw_bytes": 1815944,
-    "sha256": "fe8e21961b393f1cfb2944e39052bd22ff324e3dedb3527599b4a9005d2fbd66",
-    "thin": false
-  },
-  "be-vlaanderen-decision": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 3142,
-    "content_type": "text/html;charset=UTF-8",
-    "http_status": 200,
-    "raw_bytes": 13510,
-    "sha256": "d47aaa366dc75c8fdcebd7943f9c69be41640b555ca1fdaf9f38c9267217b20b",
-    "thin": false
-  },
-  "be-vlaanderen-epbpedia": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 5146,
-    "content_type": "text/html;charset=UTF-8",
-    "http_status": 200,
-    "raw_bytes": 17589,
-    "sha256": "091cf7a4826a87817783a0f1b9e7c53ca16819fc6db59920a39b1240983e718f",
-    "thin": false
-  },
-  "be-wallonie": {
-    "consecutive_failures": 1,
-    "first_failed_at": "2027-01-01T20:57:37Z",
-    "last_error": "URLError: <urlopen error timed out>"
-  },
-  "cz-mpo": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 6303,
+  "cz-aktuality": {
+    "changed_at": "2027-01-01T21:05:33Z",
+    "chars": 13180,
     "content_type": "text/html",
     "http_status": 200,
-    "raw_bytes": 13841,
-    "sha256": "a66179eb6a0b87d3fea58d1be593d6cea95836943dc8785c21be4c3eeb3a818a",
+    "raw_bytes": 19684,
+    "sha256": "90ec6c3ef2ae896ca8cf2a7fdae62f0340600c70f04e859d461ea7cd4c24b975",
+    "thin": false
+  },
+  "cz-novela": {
+    "changed_at": "2027-01-01T21:05:33Z",
+    "chars": 8617,
+    "content_type": "text/html;charset=UTF-8",
+    "http_status": 200,
+    "raw_bytes": 16882,
+    "sha256": "12919d1894eb9556f39766ed4d824e253ca3520f2df3e397fdce6b87a96f621d",
     "thin": false
   },
   "de-bbsr-portal": {
@@ -75,76 +38,13 @@
   "de-geg-consolidated": {
     "changed_at": "2026-11-30T13:14:14Z",
     "chars": 8185,
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "content_type": "text/html",
     "first_failed_at": "2027-01-01T13:36:54Z",
     "http_status": 200,
     "last_error": "URLError: <urlopen error timed out>",
     "raw_bytes": 6117,
     "sha256": "4fff93326f31dc1401d3367511bd84f5247a91c026f14ddb1afbe27f0de54d0c",
-    "thin": false
-  },
-  "dk-ens": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 24473,
-    "content_type": "text/html; charset=utf-8",
-    "http_status": 200,
-    "raw_bytes": 27287,
-    "sha256": "1d53332291ab2a0daeca848f2da630c46ded71b51a267f7c2f3e87f1f34718fe",
-    "thin": false
-  },
-  "dk-sbst-eu": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 6226,
-    "content_type": "text/html; charset=utf-8",
-    "http_status": 200,
-    "raw_bytes": 13630,
-    "sha256": "ced1438668dd37d9f2e69ef5214c4530ef859e07d381376de04f64375f9fc09c",
-    "thin": false
-  },
-  "dk-sbst-method": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 4812,
-    "content_type": "text/html; charset=utf-8",
-    "http_status": 200,
-    "raw_bytes": 12897,
-    "sha256": "afa485c341efbc13cb91b269d28dce3038673f63213261e2e301c4bcb2e857e4",
-    "thin": false
-  },
-  "es-k792": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 25059,
-    "content_type": "text/html; charset=UTF-8",
-    "http_status": 200,
-    "raw_bytes": 178045,
-    "sha256": "cf76669229c1c2d03bc0de76e587f0bd784c70608a089ffbfcfdcd62fcecc676",
-    "thin": false
-  },
-  "es-k828": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 17519,
-    "content_type": "text/html; charset=UTF-8",
-    "http_status": 200,
-    "raw_bytes": 169245,
-    "sha256": "50da3acaf248a7460acbd87e2e47c6dba5fa022c97d280d0f802696e9955c4f1",
-    "thin": false
-  },
-  "es-miteco-epbd": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 30232,
-    "content_type": "text/html; charset=UTF-8",
-    "http_status": 200,
-    "raw_bytes": 214346,
-    "sha256": "b69bcbeb0cfb2239ab52c1252d2b1b12c71096224a3807766acec14db0fe5651",
-    "thin": false
-  },
-  "es-miteco-participacion": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 18459,
-    "content_type": "text/html; charset=UTF-8",
-    "http_status": 200,
-    "raw_bytes": 181287,
-    "sha256": "6794a3312bc2f906fc3ab41536ae16dd4b3d16b889689960404d52218e3641ad",
     "thin": false
   },
   "eu-epbd-directive": {
@@ -156,13 +56,13 @@
     "sha256": "641a4d4329d8e734a5c451f65b2debf250abaa2b9545cb9643dca0ad1245e8d0",
     "thin": false
   },
-  "eu-infringement-october": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 19646,
+  "eu-infringement-march": {
+    "changed_at": "2027-01-01T21:05:33Z",
+    "chars": 9238,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 23221,
-    "sha256": "7c8e06e6f67e09894cf0592864ed50c6dc1e5a055b2ce8de5a1caa7e76a2ee75",
+    "raw_bytes": 19682,
+    "sha256": "8178b6c0eb44c60f85212719e0ce398ae5fe8fc64418129143ce2bcd27fc3767",
     "thin": false
   },
   "eu-nbrp": {
@@ -174,46 +74,19 @@
     "sha256": "7c8cda351cd2a38dd7a352dc6dfee6171fa79a72ba0224118b1cc9dc0accbc3c",
     "thin": false
   },
-  "eu-solar": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 7164,
-    "content_type": "text/html; charset=utf-8",
-    "http_status": 200,
-    "raw_bytes": 19828,
-    "sha256": "c1f30b2c4613c5a20bdd71b718474f6a86c51af71f2f22ae185a2e6d14c9013d",
-    "thin": false
-  },
-  "eu-zeb": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 5203,
-    "content_type": "text/html; charset=utf-8",
-    "http_status": 200,
-    "raw_bytes": 18964,
-    "sha256": "9bdc821fba66ba9a09445cd3e2b8de075445b45f128bc0929a07f997b721a1f9",
-    "thin": false
-  },
-  "fi-eduskunta": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 0,
-    "content_type": "text/html",
-    "http_status": 200,
-    "raw_bytes": 21804,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "thin": true
-  },
-  "fi-ym-bill": {
+  "fi-eduskunta-pdf": {
     "consecutive_failures": 1,
-    "first_failed_at": "2027-01-01T20:57:37Z",
+    "first_failed_at": "2027-01-01T21:05:33Z",
+    "last_error": "HTTP 404"
+  },
+  "fi-vn-decision": {
+    "consecutive_failures": 1,
+    "first_failed_at": "2027-01-01T21:05:33Z",
     "last_error": "HTTP 403"
   },
-  "fi-ym-decrees": {
+  "fi-vn-news": {
     "consecutive_failures": 1,
-    "first_failed_at": "2027-01-01T20:57:37Z",
-    "last_error": "HTTP 403"
-  },
-  "fi-ym-epbd": {
-    "consecutive_failures": 1,
-    "first_failed_at": "2027-01-01T20:57:37Z",
+    "first_failed_at": "2027-01-01T21:05:33Z",
     "last_error": "HTTP 403"
   },
   "fr-consultations": {
@@ -221,55 +94,32 @@
     "chars": 4255,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 9749,
+    "raw_bytes": 9773,
     "sha256": "eb5b74c9a486da3ac8cffb6222fe7675482eed7ab8c3077fc823c9a619e7f893",
     "thin": false
   },
-  "ie-gov": {
-    "consecutive_failures": 1,
-    "first_failed_at": "2027-01-01T20:57:37Z",
-    "last_error": "HTTP 403"
-  },
-  "ie-seai": {
-    "consecutive_failures": 1,
-    "first_failed_at": "2027-01-01T20:57:37Z",
-    "last_error": "HTTP 403"
-  },
-  "ie-si168": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 8483,
+  "ie-si-2026": {
+    "changed_at": "2027-01-01T21:05:33Z",
+    "chars": 68266,
     "content_type": "text/html",
     "http_status": 200,
-    "raw_bytes": 9068,
-    "sha256": "0a57de239b2fc12263ba481a961247361d66d821f7b587742b541fa739e488e7",
+    "raw_bytes": 31275,
+    "sha256": "e5d261902832d5d7fa4ba32d3f5382eb40162d1384db7001a4c3b164e0748875",
     "thin": false
   },
-  "ie-si195": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 8573,
-    "content_type": "text/html",
-    "http_status": 200,
-    "raw_bytes": 9943,
-    "sha256": "d031a17ad1bd4a837614f66d0a0f81ca3de4dda9bc21113116d1b0a16cdf67f1",
-    "thin": false
+  "ie-si-2027": {
+    "consecutive_failures": 1,
+    "first_failed_at": "2027-01-01T21:05:33Z",
+    "last_error": "HTTP 404"
   },
-  "it-camera-dossier": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 175298,
-    "content_type": "application/pdf",
-    "http_status": 200,
-    "raw_bytes": 1162572,
-    "sha256": "3507b4d38162cad2a8e14805770d00ca4b31a3a838f9af0ed6e0b36363e94e3c",
-    "thin": false
-  },
-  "it-mase": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 8223,
-    "content_type": "text/html;charset=UTF-8",
-    "http_status": 200,
-    "raw_bytes": 27388,
-    "sha256": "f8da93882e1fdeac2f574b6e76fd7c723253c6851d7bbbec2d36a4856384c142",
-    "thin": false
+  "it-senato-486": {
+    "changed_at": "2027-01-01T21:05:33Z",
+    "chars": 0,
+    "content_type": "text/html; charset=UTF-8",
+    "http_status": 202,
+    "raw_bytes": 2319,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "thin": true
   },
   "nl-iplo-timeline": {
     "changed_at": "2026-12-08T16:38:26Z",
@@ -285,85 +135,26 @@
     "chars": 2554,
     "content_type": "text/html; charset=utf-8",
     "http_status": 200,
-    "raw_bytes": 40789,
+    "raw_bytes": 40779,
     "sha256": "527d9b4838bef678ecb88ab486a90a5851934599a011c0d94f199a031c69dc78",
     "thin": false
   },
-  "pl-gov-epbd": {
-    "consecutive_failures": 1,
-    "first_failed_at": "2027-01-01T20:57:37Z",
-    "last_error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
-  },
-  "pl-sejm-reply": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 19566,
-    "content_type": "application/pdf",
+  "pl-eli": {
+    "changed_at": "2027-01-01T21:05:33Z",
+    "chars": 15474,
+    "content_type": "application/json",
     "http_status": 200,
-    "raw_bytes": 142024,
-    "sha256": "fb8b2b904319f25536a3212af656e39e6b2f22e882e18822268c371d1a06df12",
+    "raw_bytes": 15728,
+    "sha256": "306bff340a6ec40ec288cb2a6a250ab10121ec2e50088b855d23bb0bb328511d",
     "thin": false
   },
-  "pt-dgeg": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 28880,
-    "content_type": "text/html; charset=utf-8",
+  "pl-isap": {
+    "changed_at": "2027-01-01T21:05:33Z",
+    "chars": 617,
+    "content_type": "text/html; charset=UTF-8",
     "http_status": 200,
-    "raw_bytes": 76392,
-    "sha256": "48e6b47b115862cf9ebf0dec05c152d87c23cc4e51eca694037274280d9b099e",
-    "thin": false
-  },
-  "pt-dre": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 0,
-    "content_type": "text/html; charset=utf-8",
-    "http_status": 200,
-    "raw_bytes": 1275,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "thin": true
-  },
-  "se-boverket-done": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 95693,
-    "content_type": "text/html; charset=utf-8",
-    "http_status": 200,
-    "raw_bytes": 120515,
-    "sha256": "32c47c33a0bf83d012d3cb7fd5738399a084bbe2329931b6329de863f1663ab3",
-    "thin": false
-  },
-  "se-boverket-epbd": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 95693,
-    "content_type": "text/html; charset=utf-8",
-    "http_status": 200,
-    "raw_bytes": 120512,
-    "sha256": "32c47c33a0bf83d012d3cb7fd5738399a084bbe2329931b6329de863f1663ab3",
-    "thin": false
-  },
-  "se-boverket-news": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 76934,
-    "content_type": "text/html; charset=utf-8",
-    "http_status": 200,
-    "raw_bytes": 110082,
-    "sha256": "dfa8ddbc6a875f4994107af66ddf953ade7731cbdb06ca9f2fb56408be19c765",
-    "thin": false
-  },
-  "sk-law-246": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 56615,
-    "content_type": "text/html",
-    "http_status": 200,
-    "raw_bytes": 37459,
-    "sha256": "91aae395f4f3d80ee291d840abe4a20ddcaa955c1fc584ca1ae6c9023461c1da",
-    "thin": false
-  },
-  "sk-law-555": {
-    "changed_at": "2027-01-01T20:57:37Z",
-    "chars": 1391,
-    "content_type": "text/html",
-    "http_status": 200,
-    "raw_bytes": 3090,
-    "sha256": "26ed08e2fe23e7a1c0abfb64b900a835d0982031f3839e0ad90d0ce8fd07086a",
+    "raw_bytes": 5996,
+    "sha256": "ead36da9ee566b11322bf717554372dcce933489d63597ecc66ab374dbadd048",
     "thin": false
   }
 }
