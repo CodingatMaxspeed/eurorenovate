@@ -59,7 +59,7 @@ Berechnungsgrundlagen und -verfahren
 § 28 Anrechnung mechanisch betriebener Lüftungsanlagen
 § 29 Berechnung des Jahres-Primärenergiebedarfs und des Transmissionswärmeverlustes bei aneinandergereihter Bebauung von Wohngebäuden
 § 30 Zonenweise Berücksichtigung von Energiebedarfsanteilen bei einem zu errichtenden Nichtwohngebäude
-§ 31 Vereinfachtes Nachweisverfahren für ein zu errichtendes Wohngebäude
+§ 31 Vereinfachtes Nachweisverfahren für zu errichtende Wohngebäude und Nichtwohngebäude
 § 32 Vereinfachtes Berechnungsverfahren für ein zu errichtendes Nichtwohngebäude
 § 33 Andere Berechnungsverfahren
 Teil 3
@@ -74,8 +74,8 @@ Allgemeine Anforderungen an bestehende Gebäude
 § 39 Anforderungen an ein bestehendes Gebäude bei Erweiterung und Ausbau
 Abschnitt 2
 Besondere Renovierungsanforderungen an bestehende Nichtwohngebäude
-§ 40 (weggefallen)
-§ 41 (weggefallen)
+§ 40 Renovierungsanforderungen an bestehende Nichtwohngebäude
+§ 41 Nachweis zur Gesamtenergieeffizienz von Nichtwohngebäuden
 Abschnitt 3
 Modernisierung der Wärmeversorgung in Gebäuden
 § 42 Grundsatz
@@ -143,14 +143,17 @@ Teil 5
 Energieausweise
 § 79 Grundsätze des Energieausweises
 § 80 Ausstellung und Verwendung von Energieausweisen
-§ 81 Energiebedarfsausweis
-§ 82 Energieverbrauchsausweis
+§ 81 Energieausweis auf der Grundlage einer energetischen Bilanzierung
+§ 82 Energieausweis auf der Grundlage des erfassten Endenergieverbrauchs
 § 83 Ermittlung und Bereitstellung von Daten
 § 84 Empfehlungen für die Verbesserung der Energieeffizienz
 § 85 Angaben im Energieausweis
-§ 86 Energieeffizienzklasse eines Wohngebäudes
+§ 86 Energieeffizienzklassen
 § 87 Pflichtangaben in einer Immobilienanzeige
 § 88 Ausstellungsberechtigung für Energieausweise
+§ 88a Verordnungsermächtigung zur Prüfungsordnung Qualifikationsprüfung Energieberatung; Subdelegation
+§ 88b Lebenszyklus-Treibhausgasemissionen, Bericht
+§ 88c Ausstellungsberechtigung für den Bericht zur Treibhausgas-Bilanz im Lebenszyklus
 Teil 6
 Finanzielle Förderung der Nutzung erneuerbarer Energien für die Erzeugung von Wärme oder Kälte und von Energieeffizienzmaßnahmen
 § 89 Fördermittel
@@ -171,10 +174,10 @@ Vollzug
 § 102 Befreiungen
 § 103 Innovationsklausel
 Teil 8
-Besondere Gebäude, Bußgeldvorschriften, Anschluss- und Benutzungszwang
+Besondere Gebäude, Solarenergie, Bußgeldvorschriften, Anschluss- und Benutzungszwang
 § 104 Kleine Gebäude und Gebäude aus Raumzellen
 § 105 Baudenkmäler und sonstige besonders erhaltenswerte Bausubstanz
-§ 106 Gemischt genutzte Gebäude
+§ 106 Solarenergie in Gebäuden
 § 107 Wärmeversorgung im Quartier
 § 108 Bußgeldvorschriften
 § 109 Anschluss- und Benutzungszwang
@@ -184,7 +187,7 @@ Teil 9
 § 111 Allgemeine Übergangsvorschriften
 § 112 Übergangsvorschriften für Energieausweise
 § 113 Übergangsvorschriften für Aussteller von Energieausweisen
-§ 114 Übergangsvorschrift über die vorläufige Wahrnehmung von Vollzugsaufgaben der Länder durch das Deutsche Institut für Bautechnik
+§ 114 (weggefallen)
 Anlage 1 (zu § 15 Absatz 1)
 Technische Ausführung des Referenzgebäudes (Wohngebäude)
 Anlage 2 (zu § 18 Absatz 1)
@@ -193,18 +196,19 @@ Anlage 3 (zu § 19)
 Höchstwerte der mittleren Wärmedurchgangskoeffizienten der wärmeübertragenden Umfassungsfläche (Nichtwohngebäude)
 Anlage 4 (zu § 22 Absatz 1)
 Primärenergiefaktoren
-Anlage 5 (zu § 31 Absatz 1)
-Vereinfachtes Nachweisverfahren für ein zu errichtendes Wohngebäude
+Anlage 5 (weggefallen)
 Anlage 6 (zu § 32 Absatz 3)
 Zu verwendendes Nutzungsprofil für die Berechnungen des Jahres-Primärenergiebedarfs beim vereinfachten Berechnungsverfahren für ein zu errichtendes Nichtwohngebäude
 Anlage 7 (zu § 36)
 Höchstwerte der Wärmedurchgangskoeffizienten von Außenbauteilen bei Änderung an bestehenden Gebäuden
 Anlage 8 (zu den §§ 69 und 70)
 Anforderungen an die Wärmedämmung von Rohrleitungen und Armaturen
-Anlage 9 (zu § 85 Absatz 6)
+Anlage 9 (zu § 85 Absatz 2)
 Umrechnung in Treibhausgasemissionen
-Anlage 10 (zu § 86)
+Anlage 10 (zu § 86 Absatz 1)
 Energieeffizienzklassen von Wohngebäuden
+Anlage 10a (zu § 86 Absatz 3)
+Energieeffizienzklassen von Nichtwohngebäuden
 Anlage 11 (zu § 88 Absatz 2 Nummer 2)
 Anforderungen an die Inhalte der Schulung für die Berechtigung zur Ausstellung von Energieausweisen
 zum Seitenanfang

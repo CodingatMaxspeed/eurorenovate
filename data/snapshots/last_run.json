@@ -1,13 +1,18 @@
 {
-  "changed": [],
-  "errors": [
+  "changed": [
     "de-geg-consolidated",
-    "ie-statutory-instruments",
-    "se-boverket-epbd"
+    "fr-consultations"
   ],
-  "ok": 14,
-  "pending_review": [],
-  "ran_at": "2027-01-01T22:27:40Z",
+  "errors": [
+    "be-vlaanderen-epbd",
+    "ie-statutory-instruments"
+  ],
+  "ok": 15,
+  "pending_review": [
+    "de-geg-consolidated",
+    "fr-consultations"
+  ],
+  "ran_at": "2027-01-02T12:09:59Z",
   "sources": 17,
   "thin": []
 }
